@@ -1,0 +1,245 @@
+{
+ "universe": {
+  "testable_sites": 17096,
+  "excluded_multi_or_no_gene": 2502
+ },
+ "universe_genes": 1112,
+ "genes_with_GO": 1020,
+ "terms_tested": {
+  "BP": 798,
+  "MF": 188
+ },
+ "C3_R420": {
+  "set_sites_in_universe": 342,
+  "set_genes": 123,
+  "null_genes_median": 160.0,
+  "null_genes_ci": [
+   149.0,
+   171.02499999999964
+  ],
+  "p_fewer_or_equal_genes_than_null": 9.999000099990002e-05,
+  "sites_per_gene_positive_median": 33.0,
+  "sites_per_gene_other_median": 3.0,
+  "terms_bh_perm_lt_0.05": 0,
+  "terms_bh_fisher_unmatched_lt_0.05": 0,
+  "top10_perm": [
+   {
+    "term": "GO:0001227",
+    "name": "DNA-binding transcription repressor activity, RNA polymerase II-specific",
+    "set_genes_in_term": 2,
+    "null_mean": 0.301,
+    "p_perm": 0.0225,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0001217",
+    "name": "DNA-binding transcription repressor activity",
+    "set_genes_in_term": 2,
+    "null_mean": 0.301,
+    "p_perm": 0.0225,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:1902806",
+    "name": "regulation of cell cycle G1/S phase transition",
+    "set_genes_in_term": 4,
+    "null_mean": 1.9503,
+    "p_perm": 0.0458,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:2000045",
+    "name": "regulation of G1/S transition of mitotic cell cycle",
+    "set_genes_in_term": 4,
+    "null_mean": 1.9503,
+    "p_perm": 0.0458,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0003924",
+    "name": "GTPase activity",
+    "set_genes_in_term": 5,
+    "null_mean": 3.0247,
+    "p_perm": 0.05749,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0003714",
+    "name": "transcription corepressor activity",
+    "set_genes_in_term": 4,
+    "null_mean": 1.7994,
+    "p_perm": 0.06429,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0034341",
+    "name": "response to type II interferon",
+    "set_genes_in_term": 4,
+    "null_mean": 2.5282,
+    "p_perm": 0.06649,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0000122",
+    "name": "negative regulation of transcription by RNA polymerase II",
+    "set_genes_in_term": 9,
+    "null_mean": 5.9721,
+    "p_perm": 0.07239,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:0003729",
+    "name": "mRNA binding",
+    "set_genes_in_term": 5,
+    "null_mean": 2.9168,
+    "p_perm": 0.09159,
+    "bh_perm": 1.0
+   },
+   {
+    "term": "GO:1902679",
+    "name": "negative regulation of RNA biosynthetic process",
+    "set_genes_in_term": 11,
+    "null_mean": 8.0273,
+    "p_perm": 0.10519,
+    "bh_perm": 1.0
+   }
+  ]
+ },
+ "C3_R172": {
+  "set_sites_in_universe": 143,
+  "set_genes": 61,
+  "null_genes_median": 79.0,
+  "null_genes_ci": [
+   72.0,
+   87.0
+  ],
+  "p_fewer_or_equal_genes_than_null": 9.999000099990002e-05,
+  "sites_per_gene_positive_median": 37.0,
+  "sites_per_gene_other_median": 3.0,
+  "terms_bh_perm_lt_0.05": 0,
+  "terms_bh_fisher_unmatched_lt_0.05": 0,
+  "top10_perm": [
+   {
+    "term": "GO:0000978",
+    "name": "RNA polymerase II cis-regulatory region sequence-specific DNA binding",
+    "set_genes_in_term": 4,
+    "null_mean": 0.9533,
+    "p_perm": 0.0059,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0000987",
+    "name": "cis-regulatory region sequence-specific DNA binding",
+    "set_genes_in_term": 4,
+    "null_mean": 0.9533,
+    "p_perm": 0.0059,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0003729",
+    "name": "mRNA binding",
+    "set_genes_in_term": 5,
+    "null_mean": 1.7311,
+    "p_perm": 0.0073,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0000977",
+    "name": "RNA polymerase II transcription regulatory region sequence-specific DNA binding",
+    "set_genes_in_term": 4,
+    "null_mean": 1.1619,
+    "p_perm": 0.0161,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0001067",
+    "name": "transcription regulatory region nucleic acid binding",
+    "set_genes_in_term": 4,
+    "null_mean": 1.1957,
+    "p_perm": 0.0187,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0000976",
+    "name": "transcription cis-regulatory region binding",
+    "set_genes_in_term": 4,
+    "null_mean": 1.1957,
+    "p_perm": 0.0187,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:1990837",
+    "name": "sequence-specific double-stranded DNA binding",
+    "set_genes_in_term": 4,
+    "null_mean": 1.2069,
+    "p_perm": 0.0195,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0003700",
+    "name": "DNA-binding transcription factor activity",
+    "set_genes_in_term": 4,
+    "null_mean": 1.2698,
+    "p_perm": 0.023,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0000981",
+    "name": "DNA-binding transcription factor activity, RNA polymerase II-specific",
+    "set_genes_in_term": 4,
+    "null_mean": 1.2698,
+    "p_perm": 0.023,
+    "bh_perm": 0.44364
+   },
+   {
+    "term": "GO:0043565",
+    "name": "sequence-specific DNA binding",
+    "set_genes_in_term": 4,
+    "null_mean": 1.2635,
+    "p_perm": 0.0236,
+    "bh_perm": 0.44364
+   }
+  ]
+ },
+ "celltype_markers": {
+  "endothelial": {
+   "markers_in_universe": [
+    "PECAM1",
+    "EMCN"
+   ],
+   "markers_hosting_R420": [
+    "PECAM1"
+   ]
+  },
+  "capillary endothelial": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  },
+  "AT1": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  },
+  "AT2": {
+   "markers_in_universe": [
+    "LAMP3"
+   ],
+   "markers_hosting_R420": []
+  },
+  "fibroblast": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  },
+  "smooth muscle/pericyte": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  },
+  "macrophage": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  },
+  "lymphocyte": {
+   "markers_in_universe": [],
+   "markers_hosting_R420": []
+  }
+ }
+}

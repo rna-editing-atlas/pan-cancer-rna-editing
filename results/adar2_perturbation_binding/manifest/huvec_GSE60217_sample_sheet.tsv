@@ -1,0 +1,9 @@
+sample_id	patient_id	cohort	cancer_type	tumor_normal	runs	layout	read_length	library_claimed	role	read_pairs	sample_alias	cond
+HUVEC_Adar1kd_rep1	HUVEC_Adar1kd_rep1	GSE60217	HUVEC	siADAR1	SRR1539275	SE	52	poly(A)	huvec_perturbation	40147314	Huvec_Adar1kd_rep1	Huvec_Adar1kd_rep1
+HUVEC_Adar1kd_rep2	HUVEC_Adar1kd_rep2	GSE60217	HUVEC	siADAR1	SRR1539279	SE	52	poly(A)	huvec_perturbation	41888626	Huvec_Adar1kd_rep2	Huvec_Adar1kd_rep2
+HUVEC_Adar2kd_rep1	HUVEC_Adar2kd_rep1	GSE60217	HUVEC	siADAR2	SRR1539276	SE	52	poly(A)	huvec_perturbation	43050408	Huvec_Adar2kd_rep1	Huvec_Adar2kd_rep1
+HUVEC_Adar2kd_rep2	HUVEC_Adar2kd_rep2	GSE60217	HUVEC	siADAR2	SRR1539280	SE	52	poly(A)	huvec_perturbation	36719076	Huvec_Adar2kd_rep2	Huvec_Adar2kd_rep2
+HUVEC_scrambled1_rep1	HUVEC_scrambled1_rep1	GSE60217	HUVEC	control	SRR1539273	SE	52	poly(A)	huvec_perturbation	40902905	Huvec_scrambled1_rep1	Huvec_scrambled1_rep1
+HUVEC_scrambled1_rep2	HUVEC_scrambled1_rep2	GSE60217	HUVEC	control	SRR1539277	SE	52	poly(A)	huvec_perturbation	33932904	Huvec_scrambled1_rep2	Huvec_scrambled1_rep2
+HUVEC_scrambled2_rep1	HUVEC_scrambled2_rep1	GSE60217	HUVEC	control	SRR1539274	SE	52	poly(A)	huvec_perturbation	32211623	Huvec_scrambled2_rep1	Huvec_scrambled2_rep1
+HUVEC_scrambled2_rep2	HUVEC_scrambled2_rep2	GSE60217	HUVEC	control	SRR1539278	SE	52	poly(A)	huvec_perturbation	45040154	Huvec_scrambled2_rep2	Huvec_scrambled2_rep2

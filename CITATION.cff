@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying article (in preparation) and the archived release (Zenodo, doi:10.5281/zenodo.24835606)."
+title: "Disentangling global and site-specific A-to-I RNA editing changes across cancers identifies reproducible hypoediting in lung adenocarcinoma — analysis code and derived data"
+type: software
+authors:
+  - family-names: "Ha"
+    given-names: "Hongseok"
+    orcid: "https://orcid.org/0000-0002-0923-9187"
+    affiliation: "Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea"
+version: "1.0.0-d069"
+date-released: "2026-12-04"
+doi: "10.5281/zenodo.24835606"
+license:
+  - MIT
+  - CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24835606"
+    description: "Zenodo version DOI of release 1.0.0-d069 (repository snapshot and data-root deposit)"
+repository-code: "https://github.com/rna-editing-atlas/pan-cancer-rna-editing"
+keywords:
+  - A-to-I RNA editing
+  - ADAR
+  - pan-cancer
+  - tumour–normal comparison
+  - independent validation
+preferred-citation:
+  type: article
+  title: "Disentangling global and site-specific A-to-I RNA editing changes across cancers identifies reproducible hypoediting in lung adenocarcinoma"
+  authors:
+    - family-names: "Ha"
+      given-names: "Hongseok"
+      orcid: "https://orcid.org/0000-0002-0923-9187"
+  status: in-preparation   # replace with the journal reference on publication

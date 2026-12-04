@@ -1,0 +1,4 @@
+element	statistic	replicated	testable	fraction
+coverage matching: 20 thinning replicates	median	363.5	481.0	0.7557172557172558
+coverage matching: 20 thinning replicates	minimum	356.0	481.0	0.7401247401247402
+coverage matching: 20 thinning replicates	maximum	373.0	481.0	0.7754677754677755

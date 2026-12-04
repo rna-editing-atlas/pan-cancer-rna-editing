@@ -1,0 +1,1519 @@
+{
+ "discovery_compPCA": {
+  "var_explained": [
+   0.3540000021457672,
+   0.20800000429153442,
+   0.10999999940395355
+  ],
+  "PC1_loadings": {
+   "endothelial": "0.45",
+   "capillary endothelial": "0.35",
+   "AT1": "0.37",
+   "AT2": "0.38",
+   "fibroblast": "0.19",
+   "smooth muscle/pericyte": "0.38",
+   "macrophage": "0.22",
+   "lymphocyte": "0.21",
+   "lymphatic": "0.2",
+   "ciliated/club": "0.04",
+   "proliferation": "-0.29"
+  },
+  "PC2_loadings": {
+   "endothelial": "0.06",
+   "capillary endothelial": "0.37",
+   "AT1": "0.27",
+   "AT2": "0.24",
+   "fibroblast": "-0.5",
+   "smooth muscle/pericyte": "-0.22",
+   "macrophage": "-0.34",
+   "lymphocyte": "-0.38",
+   "lymphatic": "-0.33",
+   "ciliated/club": "0.21",
+   "proliferation": "-0.13"
+  }
+ },
+ "validation_compPCA": {
+  "var_explained": [
+   0.42899999022483826,
+   0.16899999976158142,
+   0.11500000208616257
+  ],
+  "PC1_loadings": {
+   "endothelial": "0.4",
+   "capillary endothelial": "0.27",
+   "AT1": "0.35",
+   "AT2": "0.33",
+   "fibroblast": "0.06",
+   "smooth muscle/pericyte": "0.38",
+   "macrophage": "0.26",
+   "lymphocyte": "0.23",
+   "lymphatic": "0.29",
+   "ciliated/club": "0.24",
+   "proliferation": "-0.35"
+  },
+  "PC2_loadings": {
+   "endothelial": "0.14",
+   "capillary endothelial": "-0.19",
+   "AT1": "-0.03",
+   "AT2": "-0.2",
+   "fibroblast": "0.51",
+   "smooth muscle/pericyte": "-0.1",
+   "macrophage": "0.38",
+   "lymphocyte": "0.31",
+   "lymphatic": "0.39",
+   "ciliated/club": "-0.36",
+   "proliferation": "0.33"
+  }
+ },
+ "C1": [
+  {
+   "set": "discovery",
+   "variable": "\u0394ADARB1",
+   "rho": 0.652,
+   "ci_low": 0.44,
+   "ci_high": 0.807,
+   "p": 0.0,
+   "n": 58,
+   "bh_within_cohort": 0.0
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394ADAR1",
+   "rho": 0.101,
+   "ci_low": -0.149,
+   "ci_high": 0.341,
+   "p": 0.452,
+   "n": 58,
+   "bh_within_cohort": 0.486
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AEI",
+   "rho": 0.488,
+   "ci_low": 0.282,
+   "ci_high": 0.657,
+   "p": 0.0,
+   "n": 58,
+   "bh_within_cohort": 0.001
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394endothelial",
+   "rho": 0.36,
+   "ci_low": 0.079,
+   "ci_high": 0.612,
+   "p": 0.006,
+   "n": 58,
+   "bh_within_cohort": 0.015
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394capillary endothelial",
+   "rho": 0.216,
+   "ci_low": -0.092,
+   "ci_high": 0.496,
+   "p": 0.104,
+   "n": 58,
+   "bh_within_cohort": 0.162
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AT1",
+   "rho": 0.171,
+   "ci_low": -0.117,
+   "ci_high": 0.429,
+   "p": 0.199,
+   "n": 58,
+   "bh_within_cohort": 0.253
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AT2",
+   "rho": -0.022,
+   "ci_low": -0.296,
+   "ci_high": 0.247,
+   "p": 0.868,
+   "n": 58,
+   "bh_within_cohort": 0.868
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394fibroblast",
+   "rho": 0.252,
+   "ci_low": -0.031,
+   "ci_high": 0.487,
+   "p": 0.056,
+   "n": 58,
+   "bh_within_cohort": 0.098
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394smooth muscle/pericyte",
+   "rho": 0.436,
+   "ci_low": 0.198,
+   "ci_high": 0.645,
+   "p": 0.001,
+   "n": 58,
+   "bh_within_cohort": 0.002
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394macrophage",
+   "rho": 0.438,
+   "ci_low": 0.191,
+   "ci_high": 0.638,
+   "p": 0.001,
+   "n": 58,
+   "bh_within_cohort": 0.002
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394lymphocyte",
+   "rho": 0.284,
+   "ci_low": 0.028,
+   "ci_high": 0.512,
+   "p": 0.031,
+   "n": 58,
+   "bh_within_cohort": 0.061
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394lymphatic",
+   "rho": 0.312,
+   "ci_low": 0.053,
+   "ci_high": 0.54,
+   "p": 0.017,
+   "n": 58,
+   "bh_within_cohort": 0.04
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394ciliated/club",
+   "rho": -0.144,
+   "ci_low": -0.391,
+   "ci_high": 0.107,
+   "p": 0.282,
+   "n": 58,
+   "bh_within_cohort": 0.329
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394proliferation",
+   "rho": -0.201,
+   "ci_low": -0.453,
+   "ci_high": 0.075,
+   "p": 0.13,
+   "n": 58,
+   "bh_within_cohort": 0.183
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ADARB1",
+   "rho": 0.798,
+   "ci_low": 0.575,
+   "ci_high": 0.906,
+   "p": 0.0,
+   "n": 27,
+   "bh_within_cohort": 0.0
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ADAR1",
+   "rho": 0.014,
+   "ci_low": -0.365,
+   "ci_high": 0.363,
+   "p": 0.945,
+   "n": 27,
+   "bh_within_cohort": 0.988
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AEI",
+   "rho": 0.419,
+   "ci_low": -0.043,
+   "ci_high": 0.721,
+   "p": 0.03,
+   "n": 27,
+   "bh_within_cohort": 0.083
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394endothelial",
+   "rho": 0.797,
+   "ci_low": 0.629,
+   "ci_high": 0.876,
+   "p": 0.0,
+   "n": 27,
+   "bh_within_cohort": 0.0
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394capillary endothelial",
+   "rho": 0.243,
+   "ci_low": -0.132,
+   "ci_high": 0.571,
+   "p": 0.222,
+   "n": 27,
+   "bh_within_cohort": 0.518
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AT1",
+   "rho": 0.186,
+   "ci_low": -0.225,
+   "ci_high": 0.556,
+   "p": 0.354,
+   "n": 27,
+   "bh_within_cohort": 0.708
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AT2",
+   "rho": -0.058,
+   "ci_low": -0.425,
+   "ci_high": 0.338,
+   "p": 0.774,
+   "n": 27,
+   "bh_within_cohort": 0.985
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394fibroblast",
+   "rho": 0.062,
+   "ci_low": -0.349,
+   "ci_high": 0.483,
+   "p": 0.758,
+   "n": 27,
+   "bh_within_cohort": 0.985
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394smooth muscle/pericyte",
+   "rho": 0.69,
+   "ci_low": 0.421,
+   "ci_high": 0.812,
+   "p": 0.0,
+   "n": 27,
+   "bh_within_cohort": 0.0
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394macrophage",
+   "rho": 0.164,
+   "ci_low": -0.235,
+   "ci_high": 0.536,
+   "p": 0.413,
+   "n": 27,
+   "bh_within_cohort": 0.723
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394lymphocyte",
+   "rho": 0.003,
+   "ci_low": -0.413,
+   "ci_high": 0.445,
+   "p": 0.988,
+   "n": 27,
+   "bh_within_cohort": 0.988
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394lymphatic",
+   "rho": 0.026,
+   "ci_low": -0.316,
+   "ci_high": 0.388,
+   "p": 0.897,
+   "n": 27,
+   "bh_within_cohort": 0.988
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ciliated/club",
+   "rho": -0.108,
+   "ci_low": -0.496,
+   "ci_high": 0.304,
+   "p": 0.592,
+   "n": 27,
+   "bh_within_cohort": 0.92
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394proliferation",
+   "rho": -0.431,
+   "ci_low": -0.683,
+   "ci_high": -0.094,
+   "p": 0.025,
+   "n": 27,
+   "bh_within_cohort": 0.083
+  }
+ ],
+ "C2": [
+  {
+   "set": "discovery",
+   "variable": "\u0394ADARB1",
+   "rho_with_dADARB1": 1.0,
+   "vif_all14": 1.734,
+   "rho_with_compPC1": 0.529,
+   "rho_with_compPC2": -0.127
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394ADAR1",
+   "rho_with_dADARB1": -0.13,
+   "vif_all14": 2.344,
+   "rho_with_compPC1": -0.285,
+   "rho_with_compPC2": -0.005
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AEI",
+   "rho_with_dADARB1": 0.005,
+   "vif_all14": 2.686,
+   "rho_with_compPC1": -0.3,
+   "rho_with_compPC2": -0.048
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394endothelial",
+   "rho_with_dADARB1": 0.456,
+   "vif_all14": 4.858,
+   "rho_with_compPC1": 0.893,
+   "rho_with_compPC2": -0.034
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394capillary endothelial",
+   "rho_with_dADARB1": 0.24,
+   "vif_all14": 3.116,
+   "rho_with_compPC1": 0.592,
+   "rho_with_compPC2": 0.534
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AT1",
+   "rho_with_dADARB1": 0.317,
+   "vif_all14": 3.596,
+   "rho_with_compPC1": 0.731,
+   "rho_with_compPC2": 0.355
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394AT2",
+   "rho_with_dADARB1": 0.344,
+   "vif_all14": 3.758,
+   "rho_with_compPC1": 0.733,
+   "rho_with_compPC2": 0.264
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394fibroblast",
+   "rho_with_dADARB1": 0.363,
+   "vif_all14": 2.919,
+   "rho_with_compPC1": 0.414,
+   "rho_with_compPC2": -0.737
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394smooth muscle/pericyte",
+   "rho_with_dADARB1": 0.494,
+   "vif_all14": 3.573,
+   "rho_with_compPC1": 0.755,
+   "rho_with_compPC2": -0.287
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394macrophage",
+   "rho_with_dADARB1": 0.373,
+   "vif_all14": 1.825,
+   "rho_with_compPC1": 0.479,
+   "rho_with_compPC2": -0.513
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394lymphocyte",
+   "rho_with_dADARB1": 0.145,
+   "vif_all14": 1.733,
+   "rho_with_compPC1": 0.487,
+   "rho_with_compPC2": -0.558
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394lymphatic",
+   "rho_with_dADARB1": 0.165,
+   "vif_all14": 1.751,
+   "rho_with_compPC1": 0.399,
+   "rho_with_compPC2": -0.479
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394ciliated/club",
+   "rho_with_dADARB1": -0.035,
+   "vif_all14": 1.614,
+   "rho_with_compPC1": 0.027,
+   "rho_with_compPC2": 0.335
+  },
+  {
+   "set": "discovery",
+   "variable": "\u0394proliferation",
+   "rho_with_dADARB1": -0.355,
+   "vif_all14": 1.959,
+   "rho_with_compPC1": -0.478,
+   "rho_with_compPC2": -0.298
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ADARB1",
+   "rho_with_dADARB1": 1.0,
+   "vif_all14": 4.625,
+   "rho_with_compPC1": 0.538,
+   "rho_with_compPC2": -0.104
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ADAR1",
+   "rho_with_dADARB1": -0.323,
+   "vif_all14": 4.621,
+   "rho_with_compPC1": -0.378,
+   "rho_with_compPC2": 0.382
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AEI",
+   "rho_with_dADARB1": -0.025,
+   "vif_all14": 3.454,
+   "rho_with_compPC1": -0.363,
+   "rho_with_compPC2": -0.024
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394endothelial",
+   "rho_with_dADARB1": 0.757,
+   "vif_all14": 10.599,
+   "rho_with_compPC1": 0.682,
+   "rho_with_compPC2": 0.186
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394capillary endothelial",
+   "rho_with_dADARB1": 0.451,
+   "vif_all14": 2.313,
+   "rho_with_compPC1": 0.496,
+   "rho_with_compPC2": -0.252
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AT1",
+   "rho_with_dADARB1": 0.294,
+   "vif_all14": 2.122,
+   "rho_with_compPC1": 0.799,
+   "rho_with_compPC2": -0.018
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394AT2",
+   "rho_with_dADARB1": 0.067,
+   "vif_all14": 3.794,
+   "rho_with_compPC1": 0.348,
+   "rho_with_compPC2": -0.303
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394fibroblast",
+   "rho_with_dADARB1": 0.149,
+   "vif_all14": 2.867,
+   "rho_with_compPC1": 0.113,
+   "rho_with_compPC2": 0.65
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394smooth muscle/pericyte",
+   "rho_with_dADARB1": 0.762,
+   "vif_all14": 11.721,
+   "rho_with_compPC1": 0.784,
+   "rho_with_compPC2": -0.206
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394macrophage",
+   "rho_with_dADARB1": 0.251,
+   "vif_all14": 3.213,
+   "rho_with_compPC1": 0.418,
+   "rho_with_compPC2": 0.529
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394lymphocyte",
+   "rho_with_dADARB1": 0.068,
+   "vif_all14": 2.469,
+   "rho_with_compPC1": 0.524,
+   "rho_with_compPC2": 0.328
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394lymphatic",
+   "rho_with_dADARB1": 0.089,
+   "vif_all14": 3.389,
+   "rho_with_compPC1": 0.447,
+   "rho_with_compPC2": 0.553
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394ciliated/club",
+   "rho_with_dADARB1": 0.195,
+   "vif_all14": 2.713,
+   "rho_with_compPC1": 0.414,
+   "rho_with_compPC2": -0.51
+  },
+  {
+   "set": "validation",
+   "variable": "\u0394proliferation",
+   "rho_with_dADARB1": -0.426,
+   "vif_all14": 5.047,
+   "rho_with_compPC1": -0.75,
+   "rho_with_compPC2": 0.424
+  }
+ ],
+ "C2_rule": {
+  "signatures_with_abs_rho_ge_0.8": {
+   "discovery": [],
+   "validation": []
+  },
+  "VIF_dADARB1_all14": {
+   "discovery": 1.7342284853804621,
+   "validation": 4.624968274329376
+  }
+ },
+ "C3": [
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "endothelial",
+   "partial_rho": 0.588,
+   "ci_low": 0.334,
+   "ci_high": 0.773,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "capillary endothelial",
+   "partial_rho": 0.634,
+   "ci_low": 0.4,
+   "ci_high": 0.794,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "AT1",
+   "partial_rho": 0.64,
+   "ci_low": 0.431,
+   "ci_high": 0.792,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "AT2",
+   "partial_rho": 0.703,
+   "ci_low": 0.513,
+   "ci_high": 0.831,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "fibroblast",
+   "partial_rho": 0.622,
+   "ci_low": 0.361,
+   "ci_high": 0.801,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "smooth muscle/pericyte",
+   "partial_rho": 0.559,
+   "ci_low": 0.322,
+   "ci_high": 0.749,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "macrophage",
+   "partial_rho": 0.586,
+   "ci_low": 0.361,
+   "ci_high": 0.763,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "lymphocyte",
+   "partial_rho": 0.644,
+   "ci_low": 0.433,
+   "ci_high": 0.804,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "lymphatic",
+   "partial_rho": 0.641,
+   "ci_low": 0.438,
+   "ci_high": 0.796,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "ciliated/club",
+   "partial_rho": 0.655,
+   "ci_low": 0.43,
+   "ci_high": 0.808,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "proliferation",
+   "partial_rho": 0.635,
+   "ci_low": 0.406,
+   "ci_high": 0.808,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ADARB1",
+   "given": "compPC1 + compPC2",
+   "partial_rho": 0.558,
+   "ci_low": 0.304,
+   "ci_high": 0.756,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "endothelial",
+   "given": "ADARB1",
+   "partial_rho": 0.092,
+   "ci_low": -0.218,
+   "ci_high": 0.401,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "capillary endothelial",
+   "given": "ADARB1",
+   "partial_rho": 0.08,
+   "ci_low": -0.192,
+   "ci_high": 0.351,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "AT1",
+   "given": "ADARB1",
+   "partial_rho": -0.049,
+   "ci_low": -0.295,
+   "ci_high": 0.214,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "AT2",
+   "given": "ADARB1",
+   "partial_rho": -0.347,
+   "ci_low": -0.54,
+   "ci_high": -0.091,
+   "ci_excludes_0": true,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "fibroblast",
+   "given": "ADARB1",
+   "partial_rho": 0.023,
+   "ci_low": -0.302,
+   "ci_high": 0.319,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "smooth muscle/pericyte",
+   "given": "ADARB1",
+   "partial_rho": 0.172,
+   "ci_low": -0.194,
+   "ci_high": 0.499,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "macrophage",
+   "given": "ADARB1",
+   "partial_rho": 0.276,
+   "ci_low": -0.08,
+   "ci_high": 0.54,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "lymphocyte",
+   "given": "ADARB1",
+   "partial_rho": 0.253,
+   "ci_low": -0.079,
+   "ci_high": 0.5,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "lymphatic",
+   "given": "ADARB1",
+   "partial_rho": 0.274,
+   "ci_low": -0.078,
+   "ci_high": 0.539,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "ciliated/club",
+   "given": "ADARB1",
+   "partial_rho": -0.159,
+   "ci_low": -0.375,
+   "ci_high": 0.058,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "proliferation",
+   "given": "ADARB1",
+   "partial_rho": 0.043,
+   "ci_low": -0.314,
+   "ci_high": 0.39,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "compPC1",
+   "given": "ADARB1",
+   "partial_rho": 0.101,
+   "ci_low": -0.253,
+   "ci_high": 0.432,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "target": "compPC2",
+   "given": "ADARB1",
+   "partial_rho": -0.216,
+   "ci_low": -0.491,
+   "ci_high": 0.109,
+   "ci_excludes_0": false,
+   "n": 58
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "endothelial",
+   "partial_rho": 0.493,
+   "ci_low": 0.077,
+   "ci_high": 0.818,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "capillary endothelial",
+   "partial_rho": 0.795,
+   "ci_low": 0.577,
+   "ci_high": 0.911,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "AT1",
+   "partial_rho": 0.791,
+   "ci_low": 0.539,
+   "ci_high": 0.906,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "AT2",
+   "partial_rho": 0.805,
+   "ci_low": 0.591,
+   "ci_high": 0.909,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "fibroblast",
+   "partial_rho": 0.799,
+   "ci_low": 0.568,
+   "ci_high": 0.908,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "smooth muscle/pericyte",
+   "partial_rho": 0.581,
+   "ci_low": 0.295,
+   "ci_high": 0.811,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "macrophage",
+   "partial_rho": 0.792,
+   "ci_low": 0.524,
+   "ci_high": 0.907,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "lymphocyte",
+   "partial_rho": 0.8,
+   "ci_low": 0.571,
+   "ci_high": 0.907,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "lymphatic",
+   "partial_rho": 0.799,
+   "ci_low": 0.573,
+   "ci_high": 0.91,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "ciliated/club",
+   "partial_rho": 0.84,
+   "ci_low": 0.66,
+   "ci_high": 0.925,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "proliferation",
+   "partial_rho": 0.752,
+   "ci_low": 0.455,
+   "ci_high": 0.901,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ADARB1",
+   "given": "compPC1 + compPC2",
+   "partial_rho": 0.75,
+   "ci_low": 0.423,
+   "ci_high": 0.893,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "endothelial",
+   "given": "ADARB1",
+   "partial_rho": 0.491,
+   "ci_low": 0.102,
+   "ci_high": 0.752,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "capillary endothelial",
+   "given": "ADARB1",
+   "partial_rho": -0.218,
+   "ci_low": -0.56,
+   "ci_high": 0.237,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "AT1",
+   "given": "ADARB1",
+   "partial_rho": -0.085,
+   "ci_low": -0.477,
+   "ci_high": 0.391,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "AT2",
+   "given": "ADARB1",
+   "partial_rho": -0.185,
+   "ci_low": -0.531,
+   "ci_high": 0.252,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "fibroblast",
+   "given": "ADARB1",
+   "partial_rho": -0.095,
+   "ci_low": -0.49,
+   "ci_high": 0.336,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "smooth muscle/pericyte",
+   "given": "ADARB1",
+   "partial_rho": 0.21,
+   "ci_low": -0.173,
+   "ci_high": 0.604,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "macrophage",
+   "given": "ADARB1",
+   "partial_rho": -0.062,
+   "ci_low": -0.409,
+   "ci_high": 0.315,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "lymphocyte",
+   "given": "ADARB1",
+   "partial_rho": -0.086,
+   "ci_low": -0.519,
+   "ci_high": 0.403,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "lymphatic",
+   "given": "ADARB1",
+   "partial_rho": -0.075,
+   "ci_low": -0.438,
+   "ci_high": 0.337,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "ciliated/club",
+   "given": "ADARB1",
+   "partial_rho": -0.446,
+   "ci_low": -0.719,
+   "ci_high": -0.027,
+   "ci_excludes_0": true,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "proliferation",
+   "given": "ADARB1",
+   "partial_rho": -0.167,
+   "ci_low": -0.581,
+   "ci_high": 0.236,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "compPC1",
+   "given": "ADARB1",
+   "partial_rho": -0.03,
+   "ci_low": -0.398,
+   "ci_high": 0.438,
+   "ci_excludes_0": false,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "target": "compPC2",
+   "given": "ADARB1",
+   "partial_rho": 0.055,
+   "ci_low": -0.382,
+   "ci_high": 0.441,
+   "ci_excludes_0": false,
+   "n": 27
+  }
+ ],
+ "C3_rule": {
+  "discovery": {
+   "ADARB1_given_compPC_excludes_0": true,
+   "composition_given_ADARB1_excluding_0": [
+    "AT2"
+   ]
+  },
+  "validation": {
+   "ADARB1_given_compPC_excludes_0": true,
+   "composition_given_ADARB1_excluding_0": [
+    "endothelial",
+    "ciliated/club"
+   ]
+  }
+ },
+ "C4": [
+  {
+   "set": "discovery",
+   "group": "normal",
+   "association": "ADARB1",
+   "rank_rho": 0.811,
+   "ci_low": 0.692,
+   "ci_high": 0.889,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.649
+  },
+  {
+   "set": "discovery",
+   "group": "normal",
+   "association": "endothelial",
+   "rank_rho": 0.682,
+   "ci_low": 0.493,
+   "ci_high": 0.805,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.649
+  },
+  {
+   "set": "discovery",
+   "group": "normal",
+   "association": "ADARB1 | endothelial",
+   "rank_rho": 0.663,
+   "ci_low": 0.441,
+   "ci_high": 0.807,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.649
+  },
+  {
+   "set": "discovery",
+   "group": "normal",
+   "association": "endothelial | ADARB1",
+   "rank_rho": 0.349,
+   "ci_low": 0.085,
+   "ci_high": 0.565,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.649
+  },
+  {
+   "set": "discovery",
+   "group": "tumour",
+   "association": "ADARB1",
+   "rank_rho": 0.664,
+   "ci_low": 0.438,
+   "ci_high": 0.823,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.491
+  },
+  {
+   "set": "discovery",
+   "group": "tumour",
+   "association": "endothelial",
+   "rank_rho": 0.492,
+   "ci_low": 0.264,
+   "ci_high": 0.678,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.491
+  },
+  {
+   "set": "discovery",
+   "group": "tumour",
+   "association": "ADARB1 | endothelial",
+   "rank_rho": 0.556,
+   "ci_low": 0.302,
+   "ci_high": 0.762,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.491
+  },
+  {
+   "set": "discovery",
+   "group": "tumour",
+   "association": "endothelial | ADARB1",
+   "rank_rho": 0.255,
+   "ci_low": -0.057,
+   "ci_high": 0.516,
+   "n_libraries": 58,
+   "rho_ADARB1_endothelial": 0.491
+  },
+  {
+   "set": "validation",
+   "group": "normal",
+   "association": "ADARB1",
+   "rank_rho": 0.876,
+   "ci_low": 0.678,
+   "ci_high": 0.969,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.569
+  },
+  {
+   "set": "validation",
+   "group": "normal",
+   "association": "endothelial",
+   "rank_rho": 0.706,
+   "ci_low": 0.404,
+   "ci_high": 0.877,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.569
+  },
+  {
+   "set": "validation",
+   "group": "normal",
+   "association": "ADARB1 | endothelial",
+   "rank_rho": 0.815,
+   "ci_low": 0.52,
+   "ci_high": 0.957,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.569
+  },
+  {
+   "set": "validation",
+   "group": "normal",
+   "association": "endothelial | ADARB1",
+   "rank_rho": 0.524,
+   "ci_low": 0.066,
+   "ci_high": 0.83,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.569
+  },
+  {
+   "set": "validation",
+   "group": "tumour",
+   "association": "ADARB1",
+   "rank_rho": 0.748,
+   "ci_low": 0.478,
+   "ci_high": 0.897,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.686
+  },
+  {
+   "set": "validation",
+   "group": "tumour",
+   "association": "endothelial",
+   "rank_rho": 0.722,
+   "ci_low": 0.424,
+   "ci_high": 0.882,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.686
+  },
+  {
+   "set": "validation",
+   "group": "tumour",
+   "association": "ADARB1 | endothelial",
+   "rank_rho": 0.503,
+   "ci_low": 0.047,
+   "ci_high": 0.789,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.686
+  },
+  {
+   "set": "validation",
+   "group": "tumour",
+   "association": "endothelial | ADARB1",
+   "rank_rho": 0.433,
+   "ci_low": 0.04,
+   "ci_high": 0.743,
+   "n_libraries": 27,
+   "rho_ADARB1_endothelial": 0.686
+  }
+ ],
+ "C5": [
+  {
+   "model": "PD primary (reference)",
+   "covariates": 3,
+   "testable_decreases": 318,
+   "replicated_decreases": 166,
+   "replicated_increases": 14,
+   "median_retention_decreases": 1.059,
+   "median_retention_increases": 0.45
+  },
+  {
+   "model": "(a) \u0394ADARB1",
+   "covariates": 1,
+   "testable_decreases": 318,
+   "replicated_decreases": 0,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.288,
+   "median_retention_increases": 0.397
+  },
+  {
+   "model": "(b) \u0394endothelial + \u0394AT1 + \u0394AT2",
+   "covariates": 3,
+   "testable_decreases": 318,
+   "replicated_decreases": 0,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.345,
+   "median_retention_increases": -0.02
+  },
+  {
+   "model": "(c) composition PC1 + PC2",
+   "covariates": 2,
+   "testable_decreases": 318,
+   "replicated_decreases": 195,
+   "replicated_increases": 56,
+   "median_retention_decreases": 1.0,
+   "median_retention_increases": 1.0
+  },
+  {
+   "model": "(d) primary + \u0394endothelial",
+   "covariates": 4,
+   "testable_decreases": 318,
+   "replicated_decreases": 1,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.376,
+   "median_retention_increases": 0.19
+  },
+  {
+   "model": "(e) primary + \u0394ADARB1",
+   "covariates": 4,
+   "testable_decreases": 318,
+   "replicated_decreases": 3,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.358,
+   "median_retention_increases": 0.062
+  }
+ ],
+ "C6": [
+  {
+   "statistic": "rho_dADARB1",
+   "set": "591 decreases",
+   "sites": 555,
+   "median": 0.2,
+   "background_sites": 13835,
+   "background_median": -0.008,
+   "difference": 0.209,
+   "ci_low": 0.19,
+   "ci_high": 0.237,
+   "mannwhitney_p": 0.0
+  },
+  {
+   "statistic": "rho_dADARB1",
+   "set": "467 increases",
+   "sites": 405,
+   "median": -0.098,
+   "background_sites": 13835,
+   "background_median": -0.008,
+   "difference": -0.089,
+   "ci_low": -0.112,
+   "ci_high": -0.066,
+   "mannwhitney_p": 0.0
+  },
+  {
+   "statistic": "rho_dendothelial",
+   "set": "591 decreases",
+   "sites": 555,
+   "median": 0.132,
+   "background_sites": 13835,
+   "background_median": -0.027,
+   "difference": 0.159,
+   "ci_low": 0.144,
+   "ci_high": 0.18,
+   "mannwhitney_p": 0.0
+  },
+  {
+   "statistic": "rho_dendothelial",
+   "set": "467 increases",
+   "sites": 405,
+   "median": -0.123,
+   "background_sites": 13835,
+   "background_median": -0.027,
+   "difference": -0.096,
+   "ci_low": -0.128,
+   "ci_high": -0.077,
+   "mannwhitney_p": 0.0
+  },
+  {
+   "statistic": "partial_rho_dADARB1_given_dendothelial",
+   "set": "591 decreases",
+   "sites": 555,
+   "median": 0.162,
+   "background_sites": 13835,
+   "background_median": 0.006,
+   "difference": 0.156,
+   "ci_low": 0.139,
+   "ci_high": 0.178,
+   "mannwhitney_p": 0.0
+  },
+  {
+   "statistic": "partial_rho_dADARB1_given_dendothelial",
+   "set": "467 increases",
+   "sites": 405,
+   "median": -0.041,
+   "background_sites": 13835,
+   "background_median": 0.006,
+   "difference": -0.047,
+   "ci_low": -0.076,
+   "ci_high": -0.03,
+   "mannwhitney_p": 0.0
+  }
+ ],
+ "C9_summary": {
+  "leave_one_gene_out_min": 187,
+  "leave_one_gene_out_max": 196,
+  "most_influential_gene": "MAGT1",
+  "genes": 198,
+  "max_sites_per_gene": 20,
+  "top_gene": "FTX"
+ },
+ "C9_other": [
+  {
+   "analysis": "(b) exclude the 10 genes with most decrease sites",
+   "excluded": "FTX (20), EIF2S3 (19), ECHDC2 (16), FGD5-AS1 (14), MAGT1 (13), EIF2AK2 (13), ENSG00000242588 (12), MDM4 (12), APOBEC3C;ENSG00000284554 (10), NIBAN1 (10)",
+   "excluded_decrease_sites": 139.0,
+   "replicated_decreases": 135,
+   "testable_decreases": 247,
+   "frac": NaN,
+   "ci_low": NaN,
+   "ci_high": NaN
+  },
+  {
+   "analysis": "(c) by region",
+   "excluded": "UTR3",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 162,
+   "testable_decreases": 268,
+   "frac": 0.604,
+   "ci_low": 0.543,
+   "ci_high": 0.663
+  },
+  {
+   "analysis": "(c) by region",
+   "excluded": "exon_nc",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 23,
+   "testable_decreases": 35,
+   "frac": 0.657,
+   "ci_low": 0.478,
+   "ci_high": 0.809
+  },
+  {
+   "analysis": "(c) by region",
+   "excluded": "CDS",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 10,
+   "testable_decreases": 13,
+   "frac": 0.769,
+   "ci_low": 0.462,
+   "ci_high": 0.95
+  },
+  {
+   "analysis": "(c) by region",
+   "excluded": "intron",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 1,
+   "testable_decreases": 1,
+   "frac": 1.0,
+   "ci_low": 0.025,
+   "ci_high": 1.0
+  },
+  {
+   "analysis": "(c) by region",
+   "excluded": "UTR5",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 0,
+   "testable_decreases": 1,
+   "frac": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.975
+  },
+  {
+   "analysis": "(c) by repeat_class",
+   "excluded": "Alu",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 171,
+   "testable_decreases": 287,
+   "frac": 0.596,
+   "ci_low": 0.537,
+   "ci_high": 0.653
+  },
+  {
+   "analysis": "(c) by repeat_class",
+   "excluded": "nonrepetitive",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 16,
+   "testable_decreases": 21,
+   "frac": 0.762,
+   "ci_low": 0.528,
+   "ci_high": 0.918
+  },
+  {
+   "analysis": "(c) by repeat_class",
+   "excluded": "repetitive_nonAlu",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 9,
+   "testable_decreases": 10,
+   "frac": 0.9,
+   "ci_low": 0.555,
+   "ci_high": 0.997
+  },
+  {
+   "analysis": "(d) exclude the 3 patients with the most negative mean \u0394logit",
+   "excluded": "GSE87340_1942, GSE87340_1790, GSE87340_1405",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 160,
+   "testable_decreases": 314,
+   "frac": NaN,
+   "ci_low": NaN,
+   "ci_high": NaN
+  },
+  {
+   "analysis": "(d) exclude the 3 patients with the least negative mean \u0394logit",
+   "excluded": "GSE87340_2502, GSE87340_346, GSE87340_113",
+   "excluded_decrease_sites": NaN,
+   "replicated_decreases": 187,
+   "testable_decreases": 316,
+   "frac": NaN,
+   "ci_low": NaN,
+   "ci_high": NaN
+  }
+ ],
+ "C9_top10pct_share_D051": {
+  "gate3": 0.405,
+  "gate3b": 0.453
+ }
+}

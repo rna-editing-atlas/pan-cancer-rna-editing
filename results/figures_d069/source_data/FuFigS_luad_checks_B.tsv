@@ -1,0 +1,19 @@
+variable	set	outcome	statistic	estimate	ci95_low	ci95_high	p	n
+ΔADARB1	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.6524039496754745	0.4384446830415658	0.8020689732007392	2.8783763512273677e-08	58
+ΔADAR1	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.1008028545941124	-0.1427326299626896	0.3382076401557766	0.4515095498981752	58
+ΔAEI	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.4884493524870036	0.2668119918248858	0.665041010917666	0.0001002732983481	58
+Δendothelial	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.3599926174290196	0.0666880243968004	0.601581815026164	0.0055089148620602	58
+Δalveolar	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.0569996001107385	-0.2390778917207161	0.3418942625422231	0.6708424243795836	58
+Δstromal	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.2201544187763388	-0.0568984843641985	0.4637785614381079	0.0967956634841517	58
+Δimmune	discovery	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.2634655018610231	-0.0010863615294519	0.5267169758311016	0.0456870623973066	58
+ΔADARB1 | Δendothelial, Δalveolar	discovery	patient mean Δlogit over 591 decrease candidates	partial Spearman rho (rank residuals)	0.6291648545182856	0.4246530377246463	0.7751648018580092		58
+Δendothelial | ΔADARB1	discovery	patient mean Δlogit over 591 decrease candidates	partial Spearman rho (rank residuals)	0.092350893831465	-0.2123870223329683	0.3987668198109618		58
+ΔADARB1	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.797924297924298	0.5612236413877802	0.90848290421024	6.186797067248487e-07	27
+ΔADAR1	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.014041514041514	-0.3732475147185198	0.3766500783478764	0.9445815905072582	27
+ΔAEI	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.4188034188034188	-0.040855275020254	0.7177134688286765	0.0296854930068015	27
+Δendothelial	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	0.7973137973137973	0.626022774116919	0.8762758827577853	6.40170058359548e-07	27
+Δalveolar	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	-0.0097680097680097	-0.3984116515945003	0.3878086430353911	0.9614330285800402	27
+Δstromal	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	-0.0647130647130647	-0.4672663594840395	0.3512314203854338	0.7484499197925274	27
+Δimmune	validation	patient mean Δlogit over 591 decrease candidates	Spearman rho	-0.0268620268620268	-0.4389478196194435	0.4065729446245412	0.8941948368835394	27
+ΔADARB1 | Δendothelial, Δalveolar	validation	patient mean Δlogit over 591 decrease candidates	partial Spearman rho (rank residuals)	0.508862044736669	0.1051262795618439	0.8164700164038399		27
+Δendothelial | ΔADARB1	validation	patient mean Δlogit over 591 decrease candidates	partial Spearman rho (rank residuals)	0.4907331385270324	0.1311300291162795	0.7499597535318412		27

@@ -1,0 +1,54 @@
+{
+ "pairs": 27,
+ "excluded": [],
+ "M0": {
+  "universe_mismatch": 0,
+  "max_abs_effect_diff": 5.26731459116192e-07,
+  "max_abs_se_diff": 6.268889268801203e-07,
+  "n_mismatch": 0,
+  "new": {
+   "testable": 318,
+   "replicated": 196,
+   "same_direction": 296
+  },
+  "frozen_table": {
+   "testable": 318,
+   "replicated": 196,
+   "same_direction": 296
+  }
+ },
+ "PD1": {
+  "universe_mismatch": 0,
+  "max_abs_effect_diff": 1.3354704272439122e-06,
+  "max_abs_se_diff": 7.033798843369965e-07,
+  "n_mismatch": 0,
+  "new": {
+   "testable": 318,
+   "replicated": 166,
+   "same_direction": 299
+  },
+  "frozen_table": {
+   "testable": 318,
+   "replicated": 166,
+   "same_direction": 299
+  }
+ },
+ "M1": {
+  "universe_mismatch": 0,
+  "max_abs_effect_diff": 7.09131112053285e-07,
+  "max_abs_se_diff": 5.866372023710653e-07,
+  "n_mismatch": 0,
+  "new": {
+   "testable": 318,
+   "replicated": 189,
+   "same_direction": 299
+  },
+  "frozen_table": {
+   "testable": 318,
+   "replicated": 189,
+   "same_direction": 299
+  }
+ },
+ "float32_M0_max_abs_effect_diff": 2.220446049250313e-16,
+ "GATE_V0": "PASS"
+}

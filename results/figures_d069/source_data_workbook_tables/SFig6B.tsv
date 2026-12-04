@@ -1,0 +1,8 @@
+label	model	discovery_sites_meta_fdr05	validation_sites_meta_fdr05
+unadjusted	M0_unadjusted	2656	442
+depth	PD4_ddepth_only	1598	452
+AEI	PD2_dAEI_only	594	125
+ADAR1	PD3_dADAR1_only	144	27
+AEI + ADAR1 + depth	PD1_dAEI+dADAR1+ddepth	60	46
+LOCO-chr index + ADAR1 + depth	PD6_dLOCOchr+dADAR1+ddepth	69	37
+ADAR1 + ADARB1 + depth	PD8_dADAR1+dADARB1+ddepth	72	12

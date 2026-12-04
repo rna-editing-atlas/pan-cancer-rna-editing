@@ -1,0 +1,5 @@
+set	outcome	variable	rho	p	n
+discovery	patient mean Δlogit (591)	Δlog10 usable read pairs	0.2732474084099788	0.03795263762865819	58
+discovery	patient mean Δlogit (591)	Δmeasurable union sites (>=20 reads)	0.2282752468547172	0.08480093282589349	58
+validation	patient mean Δlogit (591)	Δlog10 usable read pairs	0.41086691086691085	0.03325921707085437	27
+validation	patient mean Δlogit (591)	Δmeasurable union sites (>=20 reads)	0.4566544566544566	0.01664693256848221	27

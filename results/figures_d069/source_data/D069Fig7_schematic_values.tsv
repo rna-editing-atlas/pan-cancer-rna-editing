@@ -1,0 +1,8 @@
+item	value_printed	source
+LUAD discovery decreases	591 sites	Supplementary Table cancerlevel / Fig. 2
+GSE87340 replicated / testable	196/318	a02_log.json
+GSE140343 replicated / testable	395/481	v01_GSE140343_log.json
+replicated in both cohorts separately	172	v01_GSE140343_log.json V7
+per-patient Spearman rho, mean change at decreases vs change in ADARB1 (discovery, GSE87340, GSE140343)	0.65, 0.80, 0.69	Fig. 3D; manuscript Results
+single-cell full-length data	3 patients	Supplementary Table singlecell
+single-nucleus data	23 patients	Supplementary Table singlecell

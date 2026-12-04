@@ -1,0 +1,16 @@
+{
+ "binding_vs_A2_response_informative_candidates": {
+  "table_[[resp&bind,resp&nobind],[nonresp&bind,nonresp&nobind]]": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    39
+   ]
+  ],
+  "fisher_or": null,
+  "fisher_p": 1.0
+ }
+}

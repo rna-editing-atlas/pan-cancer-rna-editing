@@ -1,0 +1,335 @@
+{
+ "script": "f01",
+ "started": "2026-11-22 16:39:56",
+ "samples": {
+  "tumour_01A_one_per_patient": 513,
+  "normal_11": 59
+ },
+ "complete_cases": {
+  "n": 482,
+  "missing_purity": 13,
+  "missing_age": 19,
+  "missing_sex": 0
+ },
+ "targets": {
+  "ADAR": {
+   "in_matrix": true,
+   "frac_tumours_cpm_ge1": 1.0,
+   "median_cpm": 492.6166796471058
+  },
+  "ADARB1": {
+   "in_matrix": true,
+   "frac_tumours_cpm_ge1": 1.0,
+   "median_cpm": 21.491490381873426
+  },
+  "ADARB2": {
+   "in_matrix": true,
+   "frac_tumours_cpm_ge1": 0.29434697855750486,
+   "median_cpm": 0.4992907027565354
+  }
+ },
+ "universe": {
+  "TFs_listed": 1639,
+  "TFs_expressed": 1308,
+  "targets_screened": [
+   "ADAR",
+   "ADARB1",
+   "ADARB2"
+  ]
+ },
+ "expression_PCs": {
+  "genes": 14892,
+  "var_explained_first10": [
+   0.0965,
+   0.0771,
+   0.0663,
+   0.0517,
+   0.0409,
+   0.03,
+   0.0253,
+   0.0224,
+   0.0169,
+   0.0158
+  ]
+ },
+ "X_candidates_by_K": {
+  "ADAR": {
+   "0": 846,
+   "5": 189,
+   "10": 147,
+   "20": 68
+  },
+  "ADARB1": {
+   "0": 755,
+   "5": 49,
+   "10": 13,
+   "20": 3
+  },
+  "ADARB2": {
+   "0": 466,
+   "5": 12,
+   "10": 1,
+   "20": 0
+  }
+ },
+ "D2_pairs": 58,
+ "D2_targets": [
+  {
+   "gene": "ADAR",
+   "pairs": 58,
+   "median_log2fc": 0.7371,
+   "frac_lower": 0.1552,
+   "p": 0.0,
+   "fdr": 0.0
+  },
+  {
+   "gene": "ADARB1",
+   "pairs": 58,
+   "median_log2fc": -1.4602,
+   "frac_lower": 0.931,
+   "p": 0.0,
+   "fdr": 0.0
+  },
+  {
+   "gene": "ADARB2",
+   "pairs": 58,
+   "median_log2fc": -0.9721,
+   "frac_lower": 0.7759,
+   "p": 0.0,
+   "fdr": 0.0
+  }
+ ],
+ "D1_summary": {
+  "ADAR": {
+   "tested": 1308,
+   "fdr05": 147,
+   "candidates": 147,
+   "candidates_pos": 114,
+   "candidates_K0": 846
+  },
+  "ADARB1": {
+   "tested": 1308,
+   "fdr05": 13,
+   "candidates": 13,
+   "candidates_pos": 5,
+   "candidates_K0": 755
+  },
+  "ADARB2": {
+   "tested": 1308,
+   "fdr05": 1,
+   "candidates": 1,
+   "candidates_pos": 1,
+   "candidates_K0": 466
+  }
+ },
+ "D1_top_ADAR": [
+  {
+   "tf": "ZNF687",
+   "beta": 0.6411,
+   "fdr": 0.0,
+   "prho": 0.6005,
+   "beta_K0": 0.7343
+  },
+  {
+   "tf": "GATAD2B",
+   "beta": 0.6213,
+   "fdr": 0.0,
+   "prho": 0.5256,
+   "beta_K0": 0.723
+  },
+  {
+   "tf": "ASH1L",
+   "beta": 0.7831,
+   "fdr": 0.0,
+   "prho": 0.5398,
+   "beta_K0": 0.7597
+  },
+  {
+   "tf": "ZBTB7B",
+   "beta": 0.4863,
+   "fdr": 0.0,
+   "prho": 0.5037,
+   "beta_K0": 0.583
+  },
+  {
+   "tf": "USF1",
+   "beta": 0.4908,
+   "fdr": 0.0,
+   "prho": 0.4166,
+   "beta_K0": 0.1647
+  },
+  {
+   "tf": "STAT1",
+   "beta": 0.4707,
+   "fdr": 0.0,
+   "prho": 0.3929,
+   "beta_K0": 0.6801
+  },
+  {
+   "tf": "BATF2",
+   "beta": 0.3541,
+   "fdr": 0.0,
+   "prho": 0.336,
+   "beta_K0": 0.3461
+  },
+  {
+   "tf": "ELK4",
+   "beta": 0.3944,
+   "fdr": 0.0,
+   "prho": 0.3512,
+   "beta_K0": 0.6328
+  },
+  {
+   "tf": "ETV7",
+   "beta": 0.2966,
+   "fdr": 0.0,
+   "prho": 0.3316,
+   "beta_K0": 0.2356
+  },
+  {
+   "tf": "SP110",
+   "beta": 0.3905,
+   "fdr": 0.0,
+   "prho": 0.4515,
+   "beta_K0": 0.4505
+  },
+  {
+   "tf": "SP100",
+   "beta": 0.3473,
+   "fdr": 0.0,
+   "prho": 0.3118,
+   "beta_K0": 0.284
+  },
+  {
+   "tf": "SETDB1",
+   "beta": 0.4544,
+   "fdr": 0.0,
+   "prho": 0.4737,
+   "beta_K0": 0.626
+  },
+  {
+   "tf": "MEF2D",
+   "beta": 0.4242,
+   "fdr": 0.0,
+   "prho": 0.3702,
+   "beta_K0": 0.6422
+  },
+  {
+   "tf": "PLSCR1",
+   "beta": 0.3249,
+   "fdr": 0.0,
+   "prho": 0.2413,
+   "beta_K0": 0.1989
+  },
+  {
+   "tf": "CREB3L4",
+   "beta": 0.2741,
+   "fdr": 0.0,
+   "prho": 0.2969,
+   "beta_K0": 0.1507
+  }
+ ],
+ "D1_top_ADARB1": [
+  {
+   "tf": "ZNF354A",
+   "beta": 0.1498,
+   "fdr": 0.0232,
+   "prho": 0.1948,
+   "beta_K0": 0.1929
+  },
+  {
+   "tf": "BACH1",
+   "beta": 0.1757,
+   "fdr": 0.0257,
+   "prho": 0.1719,
+   "beta_K0": 0.1567
+  },
+  {
+   "tf": "RARB",
+   "beta": -0.179,
+   "fdr": 0.0305,
+   "prho": -0.1727,
+   "beta_K0": -0.1584
+  },
+  {
+   "tf": "MECOM",
+   "beta": -0.1622,
+   "fdr": 0.0385,
+   "prho": -0.1905,
+   "beta_K0": -0.0224
+  },
+  {
+   "tf": "KLF7",
+   "beta": -0.1755,
+   "fdr": 0.0385,
+   "prho": -0.1989,
+   "beta_K0": 0.0943
+  },
+  {
+   "tf": "REL",
+   "beta": -0.1591,
+   "fdr": 0.0434,
+   "prho": -0.1866,
+   "beta_K0": 0.1262
+  },
+  {
+   "tf": "PIN1",
+   "beta": -0.1616,
+   "fdr": 0.0434,
+   "prho": -0.1527,
+   "beta_K0": -0.1668
+  },
+  {
+   "tf": "ZBTB24",
+   "beta": 0.1318,
+   "fdr": 0.0434,
+   "prho": 0.2093,
+   "beta_K0": 0.3236
+  },
+  {
+   "tf": "RBAK",
+   "beta": 0.1827,
+   "fdr": 0.0434,
+   "prho": 0.2005,
+   "beta_K0": 0.3566
+  },
+  {
+   "tf": "ZBTB11",
+   "beta": -0.1453,
+   "fdr": 0.0434,
+   "prho": -0.1537,
+   "beta_K0": 0.1115
+  },
+  {
+   "tf": "IKZF2",
+   "beta": -0.1332,
+   "fdr": 0.0434,
+   "prho": -0.1631,
+   "beta_K0": 0.0186
+  },
+  {
+   "tf": "AEBP1",
+   "beta": 0.2969,
+   "fdr": 0.0444,
+   "prho": 0.1907,
+   "beta_K0": 0.5297
+  },
+  {
+   "tf": "CXXC4",
+   "beta": -0.1256,
+   "fdr": 0.0461,
+   "prho": -0.1568,
+   "beta_K0": -0.0453
+  }
+ ],
+ "D1_top_ADARB2": [
+  {
+   "tf": "CHCHD3",
+   "beta": 0.266,
+   "fdr": 0.0395,
+   "prho": 0.1378,
+   "beta_K0": 0.0893
+  }
+ ],
+ "finished": "2026-11-22 16:40:41"
+}

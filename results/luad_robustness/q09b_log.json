@@ -1,0 +1,331 @@
+{
+ "compare": [
+  {
+   "set": "gate3",
+   "model": "M0_unadjusted",
+   "loco_model": false,
+   "meta_fdr05_original": 2656,
+   "meta_fdr05_fixed": 2656,
+   "overlap_with_primary_original": 26,
+   "overlap_with_primary_fixed": 26,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M1_primary_AEI+ADAR1+depth",
+   "loco_model": false,
+   "meta_fdr05_original": 39,
+   "meta_fdr05_fixed": 39,
+   "overlap_with_primary_original": 39,
+   "overlap_with_primary_fixed": 39,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M2_AEI_only",
+   "loco_model": false,
+   "meta_fdr05_original": 572,
+   "meta_fdr05_fixed": 572,
+   "overlap_with_primary_original": 31,
+   "overlap_with_primary_fixed": 31,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M3_ADAR1_only",
+   "loco_model": false,
+   "meta_fdr05_original": 132,
+   "meta_fdr05_fixed": 132,
+   "overlap_with_primary_original": 33,
+   "overlap_with_primary_fixed": 33,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M4_depth_only",
+   "loco_model": false,
+   "meta_fdr05_original": 1553,
+   "meta_fdr05_fixed": 1553,
+   "overlap_with_primary_original": 26,
+   "overlap_with_primary_fixed": 26,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M5_primary+ADARB1",
+   "loco_model": false,
+   "meta_fdr05_original": 10,
+   "meta_fdr05_fixed": 10,
+   "overlap_with_primary_original": 7,
+   "overlap_with_primary_fixed": 7,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "M6_LOCOchr_index+ADAR1+depth",
+   "loco_model": true,
+   "meta_fdr05_original": 84,
+   "meta_fdr05_fixed": 62,
+   "overlap_with_primary_original": 26,
+   "overlap_with_primary_fixed": 35,
+   "max_abs_diff_any_column": 22.0
+  },
+  {
+   "set": "gate3",
+   "model": "M7_LOCOchr_index_only",
+   "loco_model": true,
+   "meta_fdr05_original": 2023,
+   "meta_fdr05_fixed": 741,
+   "overlap_with_primary_original": 26,
+   "overlap_with_primary_fixed": 28,
+   "max_abs_diff_any_column": 1282.0
+  },
+  {
+   "set": "gate3",
+   "model": "M8_expression_only_ADAR1+ADARB1+depth",
+   "loco_model": false,
+   "meta_fdr05_original": 28,
+   "meta_fdr05_fixed": 28,
+   "overlap_with_primary_original": 11,
+   "overlap_with_primary_fixed": 11,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD1_dAEI+dADAR1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 60,
+   "meta_fdr05_fixed": 60,
+   "overlap_with_primary_original": 15,
+   "overlap_with_primary_fixed": 15,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD2_dAEI_only",
+   "loco_model": false,
+   "meta_fdr05_original": 594,
+   "meta_fdr05_fixed": 594,
+   "overlap_with_primary_original": 28,
+   "overlap_with_primary_fixed": 28,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD3_dADAR1_only",
+   "loco_model": false,
+   "meta_fdr05_original": 144,
+   "meta_fdr05_fixed": 144,
+   "overlap_with_primary_original": 22,
+   "overlap_with_primary_fixed": 22,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD4_ddepth_only",
+   "loco_model": false,
+   "meta_fdr05_original": 1598,
+   "meta_fdr05_fixed": 1598,
+   "overlap_with_primary_original": 25,
+   "overlap_with_primary_fixed": 25,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD5_dAEI+dADAR1+dADARB1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 16,
+   "meta_fdr05_fixed": 16,
+   "overlap_with_primary_original": 5,
+   "overlap_with_primary_fixed": 5,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD6_dLOCOchr+dADAR1+ddepth",
+   "loco_model": true,
+   "meta_fdr05_original": 147,
+   "meta_fdr05_fixed": 69,
+   "overlap_with_primary_original": 20,
+   "overlap_with_primary_fixed": 14,
+   "max_abs_diff_any_column": 78.0
+  },
+  {
+   "set": "gate3",
+   "model": "PD8_dADAR1+dADARB1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 72,
+   "meta_fdr05_fixed": 72,
+   "overlap_with_primary_original": 10,
+   "overlap_with_primary_fixed": 10,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M0_unadjusted",
+   "loco_model": false,
+   "meta_fdr05_original": 442,
+   "meta_fdr05_fixed": 442,
+   "overlap_with_primary_original": 7,
+   "overlap_with_primary_fixed": 7,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M1_primary_AEI+ADAR1+depth",
+   "loco_model": false,
+   "meta_fdr05_original": 19,
+   "meta_fdr05_fixed": 19,
+   "overlap_with_primary_original": 19,
+   "overlap_with_primary_fixed": 19,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M2_AEI_only",
+   "loco_model": false,
+   "meta_fdr05_original": 97,
+   "meta_fdr05_fixed": 97,
+   "overlap_with_primary_original": 13,
+   "overlap_with_primary_fixed": 13,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M3_ADAR1_only",
+   "loco_model": false,
+   "meta_fdr05_original": 26,
+   "meta_fdr05_fixed": 26,
+   "overlap_with_primary_original": 11,
+   "overlap_with_primary_fixed": 11,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M4_depth_only",
+   "loco_model": false,
+   "meta_fdr05_original": 409,
+   "meta_fdr05_fixed": 409,
+   "overlap_with_primary_original": 8,
+   "overlap_with_primary_fixed": 8,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M5_primary+ADARB1",
+   "loco_model": false,
+   "meta_fdr05_original": 4,
+   "meta_fdr05_fixed": 4,
+   "overlap_with_primary_original": 2,
+   "overlap_with_primary_fixed": 2,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M6_LOCOchr_index+ADAR1+depth",
+   "loco_model": true,
+   "meta_fdr05_original": 14,
+   "meta_fdr05_fixed": 16,
+   "overlap_with_primary_original": 5,
+   "overlap_with_primary_fixed": 15,
+   "max_abs_diff_any_column": 10.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M7_LOCOchr_index_only",
+   "loco_model": true,
+   "meta_fdr05_original": 374,
+   "meta_fdr05_fixed": 97,
+   "overlap_with_primary_original": 6,
+   "overlap_with_primary_fixed": 10,
+   "max_abs_diff_any_column": 277.0
+  },
+  {
+   "set": "gate3b",
+   "model": "M8_expression_only_ADAR1+ADARB1+depth",
+   "loco_model": false,
+   "meta_fdr05_original": 5,
+   "meta_fdr05_fixed": 5,
+   "overlap_with_primary_original": 2,
+   "overlap_with_primary_fixed": 2,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD1_dAEI+dADAR1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 46,
+   "meta_fdr05_fixed": 46,
+   "overlap_with_primary_original": 8,
+   "overlap_with_primary_fixed": 8,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD2_dAEI_only",
+   "loco_model": false,
+   "meta_fdr05_original": 125,
+   "meta_fdr05_fixed": 125,
+   "overlap_with_primary_original": 9,
+   "overlap_with_primary_fixed": 9,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD3_dADAR1_only",
+   "loco_model": false,
+   "meta_fdr05_original": 27,
+   "meta_fdr05_fixed": 27,
+   "overlap_with_primary_original": 4,
+   "overlap_with_primary_fixed": 4,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD4_ddepth_only",
+   "loco_model": false,
+   "meta_fdr05_original": 452,
+   "meta_fdr05_fixed": 452,
+   "overlap_with_primary_original": 6,
+   "overlap_with_primary_fixed": 6,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD5_dAEI+dADAR1+dADARB1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 9,
+   "meta_fdr05_fixed": 9,
+   "overlap_with_primary_original": 3,
+   "overlap_with_primary_fixed": 3,
+   "max_abs_diff_any_column": 0.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD6_dLOCOchr+dADAR1+ddepth",
+   "loco_model": true,
+   "meta_fdr05_original": 39,
+   "meta_fdr05_fixed": 37,
+   "overlap_with_primary_original": 3,
+   "overlap_with_primary_fixed": 6,
+   "max_abs_diff_any_column": 3.0
+  },
+  {
+   "set": "gate3b",
+   "model": "PD8_dADAR1+dADARB1+ddepth",
+   "loco_model": false,
+   "meta_fdr05_original": 12,
+   "meta_fdr05_fixed": 12,
+   "overlap_with_primary_original": 3,
+   "overlap_with_primary_fixed": 3,
+   "max_abs_diff_any_column": 0.0
+  }
+ ],
+ "other_outputs_identical": {
+  "null_calibration_gate3.tsv": true,
+  "spikein_recovery_gate3.tsv": true,
+  "observed_retention_gate3.tsv": true,
+  "collinearity_gate3.tsv": false,
+  "collinearity_gate3b.tsv": false
+ }
+}

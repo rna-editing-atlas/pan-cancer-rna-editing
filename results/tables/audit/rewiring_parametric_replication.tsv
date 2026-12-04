@@ -1,0 +1,25 @@
+cancer	layer	set	discovery_edges	tested_in_validation	same_direction	same_direction_frac	binom_p_direction	one_sided_param_p05	validation_perm_p05_same_dir
+HNSC	L1cis	discovery_param_fdr05	0	0					
+HNSC	L1cis	random_discovery_edges	2000	988	522.0	0.528	0.04005160256226073	55.0	33.0
+HNSC	L1trans	discovery_param_fdr05	11	0					
+HNSC	L1trans	random_discovery_edges	2000	6	4.0	0.667	0.34375	0.0	0.0
+HNSC	L2	discovery_param_fdr05	0	0					
+HNSC	L2	random_discovery_edges	2000	2	2.0	1.0	0.25	1.0	0.0
+KIRC	L1cis	discovery_param_fdr05	266	172	94.0	0.547	0.12633122665376342	24.0	17.0
+KIRC	L1cis	random_discovery_edges	2000	1236	604.0	0.489	0.7952739905299784	172.0	110.0
+KIRC	L1trans	discovery_param_fdr05	2722	19	10.0	0.526	0.5	3.0	3.0
+KIRC	L1trans	random_discovery_edges	2000	20	10.0	0.5	0.5880985260009766	5.0	3.0
+KIRC	L2	discovery_param_fdr05	1379	47	32.0	0.681	0.009311918307503216	6.0	4.0
+KIRC	L2	random_discovery_edges	2000	63	33.0	0.524	0.40065324625203314	12.0	7.0
+LIHC	L1cis	discovery_param_fdr05	4	3	3.0	1.0	0.125	0.0	0.0
+LIHC	L1cis	random_discovery_edges	2000	1056	520.0	0.492	0.6995507271226142	78.0	53.0
+LIHC	L1trans	discovery_param_fdr05	65	2	2.0	1.0	0.25	2.0	1.0
+LIHC	L1trans	random_discovery_edges	2000	17	11.0	0.647	0.1661529541015625	0.0	0.0
+LIHC	L2	discovery_param_fdr05	15	0					
+LIHC	L2	random_discovery_edges	2000	16	10.0	0.625	0.2272491455078125	3.0	2.0
+LUAD	L1cis	discovery_param_fdr05	1	1	1.0	1.0	0.5	0.0	0.0
+LUAD	L1cis	random_discovery_edges	2000	549	280.0	0.51	0.3347856509519644	27.0	16.0
+LUAD	L1trans	discovery_param_fdr05	6	0					
+LUAD	L1trans	random_discovery_edges	2000	5	3.0	0.6	0.5	2.0	1.0
+LUAD	L2	discovery_param_fdr05	3	0					
+LUAD	L2	random_discovery_edges	2000	4	3.0	0.75	0.3125	0.0	0.0

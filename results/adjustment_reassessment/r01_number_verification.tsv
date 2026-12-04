@@ -1,0 +1,28 @@
+claim	manuscript	recomputed	match
+unadjusted tested sites	23241	23241	True
+unadjusted FDR<0.05	2656	2656	True
+higher in tumour	2573	2573	True
+lower in tumour	83	83	True
+median |effect| unadj sig	0.37	0.37	True
+pooled-residual FDR<0.05	39	39	True
+paired-difference FDR<0.05	60	60	True
+shared 39∩60	15	15	True
+M2_AEI_only FDR<0.05	572	572	True
+M3_ADAR1_only FDR<0.05	132	132	True
+M4_depth_only FDR<0.05	1553	1553	True
+M8_expression_only_ADAR1+ADARB1+depth FDR<0.05	28	28	True
+M6_LOCOchr_index+ADAR1+depth FDR<0.05	84	84	True
+unadjusted shared	2150	2150	True
+validation M0_unadjusted FDR<0.05	442	442	True
+validation M1_primary_AEI+ADAR1+depth FDR<0.05	19	19	True
+validation PD1_dAEI+dADAR1+ddepth FDR<0.05	46	46	True
+disc-val Spearman M0_unadjusted	0.55	0.55	True
+disc-val Spearman M1_primary_AEI+ADAR1+depth	0.29	0.29	True
+disc-val Spearman PD1_dAEI+dADAR1+ddepth	0.2	0.2	True
+shared sites disc/val	6963	6956	False
+PD1 retention median	0.55	0.55	True
+PD1 retention min-max	0.16-0.86	0.16-0.86	True
+spike 0.5 detected M1_primary_AEI+ADAR1+depth	0.13	0.13	True
+spike 0.5 detected PD1_dAEI+dADAR1+ddepth	0.19	0.19	True
+M1 vs PD1 Spearman (84 sites)	0.92	0.92	True
+same sign of 84	82	82	True

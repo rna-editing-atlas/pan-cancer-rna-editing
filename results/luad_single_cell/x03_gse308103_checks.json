@@ -1,0 +1,32 @@
+{
+ "discovery_marker_overlap": 0.974,
+ "discovery_median_recon_spearman": 0.5234842533243481,
+ "validation_marker_overlap": 0.974,
+ "validation_median_recon_spearman": 0.4910488556775564,
+ "agreement_with_D057_signatures": {
+  "discovery:endothelial": 0.4302150314230495,
+  "discovery:AT1": 0.2797071580177797,
+  "discovery:AT2": 0.4583038543172661,
+  "discovery:fibroblast_stromal": 0.45036759051339637,
+  "discovery:smooth_muscle_pericyte": -0.1713489635384435,
+  "discovery:myeloid": 0.3498415823310468,
+  "validation:endothelial": 0.4050092386711833,
+  "validation:AT1": 0.4072039072039072,
+  "validation:AT2": 0.531135531135531,
+  "validation:fibroblast_stromal": 0.35958485958485964,
+  "validation:smooth_muscle_pericyte": -0.3924915308167295,
+  "validation:myeloid": 0.37545787545787546
+ },
+ "markers_per_group": {
+  "AT1": 50,
+  "AT2": 50,
+  "other_nonmalignant_epithelial": 50,
+  "endothelial": 50,
+  "fibroblast_stromal": 50,
+  "smooth_muscle_pericyte": 50,
+  "T_cells": 50,
+  "B_cells": 50,
+  "myeloid": 50,
+  "mast": 50
+ }
+}

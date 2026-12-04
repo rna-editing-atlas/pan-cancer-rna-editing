@@ -1,0 +1,23 @@
+{
+ "U": 23241,
+ "C1": 2656,
+ "C1_increase": 2573,
+ "S1_primary": 1203,
+ "S1n": 872,
+ "SA": 269,
+ "SA_increase": 263,
+ "REP": 6,
+ "C1d": 83,
+ "C1d_rep": 25,
+ "B_U": 20585,
+ "L": 18948,
+ "L_inc": 467,
+ "L_inc_rep": 60,
+ "L_dec_rep": 196,
+ "B_L": 15728,
+ "pileup_sites": 25568,
+ "S1_technical_concern": 164,
+ "S1_patient_cov_missing": 0,
+ "isN_from_sheet": true,
+ "n_normal_libs": 358
+}

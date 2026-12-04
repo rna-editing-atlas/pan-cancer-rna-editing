@@ -1,0 +1,8 @@
+	Patient replication	A549 siADAR1	HEK293T KO†	CLIP U87MG (nearest, nt)	iCLIP HEK293 (nearest CITS, nt)	RIP p110	RIP p150	Literature
+F11R	replicated	decrease*	dependent	18,349	158	none	same gene	exact site
+SCD	replicated	low baseline	unedited WT	12,981	300	none	inside peak	other report
+OIP5-AS1	replicated	decrease*	dependent	18,405	5	same gene	inside peak	-
+FLNB	replicated	low baseline	dependent	13,402	10,161	none	same gene	-
+GM2A	replicated	decrease*	not covered	182,867	380	none	same gene	-
+OTUD7B	replicated	low baseline	dependent	63,084	1,597	none	inside peak	-
+AZIN1 (ref.)	replicated	low baseline	unedited WT	13,116	1,261	none	inside peak	established

@@ -1,0 +1,5 @@
+cohort	pairs_in_cohort	C1_testable	same_direction	nominal_same_direction	cohort_fdr05_same_direction	median_pairs_measurable	only_cohort_with_fdr_support
+HNSC	49	1702	1626	1265	1225	39.5	1074
+KIRC	10	622	514	197	20	10.0	2
+LIHC	21	1038	583	151	8	19.0	7
+LUAD	27	1348	1049	428	199	25.0	52

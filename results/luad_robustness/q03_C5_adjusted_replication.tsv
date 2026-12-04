@@ -1,0 +1,7 @@
+model	covariates	testable_decreases	replicated_decreases	replicated_increases	median_retention_decreases	median_retention_increases
+PD primary (reference)	3	318	166	14	1.0591363598356551	0.45039602739006035
+(a) ΔADARB1	1	318	0	0	0.28758711568798734	0.3965248943713728
+(b) Δendothelial + ΔAT1 + ΔAT2	3	318	0	0	0.34498395666433734	-0.02039557216959172
+(c) composition PC1 + PC2	2	318	195	56	1.0000000030897276	0.9999999833951821
+(d) primary + Δendothelial	4	318	1	0	0.3760166365745102	0.19048474836205798
+(e) primary + ΔADARB1	4	318	3	0	0.35842234115193544	0.06209645251622532

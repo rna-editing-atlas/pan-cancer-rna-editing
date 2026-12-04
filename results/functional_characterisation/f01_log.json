@@ -1,0 +1,48 @@
+{
+ "tcga": "skipped: no site-level TCGA editing matrices locally; acquisition not authorised",
+ "GSE40419_missingness": {
+  "tumours": 57,
+  "score_missing": 0,
+  "smoking_missing": 3,
+  "stage_missing": 1,
+  "stage_counts": {
+   "1A": 21,
+   "1B": 18,
+   "3A": 6,
+   "2A": 4,
+   "2B": 4,
+   "4": 2,
+   "NA": 1,
+   "3B": 1
+  }
+ },
+ "GSE87340_note": "stage characteristic is per GEO sample; mapping to cohort patient IDs requires the GSM map -> stage tested only if >=5 per group",
+ "GSE87340_stage_counts_samples": {
+  "I": 54
+ },
+ "F_results": {
+  "GSE40419_smoking": {
+   "n": 54,
+   "n_group1": 30,
+   "beta": -0.1757817407497815,
+   "ci95": [
+    -0.3225042413809709,
+    -0.029059240118592122
+   ],
+   "p": 0.019849273562913782,
+   "bh": 0.039698547125827564
+  },
+  "GSE40419_stage": {
+   "n": 56,
+   "n_group1": 17,
+   "beta": -0.0496411017592972,
+   "ci95": [
+    -0.2120879631142522,
+    0.1128057595956578
+   ],
+   "p": 0.5424180693087218,
+   "bh": 0.5424180693087218
+  },
+  "GSE87340_stage": "not tested: stage I/II only, fewer than 5 patients beyond stage I"
+ }
+}

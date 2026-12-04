@@ -1,0 +1,17 @@
+{
+ "tag": "tier1",
+ "qc_cells": 2209,
+ "cells_aligned": 2211,
+ "patients": [
+  "AZ008",
+  "TH179",
+  "TH238"
+ ],
+ "max_measurable_dec591_per_TAT_patient": {
+  "AZ008": 302,
+  "TH179": 324,
+  "TH238": 476
+ },
+ "tier2_rule_met": true,
+ "patients_with_eligible_within_type_contrast_ge20_dec": 3
+}

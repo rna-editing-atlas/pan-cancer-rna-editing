@@ -1,0 +1,3 @@
+name	url	subdir	source_note
+TABLE1_hg38_v3.txt.gz	https://rediportal.cloud.ba.infn.it/download/TABLE1_hg38_v3.txt.gz	rediportal_v3	REDIportal v3 (NAR 2025) hg38 A-to-I site table; 15,680,833 sites; GTEx+TCGA group-level stats (no per-sample values)
+tan2017_MOESM3_ESM.zip	https://static-content.springer.com/esm/art%3A10.1038%2Fnature24041/MediaObjects/41586_2017_BFnature24041_MOESM3_ESM.zip	tier1_published/tan2017	Tan et al. 2017 Nature GTEx editing supplement (Supplementary File 1 = per-sample editing levels, 8,551 GTEx samples)

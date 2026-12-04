@@ -1,0 +1,164 @@
+target	tf	celltypes_tested	celltypes_support	support_list
+ADAR	AHCTF1	19	2	308103:AT2_like;308103:unassigned
+ADAR	ARNT	19	1	308103:B_cells
+ADAR	ARNT2	19	3	308103:B_cells;308103:endothelial;308103:unassigned
+ADAR	ASH1L	19	2	131907:B_cells;308103:B_cells
+ADAR	ATF6	19	1	308103:B_cells
+ADAR	ATF7	19	2	308103:AT2_like;308103:B_cells
+ADAR	BATF2	19	9	308103:AT1;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:myeloid;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	CREB3L4	19	1	308103:AT2_like
+ADAR	CTCF	19	3	131907:myeloid;308103:B_cells;308103:T_NK
+ADAR	DEAF1	19	0	
+ADAR	ELF5	18	0	
+ADAR	ELK4	19	8	131907:myeloid;308103:AT1;308103:AT2_like;308103:B_cells;308103:T_NK;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	ESR1	19	1	308103:other_epithelial
+ADAR	ESRRA	19	0	
+ADAR	ETV3	19	2	131907:B_cells;308103:B_cells
+ADAR	ETV7	19	4	131907:T_cells;308103:fibroblast_stromal;308103:lymphatic;308103:unassigned
+ADAR	FOXP1	19	3	131907:B_cells;308103:B_cells;308103:endothelial
+ADAR	GATA6	19	5	308103:AT1;308103:AT2_like;308103:fibroblast_stromal;308103:other_epithelial;308103:unassigned
+ADAR	GATAD2B	19	5	131907:B_cells;131907:myeloid;131907:tumour_sample_epithelial;308103:AT2_like;308103:B_cells
+ADAR	GLMP	19	4	308103:fibroblast_stromal;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	GMEB1	19	4	131907:myeloid;308103:B_cells;308103:T_NK;308103:endothelial
+ADAR	GTF2I	19	0	
+ADAR	HDX	19	0	
+ADAR	HIC1	19	3	308103:endothelial;308103:lymphatic;308103:myeloid
+ADAR	HINFP	19	0	
+ADAR	HMGA2	17	0	
+ADAR	HOXB13	13	2	308103:AT1;308103:mast
+ADAR	HOXC11	14	6	308103:AT2_like;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:smooth_muscle_pericyte
+ADAR	HOXC13	13	2	308103:AT2_like;308103:other_epithelial
+ADAR	HOXC6	18	2	308103:T_NK;308103:other_epithelial
+ADAR	HSF1	19	3	131907:myeloid;308103:T_NK;308103:fibroblast_stromal
+ADAR	IRF1	19	3	131907:B_cells;131907:NK_cells;308103:B_cells
+ADAR	IRF2	19	6	131907:B_cells;131907:myeloid;308103:AT1;308103:B_cells;308103:T_NK;308103:fibroblast_stromal
+ADAR	IRF3	19	2	131907:B_cells;308103:B_cells
+ADAR	IRF7	19	8	131907:NK_cells;131907:T_cells;308103:AT1;308103:B_cells;308103:fibroblast_stromal;308103:lymphatic;308103:myeloid;308103:other_epithelial
+ADAR	IRF8	19	1	131907:myeloid
+ADAR	IRF9	19	11	131907:B_cells;131907:T_cells;308103:AT1;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	KDM5B	19	3	131907:B_cells;131907:tumour_sample_epithelial;308103:B_cells
+ADAR	LBX2	19	0	
+ADAR	LMX1B	16	0	
+ADAR	MAX	19	5	131907:B_cells;308103:AT2_like;308103:B_cells;308103:fibroblast_stromal;308103:smooth_muscle_pericyte
+ADAR	MEF2A	19	0	
+ADAR	MEF2D	19	2	131907:B_cells;308103:B_cells
+ADAR	MEIS3	17	1	308103:AT2_like
+ADAR	MLX	19	0	
+ADAR	MSANTD1	18	0	
+ADAR	MTERF2	19	2	308103:B_cells;308103:endothelial
+ADAR	NFX1	19	2	131907:myeloid;308103:B_cells
+ADAR	NFYC	19	2	308103:B_cells;308103:myeloid
+ADAR	NKX2-8	16	0	
+ADAR	NR2C1	19	0	
+ADAR	NR3C1	19	3	131907:B_cells;308103:AT1;308103:endothelial
+ADAR	PAX9	17	1	308103:T_NK
+ADAR	PBX4	19	1	308103:T_NK
+ADAR	PLAG1	19	0	
+ADAR	PLSCR1	19	3	131907:T_cells;308103:B_cells;308103:other_epithelial
+ADAR	POGK	19	7	131907:NK_cells;131907:T_cells;131907:myeloid;131907:tumour_sample_epithelial;308103:B_cells;308103:endothelial;308103:myeloid
+ADAR	POU2F1	19	5	131907:B_cells;131907:myeloid;131907:tumour_sample_epithelial;308103:AT2_like;308103:B_cells
+ADAR	PRRX1	18	2	308103:AT2_like;308103:B_cells
+ADAR	RBCK1	19	3	131907:B_cells;308103:B_cells;308103:unassigned
+ADAR	RELB	19	2	131907:B_cells;308103:B_cells
+ADAR	RFX5	19	5	308103:AT2_like;308103:B_cells;308103:fibroblast_stromal;308103:other_epithelial;308103:unassigned
+ADAR	RORC	19	1	308103:AT2_like
+ADAR	RXRG	18	2	308103:AT1;308103:endothelial
+ADAR	SALL4	16	0	
+ADAR	SETDB1	19	3	131907:T_cells;308103:B_cells;308103:endothelial
+ADAR	SGSM2	19	2	308103:T_NK;308103:myeloid
+ADAR	SOX11	5	0	
+ADAR	SOX13	19	3	308103:AT2_like;308103:B_cells;308103:endothelial
+ADAR	SP1	19	9	131907:B_cells;131907:myeloid;308103:AT1;308103:AT2_like;308103:B_cells;308103:T_NK;308103:endothelial;308103:myeloid;308103:unassigned
+ADAR	SP100	19	10	131907:B_cells;131907:myeloid;308103:AT2_like;308103:B_cells;308103:endothelial;308103:lymphatic;308103:myeloid;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	SP110	19	12	131907:myeloid;308103:AT1;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:myeloid;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	SP140L	19	3	131907:myeloid;308103:AT2_like;308103:B_cells
+ADAR	STAT1	19	13	131907:B_cells;131907:T_cells;308103:AT1;308103:AT2_like;308103:B_cells;308103:T_NK;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	STAT2	19	10	131907:T_cells;131907:myeloid;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	TEF	19	0	
+ADAR	THAP2	19	0	
+ADAR	TIGD1	19	2	131907:NK_cells;308103:B_cells
+ADAR	TIGD6	19	3	308103:AT1;308103:AT2_like;308103:unassigned
+ADAR	USF1	19	2	308103:AT2_like;308103:B_cells
+ADAR	VENTX	18	0	
+ADAR	ZBED1	19	3	131907:B_cells;308103:B_cells;308103:fibroblast_stromal
+ADAR	ZBTB18	19	3	308103:B_cells;308103:fibroblast_stromal;308103:unassigned
+ADAR	ZBTB37	19	1	308103:endothelial
+ADAR	ZBTB41	19	7	131907:tumour_sample_epithelial;308103:AT1;308103:AT2_like;308103:B_cells;308103:endothelial;308103:other_epithelial;308103:smooth_muscle_pericyte
+ADAR	ZBTB7B	19	4	131907:myeloid;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic
+ADAR	ZBTB9	18	3	131907:T_cells;308103:AT1;308103:AT2_like
+ADAR	ZEB2	19	1	308103:mast
+ADAR	ZFHX2	19	1	131907:myeloid
+ADAR	ZFP37	19	3	131907:B_cells;131907:T_cells;308103:AT1
+ADAR	ZFP62	19	9	308103:AT1;308103:AT2_like;308103:B_cells;308103:T_NK;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:unassigned
+ADAR	ZFP92	19	1	131907:NK_cells
+ADAR	ZGPAT	19	2	131907:AT2;308103:fibroblast_stromal
+ADAR	ZKSCAN4	19	2	131907:AT2;308103:AT2_like
+ADAR	ZNF107	19	0	
+ADAR	ZNF146	19	5	131907:B_cells;131907:NK_cells;308103:AT2_like;308103:B_cells;308103:smooth_muscle_pericyte
+ADAR	ZNF165	19	2	308103:mast;308103:smooth_muscle_pericyte
+ADAR	ZNF174	19	2	308103:fibroblast_stromal;308103:unassigned
+ADAR	ZNF18	19	3	131907:B_cells;131907:NK_cells;308103:B_cells
+ADAR	ZNF2	19	2	308103:B_cells;308103:fibroblast_stromal
+ADAR	ZNF200	19	4	308103:AT2_like;308103:B_cells;308103:fibroblast_stromal;308103:myeloid
+ADAR	ZNF213	19	2	308103:T_NK;308103:fibroblast_stromal
+ADAR	ZNF214	18	2	308103:AT2_like;308103:endothelial
+ADAR	ZNF222	19	0	
+ADAR	ZNF224	19	5	131907:B_cells;131907:myeloid;308103:AT2_like;308103:B_cells;308103:endothelial
+ADAR	ZNF281	19	6	131907:B_cells;131907:NK_cells;308103:B_cells;308103:T_NK;308103:fibroblast_stromal;308103:other_epithelial
+ADAR	ZNF302	19	2	131907:B_cells;308103:B_cells
+ADAR	ZNF32	19	8	131907:B_cells;131907:tumour_sample_epithelial;308103:AT1;308103:AT2_like;308103:endothelial;308103:lymphatic;308103:myeloid;308103:unassigned
+ADAR	ZNF34	19	1	131907:AT2
+ADAR	ZNF346	19	2	308103:AT2_like;308103:B_cells
+ADAR	ZNF354A	19	4	308103:endothelial;308103:fibroblast_stromal;308103:smooth_muscle_pericyte;308103:unassigned
+ADAR	ZNF362	19	4	308103:AT1;308103:B_cells;308103:endothelial;308103:unassigned
+ADAR	ZNF37A	19	2	131907:myeloid;308103:lymphatic
+ADAR	ZNF384	19	1	308103:T_NK
+ADAR	ZNF385D	19	0	
+ADAR	ZNF423	18	0	
+ADAR	ZNF474	15	0	
+ADAR	ZNF512B	19	2	308103:T_NK;308103:smooth_muscle_pericyte
+ADAR	ZNF518B	19	5	308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:myeloid
+ADAR	ZNF546	19	1	308103:endothelial
+ADAR	ZNF565	19	1	308103:AT2_like
+ADAR	ZNF569	19	2	131907:B_cells;308103:B_cells
+ADAR	ZNF574	19	3	308103:AT2_like;308103:lymphatic;308103:mast
+ADAR	ZNF575	19	3	308103:AT1;308103:T_NK;308103:endothelial
+ADAR	ZNF583	19	2	308103:AT2_like;308103:B_cells
+ADAR	ZNF585A	19	4	131907:AT2;131907:myeloid;308103:B_cells;308103:endothelial
+ADAR	ZNF585B	19	4	308103:AT2_like;308103:B_cells;308103:endothelial;308103:lymphatic
+ADAR	ZNF618	19	3	131907:myeloid;308103:B_cells;308103:endothelial
+ADAR	ZNF630	19	2	308103:AT1;308103:AT2_like
+ADAR	ZNF652	19	9	131907:B_cells;131907:myeloid;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:unassigned
+ADAR	ZNF658	19	2	131907:myeloid;308103:AT2_like
+ADAR	ZNF669	19	1	308103:AT2_like
+ADAR	ZNF672	19	2	131907:B_cells;308103:B_cells
+ADAR	ZNF680	19	0	
+ADAR	ZNF683	19	2	308103:endothelial;308103:fibroblast_stromal
+ADAR	ZNF687	19	5	131907:B_cells;131907:myeloid;131907:tumour_sample_epithelial;308103:endothelial;308103:other_epithelial
+ADAR	ZNF691	19	3	308103:B_cells;308103:endothelial;308103:lymphatic
+ADAR	ZNF696	19	1	131907:B_cells
+ADAR	ZNF699	19	0	
+ADAR	ZNF710	19	0	
+ADAR	ZNF711	19	1	308103:B_cells
+ADAR	ZNF766	19	4	131907:myeloid;308103:AT2_like;308103:endothelial;308103:fibroblast_stromal
+ADAR	ZNF784	19	2	131907:B_cells;308103:B_cells
+ADAR	ZNF789	19	1	308103:myeloid
+ADAR	ZNF79	19	1	308103:B_cells
+ADAR	ZSCAN16	19	5	131907:B_cells;308103:AT2_like;308103:B_cells;308103:endothelial;308103:unassigned
+ADAR	ZSCAN26	19	3	308103:B_cells;308103:endothelial;308103:lymphatic
+ADAR	ZSCAN9	19	3	131907:tumour_sample_epithelial;308103:B_cells;308103:lymphatic
+ADAR	ZXDB	19	2	308103:endothelial;308103:smooth_muscle_pericyte
+ADARB1	AEBP1	19	3	131907:T_cells;308103:AT1;308103:unassigned
+ADARB1	BACH1	19	1	308103:unassigned
+ADARB1	CXXC4	18	0	
+ADARB1	IKZF2	19	0	
+ADARB1	KLF7	19	1	308103:fibroblast_stromal
+ADARB1	MECOM	19	0	
+ADARB1	PIN1	19	0	
+ADARB1	RARB	19	0	
+ADARB1	RBAK	19	3	308103:T_NK;308103:fibroblast_stromal;308103:unassigned
+ADARB1	REL	19	0	
+ADARB1	ZBTB11	19	0	
+ADARB1	ZBTB24	19	0	
+ADARB1	ZNF354A	19	4	308103:AT1;308103:T_NK;308103:endothelial;308103:unassigned
+ADARB2	CHCHD3	19	0	

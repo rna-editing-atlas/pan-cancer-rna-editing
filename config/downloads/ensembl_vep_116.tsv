@@ -1,0 +1,2 @@
+name	url	subdir	source_note
+homo_sapiens_vep_116_GRCh38.tar.gz	https://ftp.ensembl.org/pub/release-116/variation/indexed_vep_cache/homo_sapiens_vep_116_GRCh38.tar.gz	vep116	Ensembl VEP 116 indexed GRCh38 cache (CHECKSUMS sum: 56036 26996736) — destined for shared reference layer

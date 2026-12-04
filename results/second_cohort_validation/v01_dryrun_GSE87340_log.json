@@ -1,0 +1,222 @@
+{
+ "cohort": {
+  "name": "GSE87340",
+  "pairs": 27,
+  "excluded": [],
+  "tumours": 27,
+  "normals": 27,
+  "universe_sites": 8655,
+  "candidates_in_universe": 504,
+  "decreases_in_universe": 324
+ },
+ "V1": {
+  "decreases": 591,
+  "testable": 318,
+  "replicated": 196,
+  "fraction": 0.6163522012578616,
+  "fraction_exact_ci": [
+   0.5604502147822046,
+   0.6700649683019718
+  ],
+  "same_direction": 296,
+  "untestable_outside_universe": 267,
+  "untestable_low_pairs": 6,
+  "median_effect_testable": -0.3514060987978893,
+  "median_effect_replicated": -0.5285790533918077,
+  "median_ratio_to_discovery": 0.6858653624472844,
+  "slope_origin_vs_discovery": 0.7213182492935228,
+  "median_pairs_testable": 27.0,
+  "increases": {
+   "testable": 174,
+   "replicated": 60,
+   "same_direction": 153
+  }
+ },
+ "V2": {
+  "B": 200,
+  "replicated_ci": [
+   161.0,
+   224.0
+  ],
+  "fraction_ci": [
+   0.5092581798589342,
+   0.6978427758750798
+  ],
+  "same_direction_fraction_ci": [
+   0.8468629996081505,
+   0.934855411079507
+  ],
+  "median_replicated": 188.0
+ },
+ "READING": "supports generalisation",
+ "V3": {
+  "min": 178,
+  "max": 195,
+  "median": 188.0
+ },
+ "V4": {
+  "patients_frac_gt_0.5": 27,
+  "patients": 27,
+  "sign_test_p_one_sided": 7.450580596923828e-09,
+  "median_frac_decreasing": 0.6548042704626335,
+  "median_sites_per_patient": 294.0
+ },
+ "V5": {
+  "PD1": {
+   "testable": 318,
+   "replicated": 166,
+   "same_direction": 299,
+   "median_effect_retention_testable_decreases": 1.0518083231110134,
+   "replicated_increases": 14
+  },
+  "M1": {
+   "testable": 318,
+   "replicated": 189,
+   "same_direction": 299,
+   "median_effect_retention_testable_decreases": 0.9339912730471789,
+   "replicated_increases": 22
+  }
+ },
+ "V6": {
+  "vs_discovery_decreases": {
+   "n": 318,
+   "spearman": 0.6283927718140379,
+   "slope_origin": 0.7213182492935228
+  },
+  "vs_discovery_all_candidates": {
+   "n": 492,
+   "spearman": 0.8233267836039055,
+   "slope_origin": 0.6249488774646682
+  },
+  "vs_GSE87340_decreases": {
+   "n": 318,
+   "spearman": 1.0,
+   "slope_origin": 1.0000000113665861
+  },
+  "vs_GSE87340_all_candidates": {
+   "n": 492,
+   "spearman": 1.0,
+   "slope_origin": 1.0000000060303904
+  }
+ },
+ "T1": {
+  "background_sites": 7473,
+  "median_effect_background": 0.04145927689677445,
+  "frac_background_negative": 0.42874347651545563,
+  "median_effect_decreases": -0.3514060987978893,
+  "median_effect_increases": 0.2194245876296005,
+  "mw_decreases_lt_background_p": 2.148931597422969e-110,
+  "mw_increases_gt_background_p": 7.919197474680781e-21,
+  "background_effect_quantiles": [
+   -0.4191,
+   -0.1232,
+   0.0415,
+   0.2086,
+   0.4974
+  ]
+ },
+ "T2": {
+  "tests": [
+   {
+    "variable": "usable_read_pairs",
+    "median_T": 47433378.0,
+    "median_N": 47952612.0,
+    "median_T_minus_N": -727770.0,
+    "wilcoxon_p": 0.67895,
+    "bh": 0.67895
+   },
+   {
+    "variable": "dup_fraction",
+    "median_T": 0.22526,
+    "median_N": 0.21091,
+    "median_T_minus_N": 0.00962,
+    "wilcoxon_p": 0.23857,
+    "bh": 0.40159
+   },
+   {
+    "variable": "AEI_SNR",
+    "median_T": 16.1718,
+    "median_N": 14.6716,
+    "median_T_minus_N": 1.4926,
+    "wilcoxon_p": 2e-05,
+    "bh": 6e-05
+   },
+   {
+    "variable": "measurable_universe_sites",
+    "median_T": 7039.0,
+    "median_N": 7203.0,
+    "median_T_minus_N": -225.0,
+    "wilcoxon_p": 0.30119,
+    "bh": 0.40159
+   }
+  ],
+  "rho_mean_dlogit_vs_dlog10depth": 0.351037851037851,
+  "rho_mean_dlogit_vs_dmeasurable": 0.23748473748473747
+ },
+ "T3_min_reads_30": {
+  "testable": 278,
+  "replicated": 161,
+  "same_direction": 262
+ },
+ "T4": {
+  "flagged_candidates": 137,
+  "replicated_unflagged_from_primary": 190,
+  "testable_unflagged": 300,
+  "replicated_unflagged_family_restricted": {
+   "testable": 300,
+   "replicated": 190,
+   "same_direction": 282
+  }
+ },
+ "T5": {
+  "marker_sites": 58,
+  "median_within": 0.9750215505246591,
+  "median_between": 0.3191003853703606,
+  "own_normal_best_match": 27,
+  "patients": 27,
+  "flagged_pairs": []
+ },
+ "C1": {
+  "patients_lower_in_tumour": {
+   "ADARB1": 27,
+   "endothelial": 27,
+   "capillary endothelial": 26,
+   "AT1": 27,
+   "AT2": 26,
+   "ADAR1": 7,
+   "AEI": 7
+  },
+  "patients": 27,
+  "VIF_dADARB1_on_11_signatures": 4.413185105171763,
+  "rho_dADARB1_dendothelial": 0.7570207570207569,
+  "rho_mean_dlogit_vs_dADARB1": 0.7417582417582417,
+  "rho_mean_dlogit_vs_dendothelial": 0.782051282051282,
+  "median_dADARB1_log2": -1.5209726000000003,
+  "adjusted_models": [
+   {
+    "model": "(a) dADARB1",
+    "testable_decreases": 318,
+    "replicated_decreases": 0,
+    "median_retention_decreases": 0.2700114837769892
+   },
+   {
+    "model": "(b) dendothelial + dAT1 + dAT2",
+    "testable_decreases": 318,
+    "replicated_decreases": 0,
+    "median_retention_decreases": 0.28365185819370764
+   },
+   {
+    "model": "(c) composition PC1 + PC2 (uncentred)",
+    "testable_decreases": 318,
+    "replicated_decreases": 4,
+    "median_retention_decreases": 0.7794850200926655
+   },
+   {
+    "model": "(e) primary + dADARB1",
+    "testable_decreases": 318,
+    "replicated_decreases": 3,
+    "median_retention_decreases": 0.35842234115193544
+   }
+  ]
+ }
+}

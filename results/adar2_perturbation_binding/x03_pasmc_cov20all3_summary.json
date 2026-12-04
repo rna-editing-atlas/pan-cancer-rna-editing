@@ -1,0 +1,26 @@
+{
+ "cohort": "pasmc",
+ "mode": "stranded",
+ "baseline": "allarms",
+ "min_cov": 20,
+ "min_reps": 3,
+ "min_baseline": 0.05,
+ "d0": 1.6597276224690345,
+ "s02": 0.05855217875589234,
+ "excluded_libraries": [],
+ "n_sites": 18948,
+ "S_dec": {
+  "total": 591,
+  "quantified": 556,
+  "A2_testable": 35,
+  "A2_informative": 3,
+  "informative_flag_free": 3
+ },
+ "class_counts": {
+  "untestable_coverage": 521,
+  "not_quantified": 35,
+  "low_baseline": 32,
+  "no_response_detected": 2,
+  "responds_siADAR1_only_or_double": 1
+ }
+}

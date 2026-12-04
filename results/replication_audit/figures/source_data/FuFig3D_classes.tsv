@@ -1,0 +1,13 @@
+direction	class	sites
+Higher in tumour	strong	415
+Higher in tumour	fdr	788
+Higher in tumour	nominal	95
+Higher in tumour	direction	567
+Higher in tumour	opposite	210
+Higher in tumour	not_testable	498
+Lower in tumour	strong	7
+Lower in tumour	fdr	18
+Lower in tumour	nominal	3
+Lower in tumour	direction	22
+Lower in tumour	opposite	15
+Lower in tumour	not_testable	18

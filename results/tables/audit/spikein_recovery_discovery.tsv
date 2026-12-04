@@ -1,0 +1,7 @@
+model	delta_logit	sites_spiked	median_added_effect_over_delta	median_recovered_effect	detected_nominal_p05	detected_at_study_threshold	study_p_threshold	retained_BRCA	retained_HNSC	retained_KIRC	retained_LIHC	retained_LUAD	retained_STAD	retained_THCA
+M1_primary_AEI+ADAR1+depth	0.2	2000	0.679	0.078	0.07	0.004	6.629393819097575e-05	0.613	0.626	0.262	0.41	0.801	0.574	0.819
+M1_primary_AEI+ADAR1+depth	0.3	2000	0.68	0.147	0.207	0.018	6.629393819097575e-05	0.613	0.626	0.262	0.41	0.801	0.574	0.819
+M1_primary_AEI+ADAR1+depth	0.5	2000	0.68	0.28	0.568	0.133	6.629393819097575e-05	0.613	0.626	0.262	0.41	0.801	0.574	0.819
+PD1_dAEI+dADAR1+ddepth	0.2	2000	1.0	0.126	0.112	0.004	0.00012844839210626009	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+PD1_dAEI+dADAR1+ddepth	0.3	2000	1.0	0.226	0.262	0.03	0.00012844839210626009	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+PD1_dAEI+dADAR1+ddepth	0.5	2000	1.0	0.426	0.586	0.192	0.00012844839210626009	1.0	1.0	1.0	1.0	1.0	1.0	1.0

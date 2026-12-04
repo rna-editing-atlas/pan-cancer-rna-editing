@@ -1,0 +1,119 @@
+{
+ "L1_rows": 6139,
+ "L1_sites": 6055,
+ "L1_sites_with_tumour_normal_test": 5157,
+ "L1_sig_q05": 717,
+ "L1_sig_down": 58,
+ "L1_sig_up": 659,
+ "L1_t_vs_meandiff_sign_disagreements": 0,
+ "L1_lift": {
+  "ok": 6048,
+  "unmapped": 6,
+  "other_chromosome": 1
+ },
+ "L1_strand_values": {
+  "+": 3572,
+  "-": 2483
+ },
+ "L1_convention_pass_by_shift": {
+  "0": 6048,
+  "-1": 1575,
+  "1": 1532
+ },
+ "L1_lifted": 6048,
+ "L1_convention_pass_fraction_shift0": 1.0,
+ "L1_lifted_base_ok_untested_excluded": 897,
+ "L1_usable": 5151,
+ "L3_controls": {
+  "AZIN1": {
+   "hg19": "chr8|103841636|Nonsynonymous|AZIN1|-|no-repetitive|no-conserve",
+   "grch38": "chr8:102829408:-",
+   "base": "T",
+   "lift": "ok",
+   "in_LUAD_candidates": [],
+   "in_LUAD_eligible_universe": true
+  },
+  "COPA": {
+   "hg19": "chr1|160302244|Nonsynonymous|COPA|-|no-repetitive|both",
+   "grch38": "chr1:160332454:-",
+   "base": "T",
+   "lift": "ok",
+   "in_LUAD_candidates": [
+    "chr1:160332454:-:T>C"
+   ],
+   "in_LUAD_eligible_universe": true
+  },
+  "COG3": {
+   "hg19": "chr13|46090371|Nonsynonymous|COG3|+|no-repetitive|rhesus",
+   "grch38": "chr13:45516236:+",
+   "base": "A",
+   "lift": "ok",
+   "in_LUAD_candidates": [
+    "chr13:45516236:+:A>G"
+   ],
+   "in_LUAD_eligible_universe": true
+  }
+ },
+ "this_study_recoding_COPA_COG3": {
+  "COPA": [
+   "chr1:160332454:-:T>C"
+  ],
+  "COG3": [
+   "chr13:45516236:+:A>G"
+  ]
+ },
+ "gate_convention": true,
+ "gate_controls": true,
+ "L2": [
+  {
+   "gene": "SRP9",
+   "hg19": "chr1:225974568",
+   "grch38": "chr1:225786866",
+   "base": "A",
+   "in_LUAD_eligible_universe": true,
+   "in_LUAD_candidates": []
+  },
+  {
+   "gene": "INADL",
+   "hg19": "chr1:62628525",
+   "grch38": "chr1:62162853",
+   "base": "A",
+   "in_LUAD_eligible_universe": true,
+   "in_LUAD_candidates": []
+  },
+  {
+   "gene": "TAGLN",
+   "hg19": "chr11:117073797",
+   "grch38": "chr11:117203081",
+   "base": "A",
+   "in_LUAD_eligible_universe": false,
+   "in_LUAD_candidates": []
+  },
+  {
+   "gene": "SLC35E3",
+   "hg19": "chr12:69160465",
+   "grch38": "chr12:68766685",
+   "base": "A",
+   "in_LUAD_eligible_universe": false,
+   "in_LUAD_candidates": []
+  },
+  {
+   "gene": "ARL13B",
+   "hg19": "chr3:93715457",
+   "grch38": "chr3:93996613",
+   "base": "A",
+   "in_LUAD_eligible_universe": false,
+   "in_LUAD_candidates": []
+  },
+  {
+   "gene": "PARP8",
+   "hg19": "chr5:50037702",
+   "grch38": "chr5:50741868",
+   "base": "A",
+   "in_LUAD_eligible_universe": false,
+   "in_LUAD_candidates": []
+  }
+ ],
+ "gene_overlap_591_vs_L1_sig_down_genes": 24,
+ "interpretable": true
+}

@@ -1,0 +1,6 @@
+set	n	in_L1_universe	opposite_strand_position_match	L1_sig	L1_sig_same_direction	L1_sig_opposite_direction	direction_agree_all_matched	direction_agree_fraction	agree_ci95_low	agree_ci95_high
+LUAD decreases (591)	591	68	0	32	32	0	60	0.882	0.781	0.948
+testable decreases (318)	318	46	0	28	28	0	39	0.848	0.711	0.937
+replicated decreases (196)	196	32	0	22	22	0	29	0.906	0.75	0.98
+LUAD increases (467)	467	67	0	39	39	0	66	0.985	0.92	1.0
+replicated increases	60	20	0	16	16	0	20	1.0	0.832	1.0

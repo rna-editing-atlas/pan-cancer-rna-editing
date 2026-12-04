@@ -1,0 +1,8 @@
+hg19_position	liftover_unique	hg38_position	hg38_site_id	in_universe_U	in_universe_L	C1	S1	SA	REP	LUAD_candidate	source	inside_rtpcr_amplicon_hg38
+160967938	True	160998148	chr1:160998148:-:T>C	True	True	True	True	True	False	False	Almeric 2025 Table S3 (hg19)	False
+160965379	True	160995589	chr1:160995589:-:T>C	True	True	True	False	False	False	False	Almeric 2025 Table S3 (hg19)	True
+160966352	True	160996562	chr1:160996562:-:T>C	True	True	True	True	True	True	False	Almeric 2025 Table S3 (hg19)	True
+160966434	True	160996644	chr1:160996644:-:T>C	True	True	True	True	False	False	False	Almeric 2025 Table S3 (hg19)	True
+160966353	True	160996563	chr1:160996563:-:T>C	True	True	True	True	True	False	False	Almeric 2025 Table S3 (hg19)	True
+160965434	True	160995644	chr1:160995644:-:T>C	True	True	False	False	False	False	False	Almeric 2025 Table S3 (hg19)	True
+160966354	True	160996564		False	False	False	False	False	False	False	Almeric 2025 Table S3 (hg19)	True

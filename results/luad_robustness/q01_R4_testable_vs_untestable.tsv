@@ -1,0 +1,7 @@
+variable	median_testable	median_untestable	test	p	detail	bh
+disc_effect	-0.5479630597638702	-0.6486416864395141	Mann-Whitney	2.2312249199044655e-05		3.346837379856699e-05
+disc_dfrac	-0.03499230369925495	-0.0303880330175161	Mann-Whitney	0.14468461518481648		0.14468461518481648
+disc_median_cov	67.75	47.5	Mann-Whitney	2.113520539991278e-14		6.340561619973834e-14
+disc_level_normal	0.08419092372059815	0.0527737662196159	Mann-Whitney	2.2392929764134717e-08		4.4785859528269435e-08
+region			chi-square	5.912833616684582e-17	CDS: 13/20 testable; UTR3: 268/423 testable; UTR5: 1/10 testable; exon_nc: 35/93 testable; intron: 1/45 testable	3.547700170010749e-16
+repeat_class			chi-square	0.0003604033518837122	Alu: 287/526 testable; nonrepetitive: 21/28 testable; repetitive_nonAlu: 10/37 testable	0.0004324840222604546

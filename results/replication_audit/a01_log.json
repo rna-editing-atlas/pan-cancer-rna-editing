@@ -1,0 +1,128 @@
+{
+ "legacy_reproduced_all": true,
+ "C1_M0_primary_P_replicated": 1228,
+ "C1_M0_sensF_invvar_replicated": 1177,
+ "C1_M0_sensF_sqrtn_replicated": 1239,
+ "C1_M0_primary_and_sensF_invvar": 1177,
+ "C1_M0_primary_and_sensF_sqrtn": 1195,
+ "C1_legacy_FE_replicated": 1242,
+ "C1_primary_FE_replicated": 1228,
+ "C1_legacy_RE_replicated": 809,
+ "C1_primary_RE_replicated": 778,
+ "C1_levels_overlap": {
+  "C1": 2656,
+  "testable": 2140,
+  "not_testable": 516,
+  "testable_in_ge2_cohorts": 1367,
+  "legacy": {
+   "pooled_FE_replicated": 1242,
+   "of_which_ge2_cohorts_nominal": 422,
+   "of_which_ge2_cohorts_cohortFDR": 152,
+   "RE_replicated": 809,
+   "RE_and_FE": 809
+  },
+  "primary": {
+   "pooled_FE_replicated": 1228,
+   "of_which_ge2_cohorts_nominal": 422,
+   "of_which_ge2_cohorts_cohortFDR": 152,
+   "RE_replicated": 778,
+   "RE_and_FE": 778,
+   "replicated_testable_in_1_cohort_only": 365,
+   "replicated_with_any_cohortFDR": 1104,
+   "replicated_cohortFDR_only_in_HNSC": 900,
+   "replicated_no_single_cohort_FDR": 124,
+   "replicated_cohortFDR_in_nonHNSC_cohort": 204
+  },
+  "sites_cohortFDR_ge1_any": 1288,
+  "sites_cohortFDR_ge2_any": 153,
+  "cohort_pairs_with_both_FDR": {
+   "HNSC+KIRC": 17,
+   "HNSC+LIHC": 0,
+   "HNSC+LUAD": 145,
+   "KIRC+LIHC": 0,
+   "KIRC+LUAD": 12,
+   "LIHC+LUAD": 1
+  }
+ },
+ "identity_C1_LUADcohort_fdr_sites": 199,
+ "identity_C2_LUAD_decrease_replicated_legacy": 199,
+ "identity_overlap_C1LUADcohort_vs_C2LUADdecrease_sites": 0,
+ "identity_C1_LUADcohort_fdr_direction": {
+  "increase": 192,
+  "decrease": 7
+ },
+ "HNSC_vs_nonHNSC_sites_testable_in_both": 1204,
+ "HNSC_vs_nonHNSC_spearman_dirsigned": 0.196,
+ "HNSC_vs_nonHNSC_median_dirsigned_effect": [
+  0.55,
+  0.137
+ ],
+ "HNSC_vs_nonHNSC_same_direction_frac": [
+  0.961,
+  0.757
+ ],
+ "HNSC_vs_nonHNSC_among_baseline_replicated": {
+  "n": 818,
+  "nonHNSC_same_direction": 744,
+  "nonHNSC_replicated": 261,
+  "nonHNSC_nominal": 430,
+  "median_effect_HNSC": 0.636,
+  "median_effect_nonHNSC": 0.212
+ },
+ "C1_same_cancer": {
+  "C1_sites_disc_sig_in_ge1_validation_cancer": 1205,
+  "of_which_same_cancer_testable": 974,
+  "same_cancer_replicated_ge1": 796,
+  "same_cancer_replicated_ge2": 102,
+  "pooled_replicated_and_same_cancer_replicated": 702,
+  "pooled_replicated_without_same_cancer_replication": 526,
+  "same_cancer_replicated_by_cancer": {
+   "HNSC": 740,
+   "KIRC": 2,
+   "LIHC": 23,
+   "LUAD": 142
+  },
+  "same_cancer_replicated_only_HNSC": 641,
+  "same_cancer_replicated_in_nonHNSC": 155
+ },
+ "flags_C1": {
+  "mapping_ambiguous": 60,
+  "technical_concern": 272,
+  "both": 5,
+  "union": 327,
+  "genotype_suspect": 272,
+  "measurement_coupled": 0
+ },
+ "flags_LUAD_decreases": {
+  "sites": 591,
+  "mapping_ambiguous": 25,
+  "technical_concern": 17,
+  "both": 1,
+  "union": 41,
+  "genotype_suspect": 16,
+  "measurement_coupled": 1
+ },
+ "flags_ShortlistA": {
+  "sites": 270,
+  "mapping_ambiguous": 4,
+  "technical_concern": 0,
+  "ambiguous_sites": {
+   "chr12:54235425:-:T>C": "CBX5",
+   "chr15:92894030:+:A>G": "CHASERR;CHD2",
+   "chr7:55454437:-:T>C": "VOPP1",
+   "chr7:55454469:-:T>C": "VOPP1"
+  }
+ },
+ "ShortlistA": {
+  "legacy": 270,
+  "primary": 269,
+  "dropped": 1,
+  "added": 0,
+  "dropped_sites": {
+   "chr7:55454931:-:T>C": "VOPP1"
+  },
+  "primary_increases": 263,
+  "primary_genes": 126,
+  "primary_mapping_ambiguous": 4
+ }
+}

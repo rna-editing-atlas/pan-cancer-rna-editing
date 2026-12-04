@@ -1,0 +1,1034 @@
+{
+ "gate3_global_cov_spearman": {
+  "AEI_pct": {
+   "AEI_pct": 1.0,
+   "ADAR_log2cpm": 0.456,
+   "log10_pairs": 0.029,
+   "dup_fraction": -0.097,
+   "ADARB1_log2cpm": -0.114,
+   "leave_candidates_out_index": 0.635,
+   "log10_measurable_sites": 0.175
+  },
+  "ADAR_log2cpm": {
+   "AEI_pct": 0.456,
+   "ADAR_log2cpm": 1.0,
+   "log10_pairs": 0.202,
+   "dup_fraction": -0.289,
+   "ADARB1_log2cpm": -0.374,
+   "leave_candidates_out_index": 0.255,
+   "log10_measurable_sites": 0.174
+  },
+  "log10_pairs": {
+   "AEI_pct": 0.029,
+   "ADAR_log2cpm": 0.202,
+   "log10_pairs": 1.0,
+   "dup_fraction": 0.188,
+   "ADARB1_log2cpm": -0.057,
+   "leave_candidates_out_index": 0.548,
+   "log10_measurable_sites": 0.831
+  },
+  "dup_fraction": {
+   "AEI_pct": -0.097,
+   "ADAR_log2cpm": -0.289,
+   "log10_pairs": 0.188,
+   "dup_fraction": 1.0,
+   "ADARB1_log2cpm": -0.221,
+   "leave_candidates_out_index": 0.167,
+   "log10_measurable_sites": 0.152
+  },
+  "ADARB1_log2cpm": {
+   "AEI_pct": -0.114,
+   "ADAR_log2cpm": -0.374,
+   "log10_pairs": -0.057,
+   "dup_fraction": -0.221,
+   "ADARB1_log2cpm": 1.0,
+   "leave_candidates_out_index": -0.064,
+   "log10_measurable_sites": -0.059
+  },
+  "leave_candidates_out_index": {
+   "AEI_pct": 0.635,
+   "ADAR_log2cpm": 0.255,
+   "log10_pairs": 0.548,
+   "dup_fraction": 0.167,
+   "ADARB1_log2cpm": -0.064,
+   "leave_candidates_out_index": 1.0,
+   "log10_measurable_sites": 0.731
+  },
+  "log10_measurable_sites": {
+   "AEI_pct": 0.175,
+   "ADAR_log2cpm": 0.174,
+   "log10_pairs": 0.831,
+   "dup_fraction": 0.152,
+   "ADARB1_log2cpm": -0.059,
+   "leave_candidates_out_index": 0.731,
+   "log10_measurable_sites": 1.0
+  }
+ },
+ "gate3b_global_cov_spearman": {
+  "AEI_pct": {
+   "AEI_pct": 1.0,
+   "ADAR_log2cpm": 0.515,
+   "log10_pairs": 0.041,
+   "dup_fraction": 0.035,
+   "ADARB1_log2cpm": -0.197,
+   "leave_candidates_out_index": 0.303,
+   "log10_measurable_sites": -0.076
+  },
+  "ADAR_log2cpm": {
+   "AEI_pct": 0.515,
+   "ADAR_log2cpm": 1.0,
+   "log10_pairs": 0.232,
+   "dup_fraction": -0.135,
+   "ADARB1_log2cpm": -0.183,
+   "leave_candidates_out_index": 0.188,
+   "log10_measurable_sites": -0.078
+  },
+  "log10_pairs": {
+   "AEI_pct": 0.041,
+   "ADAR_log2cpm": 0.232,
+   "log10_pairs": 1.0,
+   "dup_fraction": -0.143,
+   "ADARB1_log2cpm": 0.068,
+   "leave_candidates_out_index": 0.765,
+   "log10_measurable_sites": 0.847
+  },
+  "dup_fraction": {
+   "AEI_pct": 0.035,
+   "ADAR_log2cpm": -0.135,
+   "log10_pairs": -0.143,
+   "dup_fraction": 1.0,
+   "ADARB1_log2cpm": -0.291,
+   "leave_candidates_out_index": -0.196,
+   "log10_measurable_sites": -0.124
+  },
+  "ADARB1_log2cpm": {
+   "AEI_pct": -0.197,
+   "ADAR_log2cpm": -0.183,
+   "log10_pairs": 0.068,
+   "dup_fraction": -0.291,
+   "ADARB1_log2cpm": 1.0,
+   "leave_candidates_out_index": 0.17,
+   "log10_measurable_sites": 0.113
+  },
+  "leave_candidates_out_index": {
+   "AEI_pct": 0.303,
+   "ADAR_log2cpm": 0.188,
+   "log10_pairs": 0.765,
+   "dup_fraction": -0.196,
+   "ADARB1_log2cpm": 0.17,
+   "leave_candidates_out_index": 1.0,
+   "log10_measurable_sites": 0.786
+  },
+  "log10_measurable_sites": {
+   "AEI_pct": -0.076,
+   "ADAR_log2cpm": -0.078,
+   "log10_pairs": 0.847,
+   "dup_fraction": -0.124,
+   "ADARB1_log2cpm": 0.113,
+   "leave_candidates_out_index": 0.786,
+   "log10_measurable_sites": 1.0
+  }
+ },
+ "G1": [
+  {
+   "set": "discovery",
+   "model": "PR",
+   "sites": "591 decreases",
+   "evaluable": 591,
+   "median_retention": 0.8736591432992151,
+   "ci95_locus_bootstrap": [
+    0.8607514535578443,
+    0.8900084257979147
+   ],
+   "median_se_ratio": 0.988430654480483,
+   "frac_retention_ge_0.5": 0.9983079526226735,
+   "frac_sign_kept": 1.0,
+   "nominal_p05_unadjusted": 591.0,
+   "nominal_p05_adjusted_same_sign": 587.0,
+   "replicated_unadjusted": NaN,
+   "replicated_adjusted": NaN,
+   "replicated_both": NaN,
+   "lost": NaN,
+   "lost_attenuation_dominant": NaN,
+   "lost_uncertainty_dominant": NaN,
+   "gained": NaN
+  },
+  {
+   "set": "discovery",
+   "model": "PR",
+   "sites": "467 increases",
+   "evaluable": 467,
+   "median_retention": 0.6039115469293791,
+   "ci95_locus_bootstrap": [
+    0.5857594281066223,
+    0.630246814284977
+   ],
+   "median_se_ratio": 0.9566143251315599,
+   "frac_retention_ge_0.5": 0.7430406852248393,
+   "frac_sign_kept": 0.9978586723768736,
+   "nominal_p05_unadjusted": 467.0,
+   "nominal_p05_adjusted_same_sign": 325.0,
+   "replicated_unadjusted": NaN,
+   "replicated_adjusted": NaN,
+   "replicated_both": NaN,
+   "lost": NaN,
+   "lost_attenuation_dominant": NaN,
+   "lost_uncertainty_dominant": NaN,
+   "gained": NaN
+  },
+  {
+   "set": "discovery",
+   "model": "PD",
+   "sites": "591 decreases",
+   "evaluable": 591,
+   "median_retention": 1.054730895323312,
+   "ci95_locus_bootstrap": [
+    1.0297867262095215,
+    1.0777211186898694
+   ],
+   "median_se_ratio": 1.2208180820960848,
+   "frac_retention_ge_0.5": 1.0,
+   "frac_sign_kept": 1.0,
+   "nominal_p05_unadjusted": 591.0,
+   "nominal_p05_adjusted_same_sign": 569.0,
+   "replicated_unadjusted": NaN,
+   "replicated_adjusted": NaN,
+   "replicated_both": NaN,
+   "lost": NaN,
+   "lost_attenuation_dominant": NaN,
+   "lost_uncertainty_dominant": NaN,
+   "gained": NaN
+  },
+  {
+   "set": "discovery",
+   "model": "PD",
+   "sites": "467 increases",
+   "evaluable": 467,
+   "median_retention": 0.7688209645456541,
+   "ci95_locus_bootstrap": [
+    0.7333007313961227,
+    0.7937454955612929
+   ],
+   "median_se_ratio": 1.223342828289106,
+   "frac_retention_ge_0.5": 0.8693790149892934,
+   "frac_sign_kept": 1.0,
+   "nominal_p05_unadjusted": 467.0,
+   "nominal_p05_adjusted_same_sign": 308.0,
+   "replicated_unadjusted": NaN,
+   "replicated_adjusted": NaN,
+   "replicated_both": NaN,
+   "lost": NaN,
+   "lost_attenuation_dominant": NaN,
+   "lost_uncertainty_dominant": NaN,
+   "gained": NaN
+  },
+  {
+   "set": "validation",
+   "model": "PR",
+   "sites": "591 decreases",
+   "evaluable": 324,
+   "median_retention": 0.9332066057613964,
+   "ci95_locus_bootstrap": [
+    0.8890945803900168,
+    0.9695736132532763
+   ],
+   "median_se_ratio": 0.9739597926868154,
+   "frac_retention_ge_0.5": 0.9166666666666666,
+   "frac_sign_kept": 0.9537037037037037,
+   "nominal_p05_unadjusted": NaN,
+   "nominal_p05_adjusted_same_sign": NaN,
+   "replicated_unadjusted": 196.0,
+   "replicated_adjusted": 189.0,
+   "replicated_both": 175.0,
+   "lost": 21.0,
+   "lost_attenuation_dominant": 21.0,
+   "lost_uncertainty_dominant": 0.0,
+   "gained": 14.0
+  },
+  {
+   "set": "validation",
+   "model": "PR",
+   "sites": "467 increases",
+   "evaluable": 180,
+   "median_retention": 0.45896039874622585,
+   "ci95_locus_bootstrap": [
+    0.3411875867655992,
+    0.5661748201792814
+   ],
+   "median_se_ratio": 0.9383858644230174,
+   "frac_retention_ge_0.5": 0.45,
+   "frac_sign_kept": 0.7666666666666667,
+   "nominal_p05_unadjusted": NaN,
+   "nominal_p05_adjusted_same_sign": NaN,
+   "replicated_unadjusted": 60.0,
+   "replicated_adjusted": 22.0,
+   "replicated_both": 22.0,
+   "lost": 38.0,
+   "lost_attenuation_dominant": 38.0,
+   "lost_uncertainty_dominant": 0.0,
+   "gained": 0.0
+  },
+  {
+   "set": "validation",
+   "model": "PD",
+   "sites": "591 decreases",
+   "evaluable": 324,
+   "median_retention": 1.059136394416477,
+   "ci95_locus_bootstrap": [
+    0.9884959259682321,
+    1.1286478717063129
+   ],
+   "median_se_ratio": 1.2409997261349979,
+   "frac_retention_ge_0.5": 0.9166666666666666,
+   "frac_sign_kept": 0.9660493827160493,
+   "nominal_p05_unadjusted": NaN,
+   "nominal_p05_adjusted_same_sign": NaN,
+   "replicated_unadjusted": 196.0,
+   "replicated_adjusted": 166.0,
+   "replicated_both": 153.0,
+   "lost": 43.0,
+   "lost_attenuation_dominant": 19.0,
+   "lost_uncertainty_dominant": 24.0,
+   "gained": 13.0
+  },
+  {
+   "set": "validation",
+   "model": "PD",
+   "sites": "467 increases",
+   "evaluable": 177,
+   "median_retention": 0.45039608589805347,
+   "ci95_locus_bootstrap": [
+    0.2784503085753346,
+    0.5809607202457727
+   ],
+   "median_se_ratio": 1.1899529512556384,
+   "frac_retention_ge_0.5": 0.4576271186440678,
+   "frac_sign_kept": 0.672316384180791,
+   "nominal_p05_unadjusted": NaN,
+   "nominal_p05_adjusted_same_sign": NaN,
+   "replicated_unadjusted": 60.0,
+   "replicated_adjusted": 14.0,
+   "replicated_both": 14.0,
+   "lost": 46.0,
+   "lost_attenuation_dominant": 36.0,
+   "lost_uncertainty_dominant": 10.0,
+   "gained": 0.0
+  }
+ ],
+ "G2": [
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(a) AEI only",
+   "median_retention_decreases": 1.1264572549416743,
+   "median_retention_increases": 0.6236353573577618,
+   "ci95_retention_decreases": [
+    1.0765251843171761,
+    1.1521655629712324
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 196.0,
+   "replicated_increases": 32.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(b) ADAR1 only",
+   "median_retention_decreases": 1.0193296698979082,
+   "median_retention_increases": 0.4620475676564647,
+   "ci95_retention_decreases": [
+    0.9704246881518561,
+    1.1059829095754248
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 160.0,
+   "replicated_increases": 15.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(c) depth only",
+   "median_retention_decreases": 1.0045864443423673,
+   "median_retention_increases": 0.9990269126714564,
+   "ci95_retention_decreases": [
+    1.002295256387613,
+    1.0071513349015526
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 196.0,
+   "replicated_increases": 57.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(e) leave-candidates-out global index + ADAR1 + depth",
+   "median_retention_decreases": 0.8811491435902425,
+   "median_retention_increases": 0.5692883378970899,
+   "ci95_retention_decreases": [
+    0.8334228444980398,
+    0.9401584550404458
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 93.0,
+   "replicated_increases": 8.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(f) primary + log measurable sites + duplicate fraction",
+   "median_retention_decreases": 1.0757973446896023,
+   "median_retention_increases": 0.5474882733183262,
+   "ci95_retention_decreases": [
+    1.0143465918870005,
+    1.1451335094730684
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 155.0,
+   "replicated_increases": 15.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "primary (reference)",
+   "median_retention_decreases": 1.0591363598356551,
+   "median_retention_increases": 0.45039602739006035,
+   "ci95_retention_decreases": [
+    0.9821973708528647,
+    1.128647683207903
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 166.0,
+   "replicated_increases": 14.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PD",
+   "covariates": "(d) LOCO-chromosome Alu index + ADAR1 + depth",
+   "median_retention_decreases": 1.0141726639582982,
+   "median_retention_increases": 0.48730732219199263,
+   "ci95_retention_decreases": [
+    0.9652494081809244,
+    1.0808387565212128
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 150.0,
+   "replicated_increases": 15.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(a) AEI only",
+   "median_retention_decreases": 0.9627946544086837,
+   "median_retention_increases": 0.5838604471040358,
+   "ci95_retention_decreases": [
+    0.9422599325603578,
+    0.9958409023540113
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 191.0,
+   "replicated_increases": 28.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(b) ADAR1 only",
+   "median_retention_decreases": 0.9549869932209117,
+   "median_retention_increases": 0.5582807449971295,
+   "ci95_retention_decreases": [
+    0.9166153388920899,
+    0.982993124128403
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 193.0,
+   "replicated_increases": 32.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(c) depth only",
+   "median_retention_decreases": 1.0019369554611604,
+   "median_retention_increases": 0.9981176598704576,
+   "ci95_retention_decreases": [
+    1.0003960699245507,
+    1.004403352198314
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 193.0,
+   "replicated_increases": 59.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(e) leave-candidates-out global index + ADAR1 + depth",
+   "median_retention_decreases": 0.8771121317100894,
+   "median_retention_increases": 0.5478329994909634,
+   "ci95_retention_decreases": [
+    0.8367738164235065,
+    0.9148186453119814
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 175.0,
+   "replicated_increases": 27.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(f) primary + log measurable sites + duplicate fraction",
+   "median_retention_decreases": 0.8352341149071714,
+   "median_retention_increases": 0.4469689717193729,
+   "ci95_retention_decreases": [
+    0.8025183732729325,
+    0.8771027003139324
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 176.0,
+   "replicated_increases": 20.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "primary (reference)",
+   "median_retention_decreases": 0.933206606368858,
+   "median_retention_increases": 0.45896035468461377,
+   "ci95_retention_decreases": [
+    0.8890777904393606,
+    0.9660571071554637
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 189.0,
+   "replicated_increases": 22.0
+  },
+  {
+   "set": "validation",
+   "estimator": "PR",
+   "covariates": "(d) LOCO-chromosome Alu index + ADAR1 + depth",
+   "median_retention_decreases": 0.938989410271215,
+   "median_retention_increases": 0.5168641847188384,
+   "ci95_retention_decreases": [
+    0.8925457405341016,
+    0.9796735720847022
+   ],
+   "testable_decreases": 318.0,
+   "replicated_decreases": 197.0,
+   "replicated_increases": 30.0
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(a) AEI only",
+   "median_retention_decreases": 1.0910587477197091,
+   "median_retention_increases": 0.7913877187035977,
+   "ci95_retention_decreases": [
+    1.0702544063256092,
+    1.102786254379072
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(b) ADAR1 only",
+   "median_retention_decreases": 1.02661205572147,
+   "median_retention_increases": 0.80084247280462,
+   "ci95_retention_decreases": [
+    1.0007217474051855,
+    1.04844331071633
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(c) depth only",
+   "median_retention_decreases": 1.027590664128498,
+   "median_retention_increases": 0.9907217946474532,
+   "ci95_retention_decreases": [
+    1.0240090123141643,
+    1.0331067740983872
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(e) leave-candidates-out global index + ADAR1 + depth",
+   "median_retention_decreases": 1.0610869302186268,
+   "median_retention_increases": 0.7379388491110808,
+   "ci95_retention_decreases": [
+    1.0211009416902461,
+    1.0917223798342643
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(f) primary + log measurable sites + duplicate fraction",
+   "median_retention_decreases": 1.011305065067113,
+   "median_retention_increases": 0.7088727432895373,
+   "ci95_retention_decreases": [
+    0.9765522775377092,
+    1.0601927361607337
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "primary (reference)",
+   "median_retention_decreases": 1.0547308992030298,
+   "median_retention_increases": 0.7688209453664614,
+   "ci95_retention_decreases": [
+    1.0286984247675852,
+    1.080244285384194
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PD",
+   "covariates": "(d) LOCO-chromosome Alu index + ADAR1 + depth",
+   "median_retention_decreases": 1.0965134617992842,
+   "median_retention_increases": 0.6793947341256712,
+   "ci95_retention_decreases": [
+    1.0589282156754771,
+    1.1222607710480443
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(a) AEI only",
+   "median_retention_decreases": 1.003405763907888,
+   "median_retention_increases": 0.6962947016296788,
+   "ci95_retention_decreases": [
+    0.9941363611839971,
+    1.0131415874988792
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(b) ADAR1 only",
+   "median_retention_decreases": 0.8590826602990285,
+   "median_retention_increases": 0.7040421307550756,
+   "ci95_retention_decreases": [
+    0.8399088004266381,
+    0.8745732611597334
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(c) depth only",
+   "median_retention_decreases": 0.9926182920786809,
+   "median_retention_increases": 0.9620875883234828,
+   "ci95_retention_decreases": [
+    0.9888968682494423,
+    0.995171817531302
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(e) leave-candidates-out global index + ADAR1 + depth",
+   "median_retention_decreases": 0.8574317433748525,
+   "median_retention_increases": 0.5749100008022235,
+   "ci95_retention_decreases": [
+    0.8396304363407536,
+    0.8734365108846499
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(f) primary + log measurable sites + duplicate fraction",
+   "median_retention_decreases": 0.6764791790319622,
+   "median_retention_increases": 0.46008696955774886,
+   "ci95_retention_decreases": [
+    0.6469362979956444,
+    0.6936102518791624
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "primary (reference)",
+   "median_retention_decreases": 0.8734255678584883,
+   "median_retention_increases": 0.6062558632866262,
+   "ci95_retention_decreases": [
+    0.8613921850211579,
+    0.890381902042966
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  },
+  {
+   "set": "discovery",
+   "estimator": "PR",
+   "covariates": "(d) LOCO-chromosome Alu index + ADAR1 + depth",
+   "median_retention_decreases": 0.8579635978025925,
+   "median_retention_increases": 0.508647814234345,
+   "ci95_retention_decreases": [
+    0.838795204107298,
+    0.876182672106934
+   ],
+   "testable_decreases": NaN,
+   "replicated_decreases": NaN,
+   "replicated_increases": NaN
+  }
+ ],
+ "G3": [
+  {
+   "specification": "reference: D-056 primary (>=20 reads, logit, t)",
+   "testable_decreases": 318,
+   "replicated_decreases": 196,
+   "same_direction": 296,
+   "replicated_increases": 60,
+   "family_size": 492,
+   "family": "all testable LUAD candidates"
+  },
+  {
+   "specification": "(a) >=50 reads in both samples",
+   "testable_decreases": 201,
+   "replicated_decreases": 126,
+   "same_direction": 189,
+   "replicated_increases": 24,
+   "family_size": 261,
+   "family": "all testable LUAD candidates"
+  },
+  {
+   "specification": "(b) paired regression on the site's own \u0394log10 coverage",
+   "testable_decreases": 318,
+   "replicated_decreases": 160,
+   "same_direction": 282,
+   "replicated_increases": 49,
+   "family_size": 492,
+   "family": "all testable LUAD candidates"
+  },
+  {
+   "specification": "(c) excluding sites with tumour-normal measurability imbalance >=0.25",
+   "testable_decreases": 318,
+   "replicated_decreases": 193,
+   "same_direction": 296,
+   "replicated_increases": 59,
+   "family_size": 480,
+   "family": "testable candidates with imbalance <0.25 (1008 of 1,058 sites)"
+  },
+  {
+   "specification": "(d) \u0394 editing level instead of logit",
+   "testable_decreases": 318,
+   "replicated_decreases": 201,
+   "same_direction": 294,
+   "replicated_increases": 69,
+   "family_size": 492,
+   "family": "all testable LUAD candidates"
+  },
+  {
+   "specification": "(e) one-sided Wilcoxon signed-rank",
+   "testable_decreases": 318,
+   "replicated_decreases": 192,
+   "same_direction": 280,
+   "replicated_increases": 55,
+   "family_size": 492,
+   "family": "all testable LUAD candidates"
+  },
+  {
+   "specification": "(f) REDIportal-known sites only",
+   "testable_decreases": 318,
+   "replicated_decreases": 194,
+   "same_direction": 296,
+   "replicated_increases": 58,
+   "family_size": 485,
+   "family": "testable REDIportal-known candidates (1039 sites)"
+  },
+  {
+   "specification": "(g) Alu sites only",
+   "testable_decreases": 318,
+   "replicated_decreases": 171,
+   "same_direction": 296,
+   "replicated_increases": 47,
+   "family_size": 431,
+   "family": "testable Alu candidates (923 sites)"
+  }
+ ],
+ "G4_background_pool": 30117,
+ "G4_dAEI": {
+  "mean": 0.06916740740740737,
+  "sd": 0.11935429252029414,
+  "median": 0.07148999999999994,
+  "patients_positive": 20
+ },
+ "G4": [
+  {
+   "delta": 0.2,
+   "spike": "site-specific",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.697,
+   "baseline_one_sided_p05": 0.048,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.2,
+   "spike": "site-specific",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.666,
+   "baseline_one_sided_p05": 0.056,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.2,
+   "spike": "site-specific",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.832,
+   "iqr_retention": "0.83-0.85",
+   "detected_one_sided_p05": 0.681,
+   "baseline_one_sided_p05": 0.07,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.2,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "0.87-1.00",
+   "detected_one_sided_p05": 0.583,
+   "baseline_one_sided_p05": 0.048,
+   "beta": -2.892,
+   "shift_sd_over_patients": 0.345
+  },
+  {
+   "delta": 0.2,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 0.0,
+   "iqr_retention": "-0.00-0.00",
+   "detected_one_sided_p05": 0.118,
+   "baseline_one_sided_p05": 0.056,
+   "beta": -2.892,
+   "shift_sd_over_patients": 0.345
+  },
+  {
+   "delta": 0.2,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.346,
+   "iqr_retention": "0.31-0.35",
+   "detected_one_sided_p05": 0.392,
+   "baseline_one_sided_p05": 0.07,
+   "beta": -2.892,
+   "shift_sd_over_patients": 0.345
+  },
+  {
+   "delta": 0.35,
+   "spike": "site-specific",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.832,
+   "baseline_one_sided_p05": 0.043,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.35,
+   "spike": "site-specific",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.808,
+   "baseline_one_sided_p05": 0.067,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.35,
+   "spike": "site-specific",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.832,
+   "iqr_retention": "0.83-0.84",
+   "detected_one_sided_p05": 0.819,
+   "baseline_one_sided_p05": 0.055,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.35,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "0.88-1.00",
+   "detected_one_sided_p05": 0.666,
+   "baseline_one_sided_p05": 0.043,
+   "beta": -5.06,
+   "shift_sd_over_patients": 0.604
+  },
+  {
+   "delta": 0.35,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 0.0,
+   "iqr_retention": "-0.00-0.00",
+   "detected_one_sided_p05": 0.136,
+   "baseline_one_sided_p05": 0.067,
+   "beta": -5.06,
+   "shift_sd_over_patients": 0.604
+  },
+  {
+   "delta": 0.35,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.346,
+   "iqr_retention": "0.31-0.35",
+   "detected_one_sided_p05": 0.476,
+   "baseline_one_sided_p05": 0.055,
+   "beta": -5.06,
+   "shift_sd_over_patients": 0.604
+  },
+  {
+   "delta": 0.5,
+   "spike": "site-specific",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.905,
+   "baseline_one_sided_p05": 0.043,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.5,
+   "spike": "site-specific",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "1.00-1.00",
+   "detected_one_sided_p05": 0.872,
+   "baseline_one_sided_p05": 0.055,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.5,
+   "spike": "site-specific",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.832,
+   "iqr_retention": "0.83-0.84",
+   "detected_one_sided_p05": 0.895,
+   "baseline_one_sided_p05": 0.051,
+   "beta": NaN,
+   "shift_sd_over_patients": 0.0
+  },
+  {
+   "delta": 0.5,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "M0",
+   "sites": 1000,
+   "median_retention": 1.0,
+   "iqr_retention": "0.86-1.00",
+   "detected_one_sided_p05": 0.733,
+   "baseline_one_sided_p05": 0.043,
+   "beta": -7.229,
+   "shift_sd_over_patients": 0.863
+  },
+  {
+   "delta": 0.5,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PD",
+   "sites": 1000,
+   "median_retention": 0.0,
+   "iqr_retention": "0.00-0.00",
+   "detected_one_sided_p05": 0.123,
+   "baseline_one_sided_p05": 0.055,
+   "beta": -7.229,
+   "shift_sd_over_patients": 0.863
+  },
+  {
+   "delta": 0.5,
+   "spike": "activity-coupled (shift = beta x \u0394AEI, mean -\u03b4)",
+   "model": "PR",
+   "sites": 1000,
+   "median_retention": 0.346,
+   "iqr_retention": "0.31-0.35",
+   "detected_one_sided_p05": 0.592,
+   "baseline_one_sided_p05": 0.051,
+   "beta": -7.229,
+   "shift_sd_over_patients": 0.863
+  }
+ ],
+ "G5_validation": {
+  "observed": 196,
+  "null_mean": 0.328,
+  "null_q95": 0.0,
+  "null_max": 109,
+  "replicates_ge_observed": 0,
+  "B": 1000
+ },
+ "G5_discovery_gate": {
+  "recomputed_decreases": 605,
+  "recomputed_significant": 1477,
+  "table_decreases": 605,
+  "table_significant": 1477,
+  "max_abs_effect_diff": 1.2462765039966683e-06
+ },
+ "G5_discovery": {
+  "observed_decreases": 605,
+  "null_mean": 0.0,
+  "null_q95": 0.0,
+  "null_max": 0,
+  "B": 100,
+  "eligible_sites": 18948
+ }
+}

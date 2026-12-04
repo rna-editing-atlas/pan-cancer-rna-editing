@@ -1,0 +1,430 @@
+{
+ "R1": {
+  "M0": {
+   "testable": 318,
+   "replicated": 196,
+   "same_direction": 296
+  },
+  "M1": {
+   "testable": 318,
+   "replicated": 189,
+   "same_direction": 299
+  },
+  "PD1": {
+   "testable": 318,
+   "replicated": 166,
+   "same_direction": 299
+  }
+ },
+ "R2": {
+  "replicated": 196,
+  "testable": 318,
+  "frac": 0.6163522012578616,
+  "boot_ci_replicated": [
+   157.0,
+   222.0
+  ],
+  "boot_ci_frac": [
+   0.49677660792863026,
+   0.6940439719323787
+  ],
+  "boot_ci_testable": [
+   311.0,
+   322.0
+  ],
+  "clopper_pearson_frac_sites_as_independent": [
+   0.5604502147822046,
+   0.6700649683019718
+  ],
+  "same_direction": 296,
+  "frac_same_direction": 0.9308176100628931,
+  "boot_ci_frac_same_direction": [
+   0.8434457219545904,
+   0.9373089733542319
+  ],
+  "clopper_pearson_same_direction": [
+   0.8971282001952091,
+   0.9561390129548408
+  ],
+  "ratio_of_medians": 0.6412952342979438,
+  "boot_ci_ratio_of_medians": [
+   0.5219406116978084,
+   0.7935846419439367
+  ],
+  "slope_through_origin": 0.7213182492935228,
+  "boot_ci_slope": [
+   0.5947945244401378,
+   0.8334151299493073
+  ],
+  "B": 2000
+ },
+ "R3": [
+  {
+   "design": "leave-two-out",
+   "k_pairs": 25,
+   "n": 351,
+   "rep_median": 185.0,
+   "rep_min": 165,
+   "rep_max": 196,
+   "rep_q025": 172.0,
+   "rep_q975": 195.0,
+   "testable_median": 316.0,
+   "same_dir_median": 293.0,
+   "rep_frac_of_testable_median": 0.584
+  },
+  {
+   "design": "random subset",
+   "k_pairs": 10,
+   "n": 200,
+   "rep_median": 52.0,
+   "rep_min": 9,
+   "rep_max": 110,
+   "rep_q025": 23.975,
+   "rep_q975": 97.025,
+   "testable_median": 217.0,
+   "same_dir_median": 191.0,
+   "rep_frac_of_testable_median": 0.234
+  },
+  {
+   "design": "random subset",
+   "k_pairs": 15,
+   "n": 200,
+   "rep_median": 110.5,
+   "rep_min": 55,
+   "rep_max": 170,
+   "rep_q025": 78.875,
+   "rep_q975": 147.025,
+   "testable_median": 296.0,
+   "same_dir_median": 267.5,
+   "rep_frac_of_testable_median": 0.373
+  },
+  {
+   "design": "random subset",
+   "k_pairs": 20,
+   "n": 200,
+   "rep_median": 157.0,
+   "rep_min": 128,
+   "rep_max": 186,
+   "rep_q025": 130.975,
+   "rep_q975": 179.0,
+   "testable_median": 311.0,
+   "same_dir_median": 285.0,
+   "rep_frac_of_testable_median": 0.505
+  },
+  {
+   "design": "random subset",
+   "k_pairs": 24,
+   "n": 200,
+   "rep_median": 180.5,
+   "rep_min": 161,
+   "rep_max": 197,
+   "rep_q025": 167.975,
+   "rep_q975": 192.0,
+   "testable_median": 315.0,
+   "same_dir_median": 292.0,
+   "rep_frac_of_testable_median": 0.572
+  }
+ ],
+ "R4_reasons": {
+  "testable": 318,
+  "not eligible in validation: <10 tumour or <10 normal libraries with >=20 reads": 143,
+  "not eligible in validation: edited (>=0.01) in <10 measurable tumour or normal libraries": 124,
+  "in validation universe, <10 pairs measurable in both samples": 6
+ },
+ "R4_compare": [
+  {
+   "variable": "disc_effect",
+   "median_testable": -0.548,
+   "median_untestable": -0.6486,
+   "test": "Mann-Whitney",
+   "p": 0.0,
+   "detail": NaN,
+   "bh": 0.0
+  },
+  {
+   "variable": "disc_dfrac",
+   "median_testable": -0.035,
+   "median_untestable": -0.0304,
+   "test": "Mann-Whitney",
+   "p": 0.1447,
+   "detail": NaN,
+   "bh": 0.1447
+  },
+  {
+   "variable": "disc_median_cov",
+   "median_testable": 67.75,
+   "median_untestable": 47.5,
+   "test": "Mann-Whitney",
+   "p": 0.0,
+   "detail": NaN,
+   "bh": 0.0
+  },
+  {
+   "variable": "disc_level_normal",
+   "median_testable": 0.0842,
+   "median_untestable": 0.0528,
+   "test": "Mann-Whitney",
+   "p": 0.0,
+   "detail": NaN,
+   "bh": 0.0
+  },
+  {
+   "variable": "region",
+   "median_testable": NaN,
+   "median_untestable": NaN,
+   "test": "chi-square",
+   "p": 0.0,
+   "detail": "CDS: 13/20 testable; UTR3: 268/423 testable; UTR5: 1/10 testable; exon_nc: 35/93 testable; intron: 1/45 testable",
+   "bh": 0.0
+  },
+  {
+   "variable": "repeat_class",
+   "median_testable": NaN,
+   "median_untestable": NaN,
+   "test": "chi-square",
+   "p": 0.0004,
+   "detail": "Alu: 287/526 testable; nonrepetitive: 21/28 testable; repetitive_nonAlu: 10/37 testable",
+   "bh": 0.0004
+  }
+ ],
+ "R5": [
+  {
+   "set": "discovery",
+   "min_reads": 20,
+   "site_subset": "all 591",
+   "patients": 58,
+   "median_finite": 495.5,
+   "min_finite": 279,
+   "median_frac": 0.7242814754747928,
+   "majority": 56,
+   "lower_ci_above_half": 55,
+   "majority_nonzero": 57,
+   "mean_negative": 57
+  },
+  {
+   "set": "discovery",
+   "min_reads": 20,
+   "site_subset": "no technical or mapping flag",
+   "patients": 58,
+   "median_finite": 465.0,
+   "min_finite": 255,
+   "median_frac": 0.7237690077057943,
+   "majority": 56,
+   "lower_ci_above_half": 55,
+   "majority_nonzero": 57,
+   "mean_negative": 56
+  },
+  {
+   "set": "discovery",
+   "min_reads": 20,
+   "site_subset": "one lead site per 1-kb locus",
+   "patients": 58,
+   "median_finite": 179.5,
+   "min_finite": 97,
+   "median_frac": 0.756298773690078,
+   "majority": 57,
+   "lower_ci_above_half": 55,
+   "majority_nonzero": 57,
+   "mean_negative": 57
+  },
+  {
+   "set": "discovery",
+   "min_reads": 30,
+   "site_subset": "all 591",
+   "patients": 58,
+   "median_finite": 392.0,
+   "min_finite": 185,
+   "median_frac": 0.7342797658560136,
+   "majority": 57,
+   "lower_ci_above_half": 54,
+   "majority_nonzero": 57,
+   "mean_negative": 56
+  },
+  {
+   "set": "discovery",
+   "min_reads": 50,
+   "site_subset": "all 591",
+   "patients": 58,
+   "median_finite": 231.5,
+   "min_finite": 104,
+   "median_frac": 0.7471422482272252,
+   "majority": 56,
+   "lower_ci_above_half": 52,
+   "majority_nonzero": 57,
+   "mean_negative": 56
+  },
+  {
+   "set": "validation",
+   "min_reads": 20,
+   "site_subset": "all 591",
+   "patients": 27,
+   "median_finite": 397.0,
+   "min_finite": 338,
+   "median_frac": 0.5976190476190476,
+   "majority": 26,
+   "lower_ci_above_half": 22,
+   "majority_nonzero": 27,
+   "mean_negative": 27
+  },
+  {
+   "set": "validation",
+   "min_reads": 20,
+   "site_subset": "no technical or mapping flag",
+   "patients": 27,
+   "median_finite": 378.0,
+   "min_finite": 323,
+   "median_frac": 0.6124661246612466,
+   "majority": 25,
+   "lower_ci_above_half": 22,
+   "majority_nonzero": 27,
+   "mean_negative": 27
+  },
+  {
+   "set": "validation",
+   "min_reads": 20,
+   "site_subset": "one lead site per 1-kb locus",
+   "patients": 27,
+   "median_finite": 146.0,
+   "min_finite": 118,
+   "median_frac": 0.656934306569343,
+   "majority": 25,
+   "lower_ci_above_half": 18,
+   "majority_nonzero": 27,
+   "mean_negative": 27
+  },
+  {
+   "set": "validation",
+   "min_reads": 30,
+   "site_subset": "all 591",
+   "patients": 27,
+   "median_finite": 328.0,
+   "min_finite": 261,
+   "median_frac": 0.6167146974063401,
+   "majority": 26,
+   "lower_ci_above_half": 22,
+   "majority_nonzero": 27,
+   "mean_negative": 27
+  },
+  {
+   "set": "validation",
+   "min_reads": 50,
+   "site_subset": "all 591",
+   "patients": 27,
+   "median_finite": 230.0,
+   "min_finite": 152,
+   "median_frac": 0.6616161616161617,
+   "majority": 26,
+   "lower_ci_above_half": 22,
+   "majority_nonzero": 27,
+   "mean_negative": 27
+  }
+ ],
+ "R6": [
+  {
+   "set": "discovery",
+   "metric": "log10 usable read pairs",
+   "pairs": 58,
+   "median_tumour_minus_normal": 0.014,
+   "tumour_higher": 31,
+   "p_wilcoxon": 0.3966,
+   "bh_within_set": 0.3966
+  },
+  {
+   "set": "discovery",
+   "metric": "duplicate fraction",
+   "pairs": 58,
+   "median_tumour_minus_normal": 0.0251,
+   "tumour_higher": 39,
+   "p_wilcoxon": 0.0013,
+   "bh_within_set": 0.0027
+  },
+  {
+   "set": "discovery",
+   "metric": "AEI signal-to-noise",
+   "pairs": 58,
+   "median_tumour_minus_normal": -5.9456,
+   "tumour_higher": 17,
+   "p_wilcoxon": 0.0,
+   "bh_within_set": 0.0001
+  },
+  {
+   "set": "discovery",
+   "metric": "measurable union sites (>=20 reads)",
+   "pairs": 58,
+   "median_tumour_minus_normal": 0.0176,
+   "tumour_higher": 32,
+   "p_wilcoxon": 0.1742,
+   "bh_within_set": 0.2323
+  },
+  {
+   "set": "validation",
+   "metric": "log10 usable read pairs",
+   "pairs": 27,
+   "median_tumour_minus_normal": -0.0079,
+   "tumour_higher": 11,
+   "p_wilcoxon": 0.7676,
+   "bh_within_set": 0.7676
+  },
+  {
+   "set": "validation",
+   "metric": "duplicate fraction",
+   "pairs": 27,
+   "median_tumour_minus_normal": 0.0096,
+   "tumour_higher": 15,
+   "p_wilcoxon": 0.2386,
+   "bh_within_set": 0.4771
+  },
+  {
+   "set": "validation",
+   "metric": "AEI signal-to-noise",
+   "pairs": 27,
+   "median_tumour_minus_normal": 1.4926,
+   "tumour_higher": 22,
+   "p_wilcoxon": 0.0,
+   "bh_within_set": 0.0001
+  },
+  {
+   "set": "validation",
+   "metric": "measurable union sites (>=20 reads)",
+   "pairs": 27,
+   "median_tumour_minus_normal": 0.0072,
+   "tumour_higher": 14,
+   "p_wilcoxon": 0.6446,
+   "bh_within_set": 0.7676
+  }
+ ],
+ "R6_corr": [
+  {
+   "set": "discovery",
+   "outcome": "patient mean \u0394logit (591)",
+   "variable": "\u0394log10 usable read pairs",
+   "rho": 0.273,
+   "p": 0.038,
+   "n": 58
+  },
+  {
+   "set": "discovery",
+   "outcome": "patient mean \u0394logit (591)",
+   "variable": "\u0394measurable union sites (>=20 reads)",
+   "rho": 0.228,
+   "p": 0.085,
+   "n": 58
+  },
+  {
+   "set": "validation",
+   "outcome": "patient mean \u0394logit (591)",
+   "variable": "\u0394log10 usable read pairs",
+   "rho": 0.411,
+   "p": 0.033,
+   "n": 27
+  },
+  {
+   "set": "validation",
+   "outcome": "patient mean \u0394logit (591)",
+   "variable": "\u0394measurable union sites (>=20 reads)",
+   "rho": 0.457,
+   "p": 0.017,
+   "n": 27
+  }
+ ]
+}

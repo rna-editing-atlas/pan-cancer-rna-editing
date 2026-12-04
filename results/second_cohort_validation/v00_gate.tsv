@@ -1,0 +1,4 @@
+model	universe_mismatch	max_abs_effect_diff	max_abs_se_diff	n_mismatch	new_testable	new_replicated	new_same_direction	table_testable	table_replicated	table_same_direction
+M0	0	5.26731459116192e-07	6.268889268801203e-07	0	318	196	296	318	196	296
+PD1	0	1.3354704272439122e-06	7.033798843369965e-07	0	318	166	299	318	166	299
+M1	0	7.09131112053285e-07	5.866372023710653e-07	0	318	189	299	318	189	299

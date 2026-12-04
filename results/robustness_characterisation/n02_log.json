@@ -1,0 +1,394 @@
+{
+ "primary_reproduced": {
+  "testable": 481,
+  "replicated": 395,
+  "same_direction": 457,
+  "fraction": 0.8212058212058212,
+  "same_direction_fraction": 0.9501039501039501,
+  "median_effect": -0.5101412596139767
+ },
+ "B3a": {
+  "replicates": 20,
+  "testable": [
+   481.0,
+   481.0,
+   481.0
+  ],
+  "replicated": [
+   363.5,
+   356.0,
+   373.0
+  ],
+  "fraction": [
+   0.7557172557172558,
+   0.7401247401247402,
+   0.7754677754677755
+  ],
+  "same_direction_fraction": [
+   0.9334719334719335,
+   0.9251559251559252,
+   0.9397089397089398
+  ],
+  "median_effect": [
+   -0.4974912830529333,
+   -0.5135799205660045,
+   -0.47792698752001644
+  ]
+ },
+ "B3b": {
+  "testable": 323,
+  "replicated": 280,
+  "same_direction": 309,
+  "fraction": 0.8668730650154799,
+  "same_direction_fraction": 0.9566563467492261,
+  "median_effect": -0.4557013902547427,
+  "min_pairs": 40
+ },
+ "B3c": {
+  "testable": 324,
+  "replicated": 261,
+  "same_direction": 309,
+  "fraction": 0.8055555555555556,
+  "same_direction_fraction": 0.9537037037037037,
+  "median_effect": -0.4711717205015902
+ },
+ "B3e_i": [
+  {
+   "covariate_difference": "duplicate_fraction",
+   "spearman_rho": -0.0715,
+   "p": 0.6253,
+   "bh_within_B3e": 0.7496
+  },
+  {
+   "covariate_difference": "unique_mapped_pct",
+   "spearman_rho": 0.1752,
+   "p": 0.2285,
+   "bh_within_B3e": 0.6095
+  },
+  {
+   "covariate_difference": "mismatch_rate_pct",
+   "spearman_rho": -0.2436,
+   "p": 0.0916,
+   "bh_within_B3e": 0.4124
+  },
+  {
+   "covariate_difference": "nofeature_frac",
+   "spearman_rho": 0.1604,
+   "p": 0.2709,
+   "bh_within_B3e": 0.6095
+  },
+  {
+   "covariate_difference": "mito_frac",
+   "spearman_rho": 0.0329,
+   "p": 0.8227,
+   "bh_within_B3e": 0.8227
+  },
+  {
+   "covariate_difference": "insert_median",
+   "spearman_rho": 0.0639,
+   "p": 0.6628,
+   "bh_within_B3e": 0.7496
+  },
+  {
+   "covariate_difference": "measurable_sites",
+   "spearman_rho": 0.2505,
+   "p": 0.0825,
+   "bh_within_B3e": 0.4124
+  },
+  {
+   "covariate_difference": "frag_unspliced_median (A3)",
+   "spearman_rho": -0.073,
+   "p": 0.6184,
+   "bh_within_B3e": 0.7496
+  },
+  {
+   "covariate_difference": "log10_usable_pairs",
+   "spearman_rho": 0.0632,
+   "p": 0.6664,
+   "bh_within_B3e": 0.7496
+  }
+ ],
+ "B3e_ii": {
+  "testable": 456,
+  "replicated": 356,
+  "same_direction": 431,
+  "fraction": 0.7807017543859649,
+  "same_direction_fraction": 0.9451754385964912,
+  "median_effect": -0.5470535226753017,
+  "random25_median": 322.0,
+  "random25_ci": [
+   282.0,
+   359.02499999999986
+  ],
+  "percentile_vs_random25": 0.961,
+  "max_abs_ddup_in_subset": 0.08632432148910868
+ },
+ "B3e_iii": {
+  "testable": 481,
+  "replicated": 388,
+  "same_direction": 454,
+  "fraction": 0.8066528066528067,
+  "same_direction_fraction": 0.9438669438669439,
+  "median_effect": -0.5206995673916568,
+  "pairs": 45,
+  "excluded_normals": [
+   "GSE140343_P027N",
+   "GSE140343_P028N",
+   "GSE140343_P053N",
+   "GSE140343_P074N"
+  ]
+ },
+ "B3f": [
+  {
+   "set": "testable_decreases",
+   "decreases_matched": 453,
+   "decreases_in_set_testable": 481,
+   "background_sites": 2181,
+   "patients_decrease_below_background": 49,
+   "patients": 49,
+   "median_patient_difference": -0.6379796574744,
+   "wilcoxon_p": 3.552713678800501e-15,
+   "median_site_effect_decreases": -0.5090453200344436,
+   "median_site_effect_matched_background": 0.05933463959621647,
+   "site_median_difference": -0.56837995963066,
+   "site_median_difference_boot_ci": [
+    -0.6546451785451017,
+    -0.513905374193196
+   ]
+  },
+  {
+   "set": "R420",
+   "decreases_matched": 389,
+   "decreases_in_set_testable": 413,
+   "background_sites": 1869,
+   "patients_decrease_below_background": 49,
+   "patients": 49,
+   "median_patient_difference": -0.681653146520694,
+   "wilcoxon_p": 3.552713678800501e-15,
+   "median_site_effect_decreases": -0.6125167905446053,
+   "median_site_effect_matched_background": 0.06239307892598609,
+   "site_median_difference": -0.6749098694705914,
+   "site_median_difference_boot_ci": [
+    -0.747522209786047,
+    -0.5866049159290982
+   ]
+  },
+  {
+   "set": "R172",
+   "decreases_matched": 156,
+   "decreases_in_set_testable": 172,
+   "background_sites": 750,
+   "patients_decrease_below_background": 49,
+   "patients": 49,
+   "median_patient_difference": -0.8375716117900852,
+   "wilcoxon_p": 3.552713678800501e-15,
+   "median_site_effect_decreases": -0.6616751719021132,
+   "median_site_effect_matched_background": 0.07172102209464065,
+   "site_median_difference": -0.7333961939967539,
+   "site_median_difference_boot_ci": [
+    -0.8344978466202922,
+    -0.6486987058831573
+   ]
+  }
+ ],
+ "B3g": {
+  "combinations": 1176,
+  "min": 371,
+  "median": 389.0,
+  "max": 399
+ },
+ "B3h": {
+  "decreases_testable_both_validations": 306,
+  "negative_in_all_three": 269,
+  "rho_discovery_GSE87340": 0.62734774264274,
+  "rho_discovery_GSE140343": 0.7129827228589948,
+  "rho_GSE87340_GSE140343": 0.6291289602827836,
+  "R420_negative_GSE87340_of_testable": [
+   265,
+   276
+  ],
+  "R420_negative_GSE140343_of_testable": [
+   412,
+   413
+  ]
+ },
+ "B3i": {
+  "b50": 0.27,
+  "b25": 0.52,
+  "b0": 1.57,
+  "f50": 0.53,
+  "f25": 0.65,
+  "reference_T1_background_median_shift": 0.064,
+  "reference_matched_background_site_median": 0.05933463959621647,
+  "median_testable_decrease_effect": -0.5101412596139767
+ },
+ "results": {
+  "primary": {
+   "testable": 481,
+   "replicated": 395,
+   "same_direction": 457,
+   "fraction": 0.8212058212058212,
+   "same_direction_fraction": 0.9501039501039501,
+   "median_effect": -0.5101412596139767
+  },
+  "B3a_coverage_matched": {
+   "replicates": 20,
+   "testable": [
+    481.0,
+    481.0,
+    481.0
+   ],
+   "replicated": [
+    363.5,
+    356.0,
+    373.0
+   ],
+   "fraction": [
+    0.7557172557172558,
+    0.7401247401247402,
+    0.7754677754677755
+   ],
+   "same_direction_fraction": [
+    0.9334719334719335,
+    0.9251559251559252,
+    0.9397089397089398
+   ],
+   "median_effect": [
+    -0.4974912830529333,
+    -0.5135799205660045,
+    -0.47792698752001644
+   ]
+  },
+  "B3b_measurable_80pct": {
+   "testable": 323,
+   "replicated": 280,
+   "same_direction": 309,
+   "fraction": 0.8668730650154799,
+   "same_direction_fraction": 0.9566563467492261,
+   "median_effect": -0.4557013902547427,
+   "min_pairs": 40
+  },
+  "B3c_min_reads_50": {
+   "testable": 324,
+   "replicated": 261,
+   "same_direction": 309,
+   "fraction": 0.8055555555555556,
+   "same_direction_fraction": 0.9537037037037037,
+   "median_effect": -0.4711717205015902
+  },
+  "B3e_ii_smallest_ddup_25": {
+   "testable": 456,
+   "replicated": 356,
+   "same_direction": 431,
+   "fraction": 0.7807017543859649,
+   "same_direction_fraction": 0.9451754385964912,
+   "median_effect": -0.5470535226753017,
+   "random25_median": 322.0,
+   "random25_ci": [
+    282.0,
+    359.02499999999986
+   ],
+   "percentile_vs_random25": 0.961,
+   "max_abs_ddup_in_subset": 0.08632432148910868
+  },
+  "B3e_iii_without_Q03_fail": {
+   "testable": 481,
+   "replicated": 388,
+   "same_direction": 454,
+   "fraction": 0.8066528066528067,
+   "same_direction_fraction": 0.9438669438669439,
+   "median_effect": -0.5206995673916568,
+   "pairs": 45,
+   "excluded_normals": [
+    "GSE140343_P027N",
+    "GSE140343_P028N",
+    "GSE140343_P053N",
+    "GSE140343_P074N"
+   ]
+  },
+  "B3f_matched_background": [
+   {
+    "set": "testable_decreases",
+    "decreases_matched": 453,
+    "decreases_in_set_testable": 481,
+    "background_sites": 2181,
+    "patients_decrease_below_background": 49,
+    "patients": 49,
+    "median_patient_difference": -0.6379796574744,
+    "wilcoxon_p": 3.552713678800501e-15,
+    "median_site_effect_decreases": -0.5090453200344436,
+    "median_site_effect_matched_background": 0.05933463959621647,
+    "site_median_difference": -0.56837995963066,
+    "site_median_difference_boot_ci": [
+     -0.6546451785451017,
+     -0.513905374193196
+    ]
+   },
+   {
+    "set": "R420",
+    "decreases_matched": 389,
+    "decreases_in_set_testable": 413,
+    "background_sites": 1869,
+    "patients_decrease_below_background": 49,
+    "patients": 49,
+    "median_patient_difference": -0.681653146520694,
+    "wilcoxon_p": 3.552713678800501e-15,
+    "median_site_effect_decreases": -0.6125167905446053,
+    "median_site_effect_matched_background": 0.06239307892598609,
+    "site_median_difference": -0.6749098694705914,
+    "site_median_difference_boot_ci": [
+     -0.747522209786047,
+     -0.5866049159290982
+    ]
+   },
+   {
+    "set": "R172",
+    "decreases_matched": 156,
+    "decreases_in_set_testable": 172,
+    "background_sites": 750,
+    "patients_decrease_below_background": 49,
+    "patients": 49,
+    "median_patient_difference": -0.8375716117900852,
+    "wilcoxon_p": 3.552713678800501e-15,
+    "median_site_effect_decreases": -0.6616751719021132,
+    "median_site_effect_matched_background": 0.07172102209464065,
+    "site_median_difference": -0.7333961939967539,
+    "site_median_difference_boot_ci": [
+     -0.8344978466202922,
+     -0.6486987058831573
+    ]
+   }
+  ],
+  "B3g_leave_two_out": {
+   "combinations": 1176,
+   "min": 371,
+   "median": 389.0,
+   "max": 399
+  },
+  "B3h_three_cohort": {
+   "decreases_testable_both_validations": 306,
+   "negative_in_all_three": 269,
+   "rho_discovery_GSE87340": 0.62734774264274,
+   "rho_discovery_GSE140343": 0.7129827228589948,
+   "rho_GSE87340_GSE140343": 0.6291289602827836,
+   "R420_negative_GSE87340_of_testable": [
+    265,
+    276
+   ],
+   "R420_negative_GSE140343_of_testable": [
+    412,
+    413
+   ]
+  },
+  "B3i_bias_strength": {
+   "b50": 0.27,
+   "b25": 0.52,
+   "b0": 1.57,
+   "f50": 0.53,
+   "f25": 0.65,
+   "reference_T1_background_median_shift": 0.064,
+   "reference_matched_background_site_median": 0.05933463959621647,
+   "median_testable_decrease_effect": -0.5101412596139767
+  }
+ }
+}

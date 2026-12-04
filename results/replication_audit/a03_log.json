@@ -1,0 +1,60 @@
+{
+ "legacy_rule_reproduces_D050_picks": true,
+ "picks_legacy": {
+  "chr1:160996562:-:T>C": "F11R",
+  "chr10:100361844:+:A>G": "SCD",
+  "chr15:41299253:+:A>G": "OIP5-AS1;ENSG00000285920",
+  "chr3:58156064:+:A>G": "FLNB",
+  "chr5:151271819:+:A>G": "GM2A",
+  "chr1:149941828:-:T>C": "OTUD7B"
+ },
+ "picks_primary": {
+  "chr1:160996562:-:T>C": "F11R",
+  "chr10:100361844:+:A>G": "SCD",
+  "chr15:41299253:+:A>G": "OIP5-AS1;ENSG00000285920",
+  "chr3:58156064:+:A>G": "FLNB",
+  "chr5:151271819:+:A>G": "GM2A",
+  "chr1:149941828:-:T>C": "OTUD7B"
+ },
+ "picks_unchanged": true,
+ "eligible": {
+  "legacy_sites": 82,
+  "legacy_loci": 57,
+  "primary_sites": 82,
+  "primary_loci": 57,
+  "lost_eligibility": {},
+  "gained_eligibility": []
+ },
+ "LUAD_recoding_COG3": {
+  "site": "chr13:45516236:+:A>G",
+  "aa": "I/V",
+  "disc_effect": -0.776,
+  "disc_dfrac": -0.147,
+  "levelN": 0.372,
+  "levelT": 0.225,
+  "disc_pairs": 49,
+  "val_dfrac": -0.215,
+  "val_class_legacy": "fdr",
+  "technical_concern": false,
+  "genotype_suspect": false,
+  "mapping_ambiguous": false,
+  "mapping_frac_unique": 1.0,
+  "median_cov": 42.0
+ },
+ "LUAD_recoding_COPA": {
+  "site": "chr1:160332454:-:T>C",
+  "aa": "I/V",
+  "disc_effect": -0.999,
+  "disc_dfrac": -0.14,
+  "levelN": 0.264,
+  "levelT": 0.124,
+  "disc_pairs": 55,
+  "val_dfrac": -0.129,
+  "val_class_legacy": "fdr",
+  "technical_concern": false,
+  "genotype_suspect": false,
+  "mapping_ambiguous": false,
+  "mapping_frac_unique": 1.0,
+  "median_cov": 150.25
+ }
+}

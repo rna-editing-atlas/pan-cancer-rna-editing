@@ -1,0 +1,5 @@
+model	testable_decreases	replicated_decreases	median_retention_decreases
+(a) dADARB1	318	0	0.7597730669854296
+(b) dendothelial + dAT1 + dAT2	318	0	0.11622399857243167
+(c) composition PC1 + PC2	318	0	1.000000004498372
+(e) primary + dADARB1	318	0	0.716574798259594

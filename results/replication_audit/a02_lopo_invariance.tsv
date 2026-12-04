@@ -1,0 +1,4 @@
+model	sites_in_universe	n_identical	max_abs_diff_effect	max_abs_diff_se	L_class_identical	L_replicated_ids_identical	L_max_rel_diff_p	L_max_rel_diff_q	L_replicated_decreases	P_class_identical	P_replicated_ids_identical	P_max_rel_diff_p	P_max_rel_diff_q	P_replicated_decreases
+M0	504	True	5.26731459116192e-07	6.268889268801203e-07	True	True	7.341215253617531e-06	5.781851714136746e-06	199	True	True	2.547905547558439e-06	2.547905547543604e-06	196
+M1	504	True	7.09131112053285e-07	5.866372023710653e-07	True	True	6.183706815460008e-06	6.183706815535956e-06	196	True	True	2.0609561095651008e-06	2.06095610952824e-06	189
+PD1	504	True	1.3354704272439122e-06	7.033798843369965e-07	True	True	5.604518881451673e-06	5.604518881460987e-06	181	True	True	2.2803569152849253e-06	2.280356915403986e-06	166

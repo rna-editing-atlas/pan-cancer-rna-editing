@@ -1,0 +1,10 @@
+group	validation_model	replicated	testable	replicated_legacy
+Pan-cancer increases	unadjusted	1203	2075	1215
+Pan-cancer increases	PR	28	2075	51
+Pan-cancer increases	PD	108	2075	127
+LUAD increases	unadjusted	60	174	66
+LUAD increases	PR	22	174	26
+LUAD increases	PD	14	174	17
+LUAD decreases	unadjusted	196	318	199
+LUAD decreases	PR	189	318	196
+LUAD decreases	PD	166	318	181

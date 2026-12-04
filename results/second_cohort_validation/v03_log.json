@@ -1,0 +1,186 @@
+{
+ "panel": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene_name": "COPA",
+   "vep_Amino_acids": "I/V",
+   "region": "CDS",
+   "v87_mean_level_normal": 0.242,
+   "v87_mean_dlevel": -0.129,
+   "v87_sd_dlevel": 0.08,
+   "n_pairs_90pct_power": 10,
+   "n_pairs_90pct_power_half_effect": 29
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "gene_name": "FLNB",
+   "vep_Amino_acids": "Q/R",
+   "region": "CDS",
+   "v87_mean_level_normal": 0.049,
+   "v87_mean_dlevel": -0.038,
+   "v87_sd_dlevel": 0.029,
+   "n_pairs_90pct_power": 13,
+   "n_pairs_90pct_power_half_effect": 41
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "gene_name": "COG3",
+   "vep_Amino_acids": "I/V",
+   "region": "CDS",
+   "v87_mean_level_normal": 0.399,
+   "v87_mean_dlevel": -0.215,
+   "v87_sd_dlevel": 0.108,
+   "n_pairs_90pct_power": 8,
+   "n_pairs_90pct_power_half_effect": 20
+  },
+  {
+   "site_id": "chr14:74735612:+:A>G",
+   "gene_name": "FCF1",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.112,
+   "v87_mean_dlevel": -0.077,
+   "v87_sd_dlevel": 0.04,
+   "n_pairs_90pct_power": 8,
+   "n_pairs_90pct_power_half_effect": 21
+  },
+  {
+   "site_id": "chr6:42888379:+:A>G",
+   "gene_name": "RPL7L1",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.154,
+   "v87_mean_dlevel": -0.079,
+   "v87_sd_dlevel": 0.051,
+   "n_pairs_90pct_power": 11,
+   "n_pairs_90pct_power_half_effect": 31
+  },
+  {
+   "site_id": "chr1:225786960:+:A>G",
+   "gene_name": "SRP9",
+   "vep_Amino_acids": "-",
+   "region": "CDS",
+   "v87_mean_level_normal": 0.102,
+   "v87_mean_dlevel": -0.062,
+   "v87_sd_dlevel": 0.04,
+   "n_pairs_90pct_power": 11,
+   "n_pairs_90pct_power_half_effect": 31
+  },
+  {
+   "site_id": "chr7:101091531:+:A>G",
+   "gene_name": "TRIM56",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.28,
+   "v87_mean_dlevel": -0.137,
+   "v87_sd_dlevel": 0.09,
+   "n_pairs_90pct_power": 11,
+   "n_pairs_90pct_power_half_effect": 32
+  },
+  {
+   "site_id": "chr1:184792186:-:T>C",
+   "gene_name": "NIBAN1",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.142,
+   "v87_mean_dlevel": -0.081,
+   "v87_sd_dlevel": 0.056,
+   "n_pairs_90pct_power": 12,
+   "n_pairs_90pct_power_half_effect": 35
+  },
+  {
+   "site_id": "chrX:74197629:-:T>C",
+   "gene_name": "FTX",
+   "vep_Amino_acids": "-",
+   "region": "exon_nc",
+   "v87_mean_level_normal": 0.141,
+   "v87_mean_dlevel": -0.107,
+   "v87_sd_dlevel": 0.079,
+   "n_pairs_90pct_power": 13,
+   "n_pairs_90pct_power_half_effect": 39
+  },
+  {
+   "site_id": "chr12:95078110:-:T>C",
+   "gene_name": "FGD6",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.161,
+   "v87_mean_dlevel": -0.118,
+   "v87_sd_dlevel": 0.091,
+   "n_pairs_90pct_power": 14,
+   "n_pairs_90pct_power_half_effect": 42
+  },
+  {
+   "site_id": "chr2:37100501:-:T>C",
+   "gene_name": "EIF2AK2",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.158,
+   "v87_mean_dlevel": -0.086,
+   "v87_sd_dlevel": 0.067,
+   "n_pairs_90pct_power": 14,
+   "n_pairs_90pct_power_half_effect": 43
+  },
+  {
+   "site_id": "chr12:123661825:+:A>G",
+   "gene_name": "GTF2H3",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.156,
+   "v87_mean_dlevel": -0.082,
+   "v87_sd_dlevel": 0.075,
+   "n_pairs_90pct_power": 18,
+   "n_pairs_90pct_power_half_effect": 57
+  },
+  {
+   "site_id": "chr17:50964384:-:T>C",
+   "gene_name": "SPAG9",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.154,
+   "v87_mean_dlevel": -0.08,
+   "v87_sd_dlevel": 0.073,
+   "n_pairs_90pct_power": 18,
+   "n_pairs_90pct_power_half_effect": 57
+  },
+  {
+   "site_id": "chr1:204556501:+:A>G",
+   "gene_name": "MDM4",
+   "vep_Amino_acids": "-",
+   "region": "UTR3",
+   "v87_mean_level_normal": 0.171,
+   "v87_mean_dlevel": -0.093,
+   "v87_sd_dlevel": 0.086,
+   "n_pairs_90pct_power": 18,
+   "n_pairs_90pct_power_half_effect": 59
+  },
+  {
+   "site_id": "chr7:56078974:+:A>G",
+   "gene_name": "SUMF2",
+   "vep_Amino_acids": "-",
+   "region": "CDS",
+   "v87_mean_level_normal": 0.214,
+   "v87_mean_dlevel": -0.112,
+   "v87_sd_dlevel": 0.109,
+   "n_pairs_90pct_power": 19,
+   "n_pairs_90pct_power_half_effect": 65
+  }
+ ],
+ "summary": {
+  "candidates_replicated_unflagged": 190,
+  "panel_sites": 15,
+  "recoding": 3,
+  "alpha_per_site": 0.0033333333333333335,
+  "max_n_pairs_90pct": 19.0,
+  "median_n_pairs_90pct": 13.0,
+  "max_n_pairs_half_effect": 65.0,
+  "min_mean_coverage_needed_note": "amplicon depth >= 1,000 reads per site per sample gives SE(level) <= 0.016 at level 0.3",
+  "controls": [
+   "FLNA Q2341R (ADAR2 substrate; positive control for decrease)",
+   "AZIN1 S367G (activity-coupled increase)",
+   "stable background control",
+   "stable background control",
+   "stable background control"
+  ]
+ }
+}

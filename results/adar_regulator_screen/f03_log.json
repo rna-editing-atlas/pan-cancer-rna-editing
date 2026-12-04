@@ -1,0 +1,391 @@
+{
+ "script": "f03",
+ "started": "2026-11-22 16:43:03",
+ "celltypes": {
+  "GSE308103": {
+   "AT1": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "AT2_like": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "B_cells": {
+    "samples_with_ge20": 43,
+    "frac_samples_ge20": 0.935,
+    "pairs": 20
+   },
+   "T_NK": {
+    "samples_with_ge20": 45,
+    "frac_samples_ge20": 0.978,
+    "pairs": 22
+   },
+   "endothelial": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "fibroblast_stromal": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "lymphatic": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "mast": {
+    "samples_with_ge20": 45,
+    "frac_samples_ge20": 0.978,
+    "pairs": 22
+   },
+   "myeloid": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "other_epithelial": {
+    "samples_with_ge20": 44,
+    "frac_samples_ge20": 0.957,
+    "pairs": 21
+   },
+   "smooth_muscle_pericyte": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   },
+   "unassigned": {
+    "samples_with_ge20": 46,
+    "frac_samples_ge20": 1.0,
+    "pairs": 23
+   }
+  },
+  "GSE131907": {
+   "AT1": {
+    "samples_with_ge20": 7,
+    "frac_samples_ge20": 0.636,
+    "pairs": 0
+   },
+   "AT2": {
+    "samples_with_ge20": 11,
+    "frac_samples_ge20": 1.0,
+    "pairs": 0
+   },
+   "B_cells": {
+    "samples_with_ge20": 22,
+    "frac_samples_ge20": 1.0,
+    "pairs": 10
+   },
+   "NK_cells": {
+    "samples_with_ge20": 22,
+    "frac_samples_ge20": 1.0,
+    "pairs": 10
+   },
+   "T_cells": {
+    "samples_with_ge20": 22,
+    "frac_samples_ge20": 1.0,
+    "pairs": 10
+   },
+   "endothelial": {
+    "samples_with_ge20": 16,
+    "frac_samples_ge20": 0.727,
+    "pairs": 4
+   },
+   "fibroblast_stromal": {
+    "samples_with_ge20": 15,
+    "frac_samples_ge20": 0.682,
+    "pairs": 5
+   },
+   "mast": {
+    "samples_with_ge20": 22,
+    "frac_samples_ge20": 1.0,
+    "pairs": 10
+   },
+   "mesothelial": {
+    "samples_with_ge20": 0,
+    "frac_samples_ge20": 0.0,
+    "pairs": 0
+   },
+   "myeloid": {
+    "samples_with_ge20": 22,
+    "frac_samples_ge20": 1.0,
+    "pairs": 10
+   },
+   "other_nonmalignant_epithelial": {
+    "samples_with_ge20": 9,
+    "frac_samples_ge20": 0.818,
+    "pairs": 0
+   },
+   "smooth_muscle_pericyte": {
+    "samples_with_ge20": 5,
+    "frac_samples_ge20": 0.25,
+    "pairs": 1
+   },
+   "tumour_sample_epithelial": {
+    "samples_with_ge20": 11,
+    "frac_samples_ge20": 1.0,
+    "pairs": 0
+   }
+  }
+ },
+ "support_counts": {
+  "ADAR": {
+   "candidates_tested": 149,
+   "with_any_support": 121
+  },
+  "ADARB1": {
+   "candidates_tested": 13,
+   "with_any_support": 5
+  },
+  "ADARB2": {
+   "candidates_tested": 1,
+   "with_any_support": 0
+  }
+ },
+ "ADARB1_candidates": [
+  {
+   "target": "ADARB1",
+   "tf": "AEBP1",
+   "celltypes_tested": 19,
+   "celltypes_support": 3,
+   "support_list": "131907:T_cells;308103:AT1;308103:unassigned"
+  },
+  {
+   "target": "ADARB1",
+   "tf": "BACH1",
+   "celltypes_tested": 19,
+   "celltypes_support": 1,
+   "support_list": "308103:unassigned"
+  },
+  {
+   "target": "ADARB1",
+   "tf": "CXXC4",
+   "celltypes_tested": 18,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "IKZF2",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "KLF7",
+   "celltypes_tested": 19,
+   "celltypes_support": 1,
+   "support_list": "308103:fibroblast_stromal"
+  },
+  {
+   "target": "ADARB1",
+   "tf": "MECOM",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "PIN1",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "RARB",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "RBAK",
+   "celltypes_tested": 19,
+   "celltypes_support": 3,
+   "support_list": "308103:T_NK;308103:fibroblast_stromal;308103:unassigned"
+  },
+  {
+   "target": "ADARB1",
+   "tf": "REL",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "ZBTB11",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "ZBTB24",
+   "celltypes_tested": 19,
+   "celltypes_support": 0,
+   "support_list": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "ZNF354A",
+   "celltypes_tested": 19,
+   "celltypes_support": 4,
+   "support_list": "308103:AT1;308103:T_NK;308103:endothelial;308103:unassigned"
+  }
+ ],
+ "IFN_ADAR": [
+  {
+   "target": "ADAR",
+   "tf": "IRF1",
+   "celltypes_tested": 19,
+   "celltypes_support": 3,
+   "support_list": "131907:B_cells;131907:NK_cells;308103:B_cells"
+  },
+  {
+   "target": "ADAR",
+   "tf": "IRF2",
+   "celltypes_tested": 19,
+   "celltypes_support": 6,
+   "support_list": "131907:B_cells;131907:myeloid;308103:AT1;308103:B_cells;308103:T_NK;308103:fibroblast_stromal"
+  },
+  {
+   "target": "ADAR",
+   "tf": "IRF3",
+   "celltypes_tested": 19,
+   "celltypes_support": 2,
+   "support_list": "131907:B_cells;308103:B_cells"
+  },
+  {
+   "target": "ADAR",
+   "tf": "IRF7",
+   "celltypes_tested": 19,
+   "celltypes_support": 8,
+   "support_list": "131907:NK_cells;131907:T_cells;308103:AT1;308103:B_cells;308103:fibroblast_stromal;308103:lymphatic;308103:myeloid;308103:other_epithelial"
+  },
+  {
+   "target": "ADAR",
+   "tf": "IRF9",
+   "celltypes_tested": 19,
+   "celltypes_support": 11,
+   "support_list": "131907:B_cells;131907:T_cells;308103:AT1;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned"
+  },
+  {
+   "target": "ADAR",
+   "tf": "STAT1",
+   "celltypes_tested": 19,
+   "celltypes_support": 13,
+   "support_list": "131907:B_cells;131907:T_cells;308103:AT1;308103:AT2_like;308103:B_cells;308103:T_NK;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:mast;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned"
+  },
+  {
+   "target": "ADAR",
+   "tf": "STAT2",
+   "celltypes_tested": 19,
+   "celltypes_support": 10,
+   "support_list": "131907:T_cells;131907:myeloid;308103:AT2_like;308103:B_cells;308103:endothelial;308103:fibroblast_stromal;308103:lymphatic;308103:other_epithelial;308103:smooth_muscle_pericyte;308103:unassigned"
+  }
+ ],
+ "X2": {
+  "fibroblast_stromal": {
+   "tfs_tested": 1266,
+   "hits": 89,
+   "top": [
+    {
+     "tf": "POU6F1",
+     "prho": 0.7588,
+     "rho_paired": 0.753,
+     "q": 0.0,
+     "q_paired": 0.0023
+    },
+    {
+     "tf": "ZNF783",
+     "prho": 0.7446,
+     "rho_paired": 0.8123,
+     "q": 0.0,
+     "q_paired": 0.0005
+    },
+    {
+     "tf": "AEBP2",
+     "prho": 0.7264,
+     "rho_paired": 0.6709,
+     "q": 0.0,
+     "q_paired": 0.0114
+    },
+    {
+     "tf": "ZNF540",
+     "prho": 0.7258,
+     "rho_paired": 0.7115,
+     "q": 0.0,
+     "q_paired": 0.0054
+    },
+    {
+     "tf": "ARNT",
+     "prho": 0.7161,
+     "rho_paired": 0.6166,
+     "q": 0.0,
+     "q_paired": 0.0273
+    },
+    {
+     "tf": "ZNF471",
+     "prho": 0.7143,
+     "rho_paired": 0.5909,
+     "q": 0.0,
+     "q_paired": 0.0364
+    },
+    {
+     "tf": "MYSM1",
+     "prho": 0.7103,
+     "rho_paired": 0.6976,
+     "q": 0.0,
+     "q_paired": 0.0076
+    },
+    {
+     "tf": "PKNOX2",
+     "prho": 0.7102,
+     "rho_paired": 0.7628,
+     "q": 0.0,
+     "q_paired": 0.0019
+    },
+    {
+     "tf": "DRAP1",
+     "prho": -0.7028,
+     "rho_paired": -0.7806,
+     "q": 0.0,
+     "q_paired": 0.0011
+    },
+    {
+     "tf": "CREBZF",
+     "prho": 0.693,
+     "rho_paired": 0.6976,
+     "q": 0.0,
+     "q_paired": 0.0076
+    },
+    {
+     "tf": "HIF3A",
+     "prho": 0.6786,
+     "rho_paired": 0.8666,
+     "q": 0.0,
+     "q_paired": 0.0001
+    },
+    {
+     "tf": "BAZ2B",
+     "prho": 0.6652,
+     "rho_paired": 0.748,
+     "q": 0.0001,
+     "q_paired": 0.0023
+    }
+   ]
+  },
+  "endothelial": {
+   "tfs_tested": 1233,
+   "hits": 0,
+   "top": []
+  }
+ },
+ "finished": "2026-11-22 16:43:24"
+}

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.612283pt" height="223.982362pt" viewBox="0 0 504.612283 223.982362" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:35:04.774628</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.982362 
+L 504.612283 223.982362 
+L 504.612283 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 18.447874 25.817953 
+L 279.235276 25.817953 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke: #3c6e91; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 318.920315 25.817953 
+L 488.999055 25.817953 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke-dasharray: 1.92,1.32; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 22.983307 92.148661 
+L 274.699843 92.148661 
+Q 279.235276 92.148661 279.235276 87.613228 
+L 279.235276 37.156535 
+Q 279.235276 32.621102 274.699843 32.621102 
+L 22.983307 32.621102 
+Q 18.447874 32.621102 18.447874 37.156535 
+L 18.447874 87.613228 
+Q 18.447874 92.148661 22.983307 92.148661 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #eaf1f6; stroke: #1f2933; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 22.983307 188.526614 
+L 138.63685 188.526614 
+Q 143.172283 188.526614 143.172283 183.991181 
+L 143.172283 125.030551 
+Q 143.172283 120.495118 138.63685 120.495118 
+L 22.983307 120.495118 
+Q 18.447874 120.495118 18.447874 125.030551 
+L 18.447874 183.991181 
+Q 18.447874 188.526614 22.983307 188.526614 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #eaf1f6; stroke: #3c6e91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 159.046299 188.526614 
+L 274.699843 188.526614 
+Q 279.235276 188.526614 279.235276 183.991181 
+L 279.235276 125.030551 
+Q 279.235276 120.495118 274.699843 120.495118 
+L 159.046299 120.495118 
+Q 154.510866 120.495118 154.510866 125.030551 
+L 154.510866 183.991181 
+Q 154.510866 188.526614 159.046299 188.526614 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #eaf1f6; stroke: #3c6e91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 323.455748 92.148661 
+L 484.463622 92.148661 
+Q 488.999055 92.148661 488.999055 87.613228 
+L 488.999055 37.156535 
+Q 488.999055 32.621102 484.463622 32.621102 
+L 323.455748 32.621102 
+Q 318.920315 32.621102 318.920315 37.156535 
+L 318.920315 87.613228 
+Q 318.920315 92.148661 323.455748 92.148661 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #ffffff; stroke-dasharray: 2.56,1.76; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 323.455748 188.526614 
+L 484.463622 188.526614 
+Q 488.999055 188.526614 488.999055 183.991181 
+L 488.999055 125.030551 
+Q 488.999055 120.495118 484.463622 120.495118 
+L 323.455748 120.495118 
+Q 318.920315 120.495118 318.920315 125.030551 
+L 318.920315 183.991181 
+Q 318.920315 188.526614 323.455748 188.526614 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #ffffff; stroke-dasharray: 2.56,1.76; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 18.447874 210.63685 
+L 41.125039 210.63685 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke: #1f2933; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 148.841575 210.63685 
+L 171.51874 210.63685 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #3c6e91" x="18.447874" y="16.457451" transform="rotate(-0 18.447874 16.457451)">Observed in patient tissue</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #8c959d" x="318.920315" y="16.457451" transform="rotate(-0 318.920315 16.457451)">Possible routes (unresolved)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="25.251024" y="45.087373" transform="rotate(-0 25.251024 45.087373)">Site-selective loss of A-to-I editing in LUAD</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 58.923154)">591 sites lower in tumour than in matched normal lung</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 66.552471)">(LUAD discovery, 58 pairs), against a pan-cancer</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 74.117568)">background in which most changes are increases that</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 81.755791)">follow ADAR1-associated activity</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 133.486046)">Replicated in independent</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 141.104699)">patients</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 145.272326)"/>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 154.461643)">Replicated of testable sites:</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 162.234865)">GSE87340, 196 of 318</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 169.836525)">GSE140343, 395 of 481</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(25.251024 177.238967)">172 replicated in both cohorts</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 133.486046)">Lower ADARB1 (ADAR2)</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 141.104836)">expression in tumours</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 145.272326)"/>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 154.389924)">Per patient, editing loss tracks</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 162.59674)">the ADARB1 decrease</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(161.314016 169.629807)">(Spearman ρ 0.65, 0.80, 0.69)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="220.841575" y="107.307695" transform="rotate(-0 220.841575 107.307695)">association</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="84.778583" y="107.307695" transform="rotate(-0 84.778583 107.307695)">tested in</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="325.723465" y="45.087373" transform="rotate(-0 325.723465 45.087373)">Change in tissue composition</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 58.985967)">Cancer cells replace endothelial- and alveolar-</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 66.515908)">rich lung; editing at these sites is higher in</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 74.750381)">fibroblasts and endothelial cells than in AT2</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 81.755791)">and cancer cells (single-cell, 3 patients)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="325.723465" y="132.961388" transform="rotate(-0 325.723465 132.961388)">Lower ADAR2 activity within cells</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 147.031545)">ADARB1 lower within fibroblasts, endothelial</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 154.426486)">and AT1 cells (single-nucleus, 23 patients);</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 161.991584)">a within-cell-type editing decrease did not</text>
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; fill: #1f2933" transform="translate(325.723465 169.664963)">meet the pre-specified rule</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #8c959d" x="299.928189" y="56.09284" transform="rotate(-0 299.928189 56.09284)">?</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #8c959d" x="309.28252" y="109.550736" transform="rotate(-0 309.28252 109.550736)">?</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="45.377008" y="212.189526" transform="rotate(-0 45.377008 212.189526)">observed in this study</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #1f2933" x="175.770709" y="212.189526" transform="rotate(-0 175.770709 212.189526)">possible route, not tested causally</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #1f2933" x="488.999055" y="212.189526" transform="rotate(-0 488.999055 212.189526)">Mechanism unproven; the routes are not mutually exclusive</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 80.810079 92.148661 
+Q 80.810079 105.754961 80.810079 118.355029 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke: #1f2933; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 82.210079 115.555029 
+L 80.810079 118.355029 
+L 79.410079 115.555029 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 216.873071 92.148661 
+L 216.873071 119.36126 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke: #1f2933; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 318.920315 62.384882 
+Q 299.928189 62.384882 281.942294 62.384882 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 284.742294 63.784882 
+L 281.942294 62.384882 
+L 284.742294 60.984882 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #8c959d; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 318.920315 146.006929 
+Q 292.671496 117.830551 282.346941 81.777426 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 281.771893 84.854652 
+L 282.346941 81.777426 
+L 284.463693 84.083799 
+z
+" clip-path="url(#pe596c39a3e)" style="fill: #8c959d; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 318.920315 163.014803 
+L 280.936063 163.014803 
+" clip-path="url(#pe596c39a3e)" style="fill: none; stroke-dasharray: 2.88,1.98; stroke-dashoffset: 0; stroke: #8c959d; stroke-width: 0.9"/>
+   </g>
+   <g id="text_20">
+    <g id="patch_10">
+     <path d="M 359.737404 109.341601 
+L 439.678029 109.341601 
+L 439.678029 102.16832 
+L 359.737404 102.16832 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-style: italic; font-size: 6px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #8c959d" x="399.707717" y="107.316484" transform="rotate(-0 399.707717 107.316484)">not separable with these data</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe596c39a3e">
+   <rect x="1.44" y="1.44" width="501.732283" height="221.102362"/>
+  </clipPath>
+ </defs>
+</svg>

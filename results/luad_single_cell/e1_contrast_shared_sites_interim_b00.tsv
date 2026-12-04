@@ -1,0 +1,11 @@
+patient	a	b	kind	shared_dec591	shared_rep196	shared_inc467	shared_B0
+TH238	TAT:AT1	TAT:endothelial	E2c_between_types_same_tissue	54	20	9	21
+TH238	TAT:AT1	TAT:AT2	E2c_between_types_same_tissue	53	20	9	35
+TH238	TAT:AT1	TAT:unassigned	E2c_between_types_same_tissue	19	7	7	9
+TH238	TAT:AT1	TAT:fibroblast_stromal	E2c_between_types_same_tissue	57	21	10	32
+TH238	TAT:endothelial	TAT:unassigned	E2c_between_types_same_tissue	26	9	17	15
+TH238	TAT:endothelial	TAT:fibroblast_stromal	E2c_between_types_same_tissue	87	33	32	60
+TH238	TAT:AT2	TAT:endothelial	E2c_between_types_same_tissue	79	28	26	47
+TH238	TAT:AT2	TAT:unassigned	E2c_between_types_same_tissue	31	10	18	19
+TH238	TAT:AT2	TAT:fibroblast_stromal	E2c_between_types_same_tissue	110	36	50	101
+TH238	TAT:fibroblast_stromal	TAT:unassigned	E2c_between_types_same_tissue	43	17	18	20

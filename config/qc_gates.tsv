@@ -1,0 +1,18 @@
+gate_id	level	metric	pass	warn	fail	applies_to	rationale
+Q01	sample	usable_read_pairs_after_filters	>=15e6	8e6-15e6	<8e6	all	editing detection power scales with depth; <8M pairs leaves most Alu sites unmeasurable
+Q02	sample	star_unique_mapped_pct	>=70	50-70	<50	all	low unique mapping signals degraded/contaminated library
+Q03	sample	duplicate_fraction	<0.40	0.40-0.60	>0.60	all	RNA-seq duplicates partly biological (high expression); WARN not FAIL below 0.60
+Q04	sample	strand_inference	frac_antisense>=0.8|<=0.2|0.4-0.6	0.2-0.4|0.6-0.8	-	all	AMBIGUOUS libraries treated as unstranded and flagged
+Q05	sample	AG_fraction_all_hc_sites	>=0.80	0.60-0.80	<0.60	all (strand-resolved sites only)	proposal A-to-G>0.8; evaluated on high-confidence mismatch sites after all filters
+Q06	sample	AG_fraction_alu_hc_sites	>=0.90	0.75-0.90	<0.75	all	Alu editing is overwhelmingly A-to-I; lower values indicate artefacts
+Q07	sample	AG_fraction_nonalu_hc_sites	>=0.60	0.40-0.60	<0.40	all	non-Alu sites are artefact-prone; lower bar, reported separately (not in proposal)
+Q08	sample	alu_fraction_of_AG_sites	>=0.60	0.40-0.60	<0.40	all	expected majority Alu; low values suggest mismapping/SNP contamination
+Q09	sample	rediportal_overlap_AG_sites	>=0.70	0.50-0.70	<0.50	all	proposal >70%; TECHNICAL QC ONLY — REDIportal v3 includes TCGA (D-009)
+Q10	sample	aei_signal_to_noise	>=3	1.5-3	<1.5	all	Alu Editing Index (A>G) / mean of other 11 mismatch indices
+Q11	sample	adar_motif_minus1_G_depletion	fracG(-1)<=0.15	0.15-0.22	>0.22	all (>=500 AG sites)	ADAR 5' neighbour G depletion (background ~0.2); signature of genuine editing
+Q12	control	aei_ratio_adar1ko_vs_wt	<=0.30	0.30-0.60	>0.60	ADAR1-KO control	genuine A-to-I must collapse without ADAR1 (ADAR2 low in HeLa)
+Q13	control	ag_sites_ratio_adar1ko_vs_wt	<=0.30	0.30-0.60	>0.60	ADAR1-KO control	site count collapse in KO; non-A>G mismatch counts must NOT collapse
+Q14	sample	caller_concordance_alu_hc	>=0.80	0.60-0.80	<0.60	all	fraction of REDItools3 HC A>G Alu sites (cov>=10) also called by JACUSA2; replaces proposal's replicate r>0.9 (no true replicates in pilot)
+Q15	cohort	sample_outlier_robust_z	abs<=3	3-4	>4	all	robust z of log(AEI) and log(HC sites per 1e6 usable pairs) within cohort
+Q16	cohort	tumour_normal_comparability	coverage_ratio 0.5-2	0.25-0.5|2-4	<0.25|>4	matched pairs	median site coverage ratio T/N; strong imbalance biases differential editing
+Q17	cohort	batch_effect_R2	<0.30	0.30-0.50	>0.50	multi-cohort	variance in AEI explained by study after cancer/tissue — tested at Gate 2

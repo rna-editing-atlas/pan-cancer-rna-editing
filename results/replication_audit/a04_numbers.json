@@ -1,0 +1,53 @@
+{
+ "C1_class_counts": {
+  "fdr": 806,
+  "direction": 589,
+  "not_testable": 516,
+  "strong": 422,
+  "opposite": 225,
+  "nominal": 98
+ },
+ "C1_replicated": 1228,
+ "C1_testable": 2140,
+ "C1_rate": 0.574,
+ "C1_replicated_median_dfrac_disc": 0.034,
+ "C1_replicated_median_dfrac_val": 0.042,
+ "C1_replicated_region_pct": {
+  "UTR3": 75.1,
+  "intron": 14.7,
+  "exon_nc": 8.1,
+  "CDS": 1.8,
+  "UTR5": 0.2
+ },
+ "C1_replicated_Alu_pct": 78.9,
+ "v442": 442,
+ "v442_tested": 7161,
+ "v442_in_C1": 224,
+ "v442_in_C1_replicated": 224,
+ "replicated_not_in_442": 1004,
+ "SA_sites": 269,
+ "SA_loci": 143,
+ "SA_genes": 126,
+ "SA_increases": 263,
+ "SA_max_cluster": {
+  "VOPP1": 31,
+  "APOL6": 9,
+  "GSR": 9,
+  "EIF2AK2": 7
+ },
+ "SA_max_locus": 31,
+ "SA_hek_testable": 98,
+ "SA_hek_dependent": 97,
+ "SA_mapping_ambiguous": 4,
+ "SA_lost_M1_or_PD1": 263,
+ "SA_legacy270_host": {
+  "sites_with_host": 270,
+  "host_up": 223,
+  "proxy_opposite_to_editing": 3
+ },
+ "SA_primary_host": {
+  "sites_with_host": 269,
+  "host_up": 222,
+  "proxy_opposite_to_editing": 3
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "L4_rows": {
+  "LUAD_rows": 197524,
+  "with_P": 9225,
+  "tumour_samples": [
+   527
+  ],
+  "normal_samples": [
+   59
+  ]
+ },
+ "gate_L4_CAeditome": {
+  "sites": 197524,
+  "ref_base_pass": 197524,
+  "fraction": 1.0,
+  "passes_95": true
+ },
+ "L4_tested": {
+  "tested": 9225,
+  "bh_lt_0.05": 1776,
+  "lower": 76,
+  "higher": 1700
+ },
+ "gate_L5_Peng_S5_hypo": {
+  "sites": 21398,
+  "ref_base_pass": 21398,
+  "fraction": 1.0,
+  "passes_95": true
+ },
+ "gate_L5_Peng_S4_hyper": {
+  "sites": 57872,
+  "ref_base_pass": 57871,
+  "fraction": 0.9999827204865911,
+  "passes_95": true
+ },
+ "gate_L6_Chen2023": {
+  "sites": 26229,
+  "ref_base_pass": 26228,
+  "fraction": 0.9999618742613138,
+  "passes_95": true
+ },
+ "L7_VPS41": {
+  "VPS41_in_LUAD_eligible_universe": [],
+  "VPS41_in_candidates": [],
+  "VPS41_sets": null
+ },
+ "REDIportal": {
+  "R172": [
+   170,
+   172
+  ],
+  "R420": [
+   416,
+   420
+  ],
+  "D591": [
+   585,
+   591
+  ],
+  "I467": [
+   454,
+   467
+  ],
+  "background_testable": [
+   15947,
+   16320
+  ]
+ },
+ "CAeditome_ADAR": [
+  {
+   "set": "R172",
+   "n": 172,
+   "listed": 25,
+   "ADAR2_correlated_positive": 6,
+   "ADAR1_correlated_positive": 20
+  },
+  {
+   "set": "R420",
+   "n": 420,
+   "listed": 35,
+   "ADAR2_correlated_positive": 9,
+   "ADAR1_correlated_positive": 27
+  },
+  {
+   "set": "D591",
+   "n": 591,
+   "listed": 49,
+   "ADAR2_correlated_positive": 9,
+   "ADAR1_correlated_positive": 41
+  },
+  {
+   "set": "background_testable",
+   "n": 16320,
+   "listed": 1755,
+   "ADAR2_correlated_positive": 45,
+   "ADAR1_correlated_positive": 1700
+  }
+ ],
+ "overlap": [
+  {
+   "list": "L1 Sharpnack 2018 (TCGA LUAD; independent)",
+   "set": "R172",
+   "n": 172,
+   "in_list_universe": 29.0,
+   "list_significant_lower": 21.0,
+   "list_significant_higher": 0.0,
+   "direction_agree_lower": 27.0,
+   "agree_ci": [
+    0.772,
+    0.992
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L1 Sharpnack 2018 (TCGA LUAD; independent)",
+   "set": "R420",
+   "n": 420,
+   "in_list_universe": 56.0,
+   "list_significant_lower": 29.0,
+   "list_significant_higher": 0.0,
+   "direction_agree_lower": 52.0,
+   "agree_ci": [
+    0.827,
+    0.98
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L1 Sharpnack 2018 (TCGA LUAD; independent)",
+   "set": "D591",
+   "n": 591,
+   "in_list_universe": 68.0,
+   "list_significant_lower": 32.0,
+   "list_significant_higher": 0.0,
+   "direction_agree_lower": 60.0,
+   "agree_ci": [
+    0.781,
+    0.948
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L4 CAeditome (TCGA LUAD; independent)",
+   "set": "R172",
+   "n": 172,
+   "in_list_universe": 72.0,
+   "list_significant_lower": 12.0,
+   "list_significant_higher": 4.0,
+   "direction_agree_lower": 38.0,
+   "agree_ci": [
+    0.407,
+    0.647
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L4 CAeditome (TCGA LUAD; independent)",
+   "set": "R420",
+   "n": 420,
+   "in_list_universe": 106.0,
+   "list_significant_lower": 14.0,
+   "list_significant_higher": 8.0,
+   "direction_agree_lower": 54.0,
+   "agree_ci": [
+    0.41,
+    0.608
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L4 CAeditome (TCGA LUAD; independent)",
+   "set": "D591",
+   "n": 591,
+   "in_list_universe": 134.0,
+   "list_significant_lower": 16.0,
+   "list_significant_higher": 13.0,
+   "direction_agree_lower": 64.0,
+   "agree_ci": [
+    0.391,
+    0.566
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L4 CAeditome (TCGA LUAD; independent)",
+   "set": "I467",
+   "n": 467,
+   "in_list_universe": 113.0,
+   "list_significant_lower": 0.0,
+   "list_significant_higher": 46.0,
+   "direction_agree_lower": 102.0,
+   "agree_ci": [
+    0.832,
+    0.95
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L4 CAeditome (TCGA LUAD; independent)",
+   "set": "background_testable",
+   "n": 16320,
+   "in_list_universe": 3004.0,
+   "list_significant_lower": 22.0,
+   "list_significant_higher": 840.0,
+   "direction_agree_lower": 785.0,
+   "agree_ci": [
+    0.246,
+    0.277
+   ],
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L5 Peng 2017 (24 LUAD; per-patient calls; independent)",
+   "set": "R172",
+   "n": 172,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": 32.0,
+   "hypo_ge2_patients": 14.0,
+   "hyper_ge1_patient": 8.0,
+   "hyper_ge2_patients": 1.0,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L5 Peng 2017 (24 LUAD; per-patient calls; independent)",
+   "set": "R420",
+   "n": 420,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": 55.0,
+   "hypo_ge2_patients": 22.0,
+   "hyper_ge1_patient": 18.0,
+   "hyper_ge2_patients": 1.0,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L5 Peng 2017 (24 LUAD; per-patient calls; independent)",
+   "set": "D591",
+   "n": 591,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": 68.0,
+   "hypo_ge2_patients": 24.0,
+   "hyper_ge1_patient": 20.0,
+   "hyper_ge2_patients": 1.0,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L5 Peng 2017 (24 LUAD; per-patient calls; independent)",
+   "set": "I467",
+   "n": 467,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": 43.0,
+   "hypo_ge2_patients": 2.0,
+   "hyper_ge1_patient": 91.0,
+   "hyper_ge2_patients": 26.0,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L5 Peng 2017 (24 LUAD; per-patient calls; independent)",
+   "set": "background_testable",
+   "n": 16320,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": 795.0,
+   "hypo_ge2_patients": 143.0,
+   "hyper_ge1_patient": 1118.0,
+   "hyper_ge2_patients": 292.0,
+   "listed_as_tumour_gain": NaN
+  },
+  {
+   "list": "L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)",
+   "set": "R172",
+   "n": 172,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": 23.0
+  },
+  {
+   "list": "L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)",
+   "set": "R420",
+   "n": 420,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": 43.0
+  },
+  {
+   "list": "L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)",
+   "set": "D591",
+   "n": 591,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": 56.0
+  },
+  {
+   "list": "L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)",
+   "set": "I467",
+   "n": 467,
+   "in_list_universe": NaN,
+   "list_significant_lower": NaN,
+   "list_significant_higher": NaN,
+   "direction_agree_lower": NaN,
+   "agree_ci": NaN,
+   "hypo_ge1_patient": NaN,
+   "hypo_ge2_patients": NaN,
+   "hyper_ge1_patient": NaN,
+   "hyper_ge2_patients": NaN,
+   "listed_as_tumour_gain": 175.0
+  }
+ ]
+}

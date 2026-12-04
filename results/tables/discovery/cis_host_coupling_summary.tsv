@@ -1,0 +1,16 @@
+cancer	group	n_samples	host_edges	fdr05	fdr05_pos	fdr05_abundance_dep	fdr05_activity_shared	fdr05_composition	unadj_abs_rho_ge03	median_abs_r_adj	fdr05_replicated_other_group
+BRCA	normal	16	4191	0	0	0	0	0	1551	0.219	0
+BRCA	tumor	25	9528	0	0	0	0	0	2513	0.199	0
+COAD	normal	10	5739	0	0	0	0	0	2332	0.305	0
+HNSC	normal	58	64373	7	7	5	6	0	10064	0.131	0
+HNSC	tumor	58	66350	0	0	0	0	0	10580	0.137	0
+KIRC	normal	11	5585	0	0	0	0	0	2155	0.291	0
+KIRC	tumor	11	4175	0	0	0	0	0	1617	0.301	0
+LIHC	normal	50	14594	0	0	0	0	0	2422	0.134	0
+LIHC	tumor	51	22611	0	0	0	0	0	4552	0.139	0
+LUAD	normal	61	29812	3	2	2	0	0	3423	0.121	1
+LUAD	tumor	58	37482	1	0	1	0	0	6285	0.135	1
+STAD	normal	60	31536	21	14	15	0	6	5100	0.123	4
+STAD	tumor	59	51503	23	22	19	0	0	6634	0.125	4
+THCA	normal	58	31163	3	1	2	0	0	4580	0.111	1
+THCA	tumor	58	30239	4	1	3	0	0	5426	0.117	1

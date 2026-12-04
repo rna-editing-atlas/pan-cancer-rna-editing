@@ -1,0 +1,29 @@
+{
+  "_status": "Metadata of the Zenodo record (manual deposit, D-071). The record state and DOI are in the project's release state file, not here.",
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "Disentangling global and site-specific A-to-I RNA editing changes across cancers: analysis code, derived data and figure sources (release 1.0.0-d069)",
+    "version": "1.0.0-d069",
+    "creators": [
+      {
+        "name": "Ha, Hongseok",
+        "affiliation": "Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea",
+        "orcid": "0000-0002-0923-9187"
+      }
+    ],
+    "description": "<p>Analysis code, environment specification, derived result tables, per-site editing matrices and figure sources for the manuscript 'Disentangling global and site-specific A-to-I RNA editing changes across cancers identifies reproducible hypoediting in lung adenocarcinoma' (in preparation). All inputs are public RNA-seq data (GEO/SRA/ENA; accessions in docs/DATA_ACCESSIONS.md).</p><p>Files: (1) <code>pan-cancer-rna-editing-1.0.0-d069.zip</code>, the repository snapshot at tag v1.0.0-d069 (code, environment lock file, documentation, derived tables, the 20 active figures of the manuscript with per-panel source data and a renderer that reproduces them byte for byte); (2) <code>data_root.tar.gz</code>, per-site editing matrices of the discovery, validation and GSE140343 cohorts and the processed inputs of the figure renderer (DATA_MANIFEST.tsv lists every file with SHA-256); (3) <code>DATA_MANIFEST.tsv</code>; (4) <code>SHA256SUMS</code>.</p><p>Licences: original code under the MIT License (LICENSE); original derived data, figures and documentation under CC BY 4.0 (LICENSE-DATA.md). Values copied from third-party resources whose terms do not permit redistribution under CC BY were removed (provenance/redactions_d069.tsv); remaining third-party content keeps its original terms and attribution (THIRD_PARTY_NOTICES.md). Source repository: github.com/rna-editing-atlas/pan-cancer-rna-editing, tag v1.0.0-d069.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "A-to-I RNA editing",
+      "ADAR",
+      "ADARB1",
+      "pan-cancer",
+      "lung adenocarcinoma",
+      "tumour-normal comparison",
+      "independent validation",
+      "RNA-seq"
+    ],
+    "notes": "Original code: MIT License. Original derived data, figures and documentation: CC BY 4.0. Third-party data keep their own terms. Funding: SNUH Research Fund, grant no. 0420260260. Not peer reviewed; the article reference will be added on publication."
+  }
+}

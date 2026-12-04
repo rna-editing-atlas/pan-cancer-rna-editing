@@ -1,0 +1,11 @@
+candidate_set	cohort	testable	candidates	fraction_testable
+LUAD cancer-level decreases	GSE87340 (VS1; 27 pairs)	318	591	0.5380710659898477
+LUAD cancer-level decreases	GSE140343 (VS2; 49 pairs)	481	591	0.8138747884940778
+LUAD cancer-level decreases	Both LUAD cohorts	306	591	0.5177664974619289
+LUAD cancer-level increases	GSE87340 (VS1; 27 pairs)	174	467	0.37259100642398285
+LUAD cancer-level increases	GSE140343 (VS2; 49 pairs)	295	467	0.6316916488222698
+Pan-cancer candidates	Any VS1 cohort	2140	2656	0.8057228915662651
+Pan-cancer candidates	HNSC* (49 pairs)	1702	2656	0.6408132530120482
+Pan-cancer candidates	LUAD* (27 pairs)	1348	2656	0.5075301204819277
+Pan-cancer candidates	LIHC* (21 pairs)	1038	2656	0.39081325301204817
+Pan-cancer candidates	KIRC* (10 pairs)	622	2656	0.2341867469879518

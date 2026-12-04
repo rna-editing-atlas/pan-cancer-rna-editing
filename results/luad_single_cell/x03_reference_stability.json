@@ -1,0 +1,14 @@
+{
+ "discovery:endothelial": 0.523,
+ "discovery:AT1": 0.813,
+ "discovery:AT2": 0.293,
+ "discovery:fibroblast_stromal": 0.583,
+ "discovery:myeloid": 0.831,
+ "discovery:T_cells": 0.439,
+ "validation:endothelial": 0.829,
+ "validation:AT1": 0.791,
+ "validation:AT2": -0.206,
+ "validation:fibroblast_stromal": 0.672,
+ "validation:myeloid": 0.929,
+ "validation:T_cells": 0.0
+}

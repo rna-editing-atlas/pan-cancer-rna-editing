@@ -1,0 +1,40 @@
+{
+ "replicated_region_pct": {
+  "UTR3": {
+   "All union sites": 7.92,
+   "Candidates (2,656)": 73.8,
+   "Replicated (1,228)": 75.08,
+   "Shortlist A (269)": 62.45
+  },
+  "intron": {
+   "All union sites": 87.1,
+   "Candidates (2,656)": 14.91,
+   "Replicated (1,228)": 14.74,
+   "Shortlist A (269)": 27.51
+  },
+  "exon_nc": {
+   "All union sites": 3.27,
+   "Candidates (2,656)": 8.4,
+   "Replicated (1,228)": 8.14,
+   "Shortlist A (269)": 7.81
+  },
+  "CDS": {
+   "All union sites": 0.87,
+   "Candidates (2,656)": 2.26,
+   "Replicated (1,228)": 1.79,
+   "Shortlist A (269)": 2.23
+  },
+  "UTR5": {
+   "All union sites": 0.84,
+   "Candidates (2,656)": 0.64,
+   "Replicated (1,228)": 0.24,
+   "Shortlist A (269)": 0.0
+  },
+  "intergenic": {
+   "All union sites": 0.0,
+   "Candidates (2,656)": 0.0,
+   "Replicated (1,228)": 0.0,
+   "Shortlist A (269)": 0.0
+  }
+ }
+}

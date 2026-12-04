@@ -1,0 +1,5 @@
+set	cancer	pairs	rho_AEI_ADAR1	rho_AEI_ADARB1	rho_AEI_depth	rho_ADAR1_ADARB1	rho_AEI_matrix_index	VIF_AEI	VIF_ADAR1	VIF_depth	R2_tumour_status_on_primary_covariates	R2_tumour_status_on_AEI	R2_tumour_status_on_ADAR1	R2_tumour_status_on_depth
+gate3b	HNSC	49	0.557	0.117	-0.078	0.212	0.653	1.371	1.493	1.257	0.466	0.243	0.382	0.055
+gate3b	KIRC	10	0.432	-0.084	0.048	0.456	0.364	1.313	1.887	1.533	0.462	0.161	0.452	0.121
+gate3b	LIHC	21	0.472	0.134	0.067	0.556	0.145	1.379	1.761	1.344	0.725	0.148	0.696	0.293
+gate3b	LUAD	27	0.515	-0.197	0.041	-0.183	0.015	1.703	1.763	1.046	0.168	0.132	0.141	0.001

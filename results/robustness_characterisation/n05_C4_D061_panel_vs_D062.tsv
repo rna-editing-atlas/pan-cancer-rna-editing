@@ -1,0 +1,16 @@
+site_id	gene	role	in_R172	eligible_D062	D062_rank
+chr1:160332454:-:T>C	COPA	replicated recoding decrease	True	True	1.0
+chr3:58156074:+:A>G	FLNB	replicated recoding decrease	True	True	12.0
+chr13:45516236:+:A>G	COG3	replicated recoding decrease	True	True	17.0
+chr14:74735612:+:A>G	FCF1	replicated decrease (3' UTR / non-coding)	True	True	7.0
+chr6:42888379:+:A>G	RPL7L1	replicated decrease (3' UTR / non-coding)	True	True	10.0
+chr1:225786960:+:A>G	SRP9	replicated decrease (3' UTR / non-coding)	True	True	3.0
+chr7:101091531:+:A>G	TRIM56	replicated decrease (3' UTR / non-coding)	True	True	16.0
+chr1:184792186:-:T>C	NIBAN1	replicated decrease (3' UTR / non-coding)	True	True	8.0
+chrX:74197629:-:T>C	FTX	replicated decrease (3' UTR / non-coding)	True	False	
+chr12:95078110:-:T>C	FGD6	replicated decrease (3' UTR / non-coding)	True	True	26.0
+chr2:37100501:-:T>C	EIF2AK2	replicated decrease (3' UTR / non-coding)	True	True	9.0
+chr12:123661825:+:A>G	GTF2H3	replicated decrease (3' UTR / non-coding)	False	False	
+chr17:50964384:-:T>C	SPAG9	replicated decrease (3' UTR / non-coding)	True	True	81.0
+chr1:204556501:+:A>G	MDM4	replicated decrease (3' UTR / non-coding)	False	False	
+chr7:56078974:+:A>G	SUMF2	replicated decrease (3' UTR / non-coding)	True	False	

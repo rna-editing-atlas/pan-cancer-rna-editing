@@ -1,0 +1,97 @@
+{
+ "script": "f04",
+ "started": "2026-11-22 16:44:53",
+ "R1": [
+  {
+   "target": "ADAR",
+   "tf": "SPI1",
+   "collectri": true,
+   "trrust": false,
+   "trrust_mode": "",
+   "pmids": ""
+  },
+  {
+   "target": "ADAR",
+   "tf": "STAT1",
+   "collectri": true,
+   "trrust": false,
+   "trrust_mode": "",
+   "pmids": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "CREB1",
+   "collectri": true,
+   "trrust": false,
+   "trrust_mode": "",
+   "pmids": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "E2F4",
+   "collectri": true,
+   "trrust": false,
+   "trrust_mode": "",
+   "pmids": ""
+  },
+  {
+   "target": "ADARB1",
+   "tf": "JUN",
+   "collectri": true,
+   "trrust": false,
+   "trrust_mode": "",
+   "pmids": ""
+  },
+  {
+   "target": "ADARB2",
+   "tf": "SFPQ",
+   "collectri": true,
+   "trrust": true,
+   "trrust_mode": "Repression",
+   "pmids": "24173718"
+  }
+ ],
+ "promoter_windows": {
+  "genes": 19747,
+  "windows": 103840,
+  "ADAR": 22,
+  "ADARB1": 14,
+  "ADARB2": 3
+ },
+ "ENCODE": {
+  "clusters": 10565630,
+  "tfs": 340
+ },
+ "R2": {
+  "ADAR": 234,
+  "ADARB1": 236,
+  "ADARB2": 71
+ },
+ "R3": {
+  "ADAR": {
+   "tfs_with_motif": 754,
+   "with_match": 540
+  },
+  "ADARB1": {
+   "tfs_with_motif": 754,
+   "with_match": 656
+  },
+  "ADARB2": {
+   "tfs_with_motif": 754,
+   "with_match": 425
+  }
+ },
+ "R4": {
+  "tfs_with_regulon_ge10": 520,
+  "ADAR": 62,
+  "ADARB1": 4,
+  "ADARB2": 0
+ },
+ "coverage": {
+  "tfs": 1308,
+  "encode_assayed": 204,
+  "jaspar_motif": 561,
+  "regulon_ge10": 366
+ },
+ "finished": "2026-11-22 16:46:56"
+}

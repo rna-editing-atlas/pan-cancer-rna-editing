@@ -1,0 +1,497 @@
+{
+ "focus_candidates": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "rank_D063": 1,
+   "rank_D062": 1.0,
+   "gene": "COPA",
+   "region": "CDS",
+   "recoding_aa": "I/V",
+   "effect_GSE87340": -0.9473756728348908,
+   "effect_GSE140343": -1.0460674066899642,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; ADAR2>ADAR1 overexpression substrate (HEK293) [class 1]; published functional study (other cancer type) [class 1]",
+   "convergent_evidence": true,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "rank_D063": 2,
+   "rank_D062": 12.0,
+   "gene": "FLNB",
+   "region": "CDS",
+   "recoding_aa": "Q/R",
+   "effect_GSE87340": -1.0926241786391646,
+   "effect_GSE140343": -0.9645193196511188,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; ADAR2>ADAR1 overexpression substrate (HEK293) [class 1]; recoding (consequence untested) [class 4]",
+   "convergent_evidence": true,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "rank_D063": 3,
+   "rank_D062": 17.0,
+   "gene": "COG3",
+   "region": "CDS",
+   "recoding_aa": "I/V",
+   "effect_GSE87340": -1.1382257021963595,
+   "effect_GSE140343": -0.761222008848126,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; ADAR2>ADAR1 overexpression substrate (HEK293) [class 1]; recoding (consequence untested) [class 4]",
+   "convergent_evidence": true,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184793444:-:T>C",
+   "rank_D063": 12,
+   "rank_D062": 11.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -1.0137427427150585,
+   "effect_GSE140343": -1.165635859579823,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; eCLIP overlap, enriched RBP (non-lung cell lines) [class 3]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184793434:-:T>C",
+   "rank_D063": 13,
+   "rank_D062": 13.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.854710062344869,
+   "effect_GSE140343": -0.9096011047917472,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; eCLIP overlap, enriched RBP (non-lung cell lines) [class 3]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184792068:-:T>C",
+   "rank_D063": 24,
+   "rank_D062": 46.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.6051808639808938,
+   "effect_GSE140343": -1.195567606357531,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; eCLIP overlap, enriched RBP (non-lung cell lines) [class 3]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr2:37100858:-:T>C",
+   "rank_D063": 51,
+   "rank_D062": 111.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.4309309676841453,
+   "effect_GSE140343": -0.6215251839674696,
+   "evidence": "replicated decrease (2 cohorts) [class 2]; predicted miRNA site change (conserved family) [class 3]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:203340839:-:T>C",
+   "rank_D063": 71,
+   "rank_D062": 2.0,
+   "gene": "FMOD",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -1.1906719119460494,
+   "effect_GSE140343": -1.8253793672052696,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786960:+:A>G",
+   "rank_D063": 72,
+   "rank_D062": 3.0,
+   "gene": "SRP9",
+   "region": "CDS",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.9599920290487785,
+   "effect_GSE140343": -1.4565266005070898,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184792154:-:T>C",
+   "rank_D063": 73,
+   "rank_D062": 4.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -1.45281829657378,
+   "effect_GSE140343": -1.6143842449440209,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786970:+:A>G",
+   "rank_D063": 74,
+   "rank_D062": 5.0,
+   "gene": "SRP9",
+   "region": "CDS",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.7535382454042081,
+   "effect_GSE140343": -0.9296066606861192,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr19:863381:+:A>G",
+   "rank_D063": 75,
+   "rank_D062": 6.0,
+   "gene": "CFD",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.639769885275099,
+   "effect_GSE140343": -1.387742938808882,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184792186:-:T>C",
+   "rank_D063": 76,
+   "rank_D062": 8.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.8783251091285988,
+   "effect_GSE140343": -0.9934881502868972,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr2:37100501:-:T>C",
+   "rank_D063": 77,
+   "rank_D062": 9.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.8804605294156957,
+   "effect_GSE140343": -0.8380098617222613,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184793352:-:T>C",
+   "rank_D063": 79,
+   "rank_D062": 14.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.8516566576781096,
+   "effect_GSE140343": -0.9673172370074762,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr2:37100865:-:T>C",
+   "rank_D063": 87,
+   "rank_D062": 28.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.3374212693285059,
+   "effect_GSE140343": -0.5519729428394764,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr2:37100933:-:T>C",
+   "rank_D063": 95,
+   "rank_D062": 40.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.7873691982693143,
+   "effect_GSE140343": -0.7830797536723707,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786972:+:A>G",
+   "rank_D063": 103,
+   "rank_D062": 59.0,
+   "gene": "SRP9",
+   "region": "CDS",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.2557444153008638,
+   "effect_GSE140343": -0.4762602704880621,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr2:37100873:-:T>C",
+   "rank_D063": 118,
+   "rank_D062": 89.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.2801834631849218,
+   "effect_GSE140343": -0.484088258327886,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184792085:-:T>C",
+   "rank_D063": 121,
+   "rank_D062": 93.0,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.6814873395142732,
+   "effect_GSE140343": -0.5487583529585591,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr2:37100505:-:T>C",
+   "rank_D063": 138,
+   "rank_D062": 119.0,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.6186953232838557,
+   "effect_GSE140343": -0.92063575566159,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786975:+:A>G",
+   "rank_D063": 144,
+   "rank_D062": 126.0,
+   "gene": "SRP9",
+   "region": "CDS",
+   "recoding_aa": "",
+   "effect_GSE87340": -0.4178731353194625,
+   "effect_GSE140343": -0.5620575969522331,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184792178:-:T>C",
+   "rank_D063": 164,
+   "rank_D062": NaN,
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": NaN,
+   "effect_GSE140343": NaN,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": NaN
+  },
+  {
+   "site_id": "chr1:225786912:+:A>G",
+   "rank_D063": 165,
+   "rank_D062": NaN,
+   "gene": "SRP9",
+   "region": "CDS",
+   "recoding_aa": "",
+   "effect_GSE87340": NaN,
+   "effect_GSE140343": NaN,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": NaN
+  },
+  {
+   "site_id": "chr2:37100932:-:T>C",
+   "rank_D063": 168,
+   "rank_D062": NaN,
+   "gene": "EIF2AK2",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "effect_GSE87340": NaN,
+   "effect_GSE140343": NaN,
+   "evidence": "replicated decrease (2 cohorts) [class 2]",
+   "convergent_evidence": false,
+   "in_D061_panel": NaN
+  }
+ ],
+ "convergent_evidence": [
+  "COPA",
+  "FLNB",
+  "COG3"
+ ],
+ "top15": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene": "COPA",
+   "region": "CDS",
+   "recoding_aa": "I/V",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": true
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "gene": "FLNB",
+   "region": "CDS",
+   "recoding_aa": "Q/R",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": true
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "gene": "COG3",
+   "region": "CDS",
+   "recoding_aa": "I/V",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": true
+  },
+  {
+   "site_id": "chrX:77828467:-:T>C",
+   "gene": "MAGT1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr7:17345229:+:A>G",
+   "gene": "AHR",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr6:42889406:+:A>G",
+   "gene": "RPL7L1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr1:160998049:-:T>C",
+   "gene": "F11R",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr7:44802371:+:A>G",
+   "gene": "PPIA",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr1:9267058:+:A>G",
+   "gene": "H6PD",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr14:22972217:-:T>C",
+   "gene": "AJUBA",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 2,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr14:74735612:+:A>G",
+   "gene": "FCF1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 1,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr1:184793444:-:T>C",
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 1,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr1:184793434:-:T>C",
+   "gene": "NIBAN1",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 1,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr22:39018772:+:A>G",
+   "gene": "APOBEC3C",
+   "region": "UTR3",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 1,
+   "convergent_evidence": false
+  },
+  {
+   "site_id": "chr3:14944892:-:T>C",
+   "gene": "FGD5-AS1",
+   "region": "exon_nc",
+   "recoding_aa": "",
+   "n_evidence_beyond_decrease": 1,
+   "convergent_evidence": false
+  }
+ ],
+ "SRP9_annotation": [
+  {
+   "site_id": "chr1:225786912:+:A>G",
+   "region": "CDS",
+   "vep_Consequence": "intron_variant",
+   "vep_Amino_acids": "-",
+   "repeat_class": "Alu"
+  },
+  {
+   "site_id": "chr1:225786960:+:A>G",
+   "region": "CDS",
+   "vep_Consequence": "intron_variant",
+   "vep_Amino_acids": "-",
+   "repeat_class": "Alu"
+  },
+  {
+   "site_id": "chr1:225786970:+:A>G",
+   "region": "CDS",
+   "vep_Consequence": "intron_variant",
+   "vep_Amino_acids": "-",
+   "repeat_class": "Alu"
+  },
+  {
+   "site_id": "chr1:225786972:+:A>G",
+   "region": "CDS",
+   "vep_Consequence": "intron_variant",
+   "vep_Amino_acids": "-",
+   "repeat_class": "Alu"
+  },
+  {
+   "site_id": "chr1:225786975:+:A>G",
+   "region": "CDS",
+   "vep_Consequence": "intron_variant",
+   "vep_Amino_acids": "-",
+   "repeat_class": "Alu"
+  }
+ ],
+ "panel_D061_not_in_R172": [
+  "GTF2H3",
+  "MDM4"
+ ]
+}

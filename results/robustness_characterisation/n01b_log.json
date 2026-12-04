@@ -1,0 +1,36 @@
+{
+ "B2b": {
+  "GSE140343": {
+   "pairs": 49,
+   "median_T": 348.0,
+   "median_N": 251.0,
+   "median_T_minus_N": 101.0,
+   "pairs_T_gt_N": 49,
+   "wilcoxon_p": 1.1040982917973776e-09,
+   "range_T": [
+    316.0,
+    376.0
+   ],
+   "range_N": [
+    233.0,
+    269.0
+   ]
+  },
+  "GSE87340": {
+   "pairs": 27,
+   "median_T": 164.0,
+   "median_N": 161.0,
+   "median_T_minus_N": 4.0,
+   "pairs_T_gt_N": 14,
+   "wilcoxon_p": 0.06902910637342219,
+   "range_T": [
+    153.0,
+    189.0
+   ],
+   "range_N": [
+    146.0,
+    190.0
+   ]
+  }
+ }
+}

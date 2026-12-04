@@ -1,0 +1,7 @@
+set	sites	ambiguous	median_frac_unique	any_window_multimapping
+C1 candidates	2656	60	1.0	445
+C1 replicated	1242	22	1.0	183
+Shortlist A	270	4	1.0	31
+Shortlist C	811	15	1.0	94
+LUAD decreases	591	25	1.0	110
+Representative + references	8	0	1.0	1

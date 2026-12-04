@@ -1,0 +1,13 @@
+layer	input	mapped	unmapped	multi	chrom_or_orientation_change	length_change	removed_background	kept	note
+background_clusters	1610.0	1608.0	1.0	0.0	1.0	0.0			
+ADAR2 CuCLIP-seq rep1	11625.0	11622.0	2.0	0.0	0.0	1.0	0.0	11622.0	
+ADAR2 CuCLIP-seq rep2	12762.0	12760.0	1.0	0.0	0.0	1.0	0.0	12760.0	
+ADAR2 CuCLIP-seq rep3	18708.0	18699.0	8.0	0.0	0.0	1.0	0.0	18699.0	
+ADAR2 PAR-CLIP-seq rep1	12828.0	12824.0	4.0	0.0	0.0	0.0	379.0	12445.0	
+ADAR2 PAR-CLIP-seq rep2	7514.0	7514.0	0.0	0.0	0.0	0.0	397.0	7117.0	
+ADAR2 PAR-CLIP-seq rep3	9784.0	9781.0	3.0	0.0	0.0	0.0	389.0	9392.0	
+CuCLIP_reproducible_merged								9502.0	
+PAR-CLIP_reproducible_merged								7042.0	
+union_reproducible_merged								14626.0	
+HeLa_ADAR2_RIP_windows	626.0							626.0	hg38 (verified by ACTG1 position), unstranded
+A549_ILF3_eCLIP_peaks	121706.0	121461.0	29.0	0.0	201.0	15.0			

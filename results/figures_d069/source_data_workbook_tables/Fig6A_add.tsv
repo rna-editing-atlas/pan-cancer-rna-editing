@@ -1,0 +1,3 @@
+element	x_pairs	replicated	ci95_low	ci95_high
+all 27 pairs (patient bootstrap, 2,000 resamples)	27.0	196.0	157.0	222.0
+sign-flip null, 95th percentile (1,000 replicates)	27.6	0.0		

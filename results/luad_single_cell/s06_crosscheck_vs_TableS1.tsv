@@ -1,0 +1,4 @@
+sample	AT1	AT2	endothelial	fibroblast_stromal	immune	malignant_epithelial	other_nonmalignant_epithelial	smooth_muscle_pericyte	unassigned	TableS1_AT1	TableS1_AT2	TableS1_Endothelial	TableS1_Fibroblast	TableS1_Cancer cell
+AZ_04	11	13	50	36	111	2	2	25	38	20	25	96	128	3
+LT_S65	44	50	58	106	0	5	2	3	7	44	50	60	115	5
+LT_S66	1	64	48	91	2	173	22	64	15	1	88	62	216	229

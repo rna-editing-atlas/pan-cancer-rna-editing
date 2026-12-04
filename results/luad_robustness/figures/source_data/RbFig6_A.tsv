@@ -1,0 +1,6 @@
+design	k_pairs	n	rep_median	rep_min	rep_max	rep_q025	rep_q975	testable_median	same_dir_median	rep_frac_of_testable_median	panel
+random subset	10	200	52.0	9	110	23.975	97.025	217.0	191.0	0.2340176742068337	subsets
+random subset	15	200	110.5	55	170	78.875	147.025	296.0	267.5	0.3725052935081318	subsets
+random subset	20	200	157.0	128	186	130.975	179.0	311.0	285.0	0.5048701812086904	subsets
+random subset	24	200	180.5	161	197	167.975	192.0	315.0	292.0	0.5716567777270652	subsets
+leave-two-out	25	351	185.0	165	196	172.0	195.0	316.0	293.0	0.5841269841269842	leave-two-out

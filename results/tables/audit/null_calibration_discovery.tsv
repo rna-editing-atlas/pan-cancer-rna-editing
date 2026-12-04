@@ -1,0 +1,3 @@
+model	replicates	observed_fdr05	null_mean_fdr05	null_median	null_p95	null_max	frac_reps_with_any
+M0_unadjusted	100	2656	0.59	0.0	3.0	5	0.35
+M1_primary_AEI+ADAR1+depth	100	39	0.5	0.0	2.0	4	0.4

@@ -1,0 +1,13 @@
+set	index	model	sites_tested	meta_fdr05
+gate3	corrected	M6	23252	60
+gate3	corrected	M7	23251	739
+gate3	corrected	PD6	23241	69
+gate3	defect_reproduced	M6	23252	82
+gate3	defect_reproduced	M7	23252	2027
+gate3	defect_reproduced	PD6	23241	147
+gate3b	corrected	M6	7168	16
+gate3b	corrected	M7	7168	96
+gate3b	corrected	PD6	7161	37
+gate3b	defect_reproduced	M6	7168	9
+gate3b	defect_reproduced	M7	7168	367
+gate3b	defect_reproduced	PD6	7161	39

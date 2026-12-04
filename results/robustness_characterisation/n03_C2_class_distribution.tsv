@@ -1,0 +1,6 @@
+evidence_class	R172	R420	D591	background_testable
+ADAR1 experimental	5	13	24	1057
+ADAR2 experimental	3	4	4	1
+binding only	124	281	379	7103
+indirect only (GTEx ADARB1)	29	89	129	592
+unknown	11	33	55	7567

@@ -1,0 +1,3 @@
+family	set	background	endpoint	variant	n_cand	n_bg	dropped_cand	n_cand_clusters	n_bg_clusters	cand_value	bg_value_raw	bg_value_weighted	D	D_lo	D_hi	ratio	P_boot	n_cand_pos	n_bg_pos	cmh_or	cmh_p	P_adj	adj_method
+F3	S1	B_U	hek_dl	primary	198	1374	2	91	328	-3.1758579531349245	-2.4218367445279525	-2.7082233595299727	-0.4676345936049513	-0.6231838773238323	-0.3026331519596382		0.0005					0.001	holm
+F3	S1	B_U	a549_dl	primary	442	3158	2	127	464	-2.453394011275363	-1.9280213305305733	-2.130304516346413	-0.3230894949289502	-0.5029773946770416	-0.19377065882009603		0.0005					0.001	holm

@@ -1,0 +1,13 @@
+{
+ "tag": "interim_b00",
+ "qc_cells": 192,
+ "cells_aligned": 192,
+ "patients": [
+  "TH238"
+ ],
+ "max_measurable_dec591_per_TAT_patient": {
+  "TH238": 191
+ },
+ "tier2_rule_met": false,
+ "patients_with_eligible_within_type_contrast_ge20_dec": 0
+}

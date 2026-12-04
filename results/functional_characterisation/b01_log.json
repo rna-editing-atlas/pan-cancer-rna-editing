@@ -1,0 +1,158 @@
+{
+ "mirna_catalogue": {
+  "miRBase_hsa_mature": 2789,
+  "tcga_tumours": 448,
+  "tcga_normals": 45,
+  "expressed": 243,
+  "expressed_mirgenedb": 176,
+  "expressed_conserved": 120
+ },
+ "orientation_gate": {
+  "eligible": 13417,
+  "ref_not_A": 0
+ },
+ "B_set_tests": {
+  "R172": {
+   "any_change": {
+    "n_set": 137,
+    "observed": 0.17518248175182483,
+    "null_mean": 0.18175693430656933,
+    "null_ci95": [
+     0.11678832116788321,
+     0.24817518248175183
+    ],
+    "p_two_sided": 0.9384061593840616
+   },
+   "n_gain": {
+    "n_set": 137,
+    "observed": 0.0948905109489051,
+    "null_mean": 0.11367664233576642,
+    "null_ci95": [
+     0.058394160583941604,
+     0.17518248175182483
+    ],
+    "p_two_sided": 0.6192380761923808
+   },
+   "n_loss": {
+    "n_set": 137,
+    "observed": 0.0948905109489051,
+    "null_mean": 0.09446788321167883,
+    "null_ci95": [
+     0.043795620437956206,
+     0.15328467153284672
+    ],
+    "p_two_sided": 1.0
+   },
+   "any_conserved_change": {
+    "n_set": 137,
+    "observed": 0.058394160583941604,
+    "null_mean": 0.08123284671532847,
+    "null_ci95": [
+     0.0364963503649635,
+     0.12408759124087591
+    ],
+    "p_two_sided": 0.41725827417258277
+   },
+   "sa2_seed_change": {
+    "n_set": 137,
+    "observed": 0.8540145985401459,
+    "null_mean": 0.7805306569343067,
+    "null_ci95": [
+     0.7153284671532847,
+     0.8467153284671532
+    ],
+    "p_two_sided": 0.0334966503349665
+   },
+   "set_sites_with_gain": 12,
+   "set_sites_with_loss": 12,
+   "eligible_set_sites": 137
+  },
+  "R420": {
+   "any_change": {
+    "n_set": 319,
+    "observed": 0.16300940438871472,
+    "null_mean": 0.18071567398119123,
+    "null_ci95": [
+     0.14106583072100312,
+     0.2225705329153605
+    ],
+    "p_two_sided": 0.44045595440455954
+   },
+   "n_gain": {
+    "n_set": 319,
+    "observed": 0.07523510971786834,
+    "null_mean": 0.10610940438871473,
+    "null_ci95": [
+     0.07210031347962383,
+     0.14420062695924765
+    ],
+    "p_two_sided": 0.1014898510148985
+   },
+   "n_loss": {
+    "n_set": 319,
+    "observed": 0.09717868338557993,
+    "null_mean": 0.09858338557993729,
+    "null_ci95": [
+     0.06583072100313479,
+     0.13479623824451412
+    ],
+    "p_two_sided": 1.0
+   },
+   "any_conserved_change": {
+    "n_set": 319,
+    "observed": 0.06896551724137931,
+    "null_mean": 0.08834294670846396,
+    "null_ci95": [
+     0.05956112852664577,
+     0.11912225705329153
+    ],
+    "p_two_sided": 0.23887611238876114
+   },
+   "sa2_seed_change": {
+    "n_set": 319,
+    "observed": 0.8213166144200627,
+    "null_mean": 0.7908423197492163,
+    "null_ci95": [
+     0.7460815047021944,
+     0.8338557993730408
+    ],
+    "p_two_sided": 0.18248175182481752
+   },
+   "set_sites_with_gain": 23,
+   "set_sites_with_loss": 31,
+   "eligible_set_sites": 326
+  }
+ },
+ "B_R172_candidates": {
+  "sites": 24,
+  "with_conserved": 8,
+  "genes": [
+   "AHR",
+   "AJUBA",
+   "BPNT1",
+   "CFLAR",
+   "COX16",
+   "DFFA",
+   "EIF2AK2",
+   "F11R",
+   "H2AZ2",
+   "H6PD",
+   "MAGT1",
+   "MYO1C",
+   "NUP43",
+   "PPIA",
+   "PPP1R12B",
+   "RBBP9",
+   "RPL7L1",
+   "SHE",
+   "TCTA",
+   "TGOLN2",
+   "TRIM56"
+  ]
+ },
+ "not_done": {
+  "miRTarBase": "TLS handshake failure from analysis host (curl exit 35), 2026-11-26; not bypassed",
+  "AGO_CLIP": "no small processed AGO-CLIP peak file locally; POSTAR3 bulk unverified (D-0xx); not acquired",
+  "affinity_model": "site type used as affinity proxy; no biochemical (McGeary) model run"
+ }
+}

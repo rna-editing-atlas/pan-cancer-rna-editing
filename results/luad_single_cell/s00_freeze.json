@@ -1,0 +1,19 @@
+{
+ "frozen_at_kst": "2026-11-20 22:21:50",
+ "sha256": "69a37ff48e1a57b0de25451c1fe199a46353ec2473475abdde193dce446e2679",
+ "n_total": 1058,
+ "decrease": 591,
+ "decrease_testable": 318,
+ "decrease_replicated": 196,
+ "increase": 467,
+ "increase_testable": 174,
+ "increase_replicated": 60,
+ "strand_counts": {
+  "-": 547,
+  "+": 511
+ },
+ "change_counts": {
+  "T>C": 547,
+  "A>G": 511
+ }
+}

@@ -1,0 +1,30 @@
+claim	source	computed	manuscript_text	agree	in_manuscript	result
+discovery libraries	metadata/discovery_samples.tsv	716 discovery libraries from ten cancer types	716 discovery libraries from ten cancer types	True	True	PASS
+global editing higher (FDR < 0.05)	results/figures_d069/source_data/RevFig2A_paired_AEI.tsv	7 of 10	7 of 10	True	True	PASS
+observed differential sites	results/figures_d069/source_data/RevFigS_adjustment_B.tsv	Of 23,241 sites testable in at least two cancers, 2,656 differed	Of 23,241 sites testable in at least two cancers, 2,656 differed	True	True	PASS
+activity-adjusted sites (pre-specified model)	results/figures_d069/source_data/RevFigS_adjustment_B.tsv	the 39 pooled-residual adjusted-significant	the 39 pooled-residual adjusted-significant	True	True	PASS
+HNSC cohort-FDR support	results/reproducible_editing_revision/v01_verification_log.json	1,225 of 1,702	1,225 of 1,702	True	True	PASS
+other cohorts cohort-FDR support	results/reproducible_editing_revision/v01_verification_log.json	against 199, 8 and 20	against 199, 8 and 20	True	True	PASS
+replicated with / without HNSC	results/figures_d069/source_data/FuFig3E_cohort_dependence.tsv	1,228 of 2,140 testable candidates replicated with all four cohorts but 324 of 1,642 without HNSC	1,228 of 2,140 testable candidates replicated with all four cohorts but 324 of 1,642 without HNSC	True	True	PASS
+pan-cancer testable = verification log	results/reproducible_editing_revision/v01_verification_log.json	2,140 testable candidates	2,140 testable candidates	True	True	PASS
+first cohort replication	results/replication_audit/a02_log.json	196 of 318 testable	196 of 318 testable	True	True	PASS
+frozen LUAD decreases	results/second_cohort_validation/v01_GSE140343_log.json	591 sites	591 sites	True	True	PASS
+second cohort replication	results/second_cohort_validation/v01_GSE140343_log.json	395 of 481	395 of 481	True	True	PASS
+second cohort pairs	results/second_cohort_validation/v01_GSE140343_log.json	49 patients	49 patients	True	True	PASS
+replicated in both cohorts separately	results/second_cohort_validation/v01_GSE140343_log.json	172 replicated in both	172 replicated in both	True	True	PASS
+pooled two-cohort	results/second_cohort_validation/v01_GSE140343_log.json	172 decreases replicated in each cohort separately and 420 in the pooled analysis	172 decreases replicated in each cohort separately and 420 in the pooled analysis	True	True	PASS
+same direction (second cohort)	results/second_cohort_validation/v01_GSE140343_log.json	457 changed in the discovery direction	457 changed in the discovery direction	True	True	PASS
+ADARB1 association (GSE140343)	results/second_cohort_validation/v01_GSE140343_log.json	0.69	0.69	True	True	PASS
+fragment length, tumour	results/robustness_characterisation/n01b_log.json	348 nt (range 316–376)	348 nt (range 316–376)	True	True	PASS
+fragment length, normal	results/robustness_characterisation/n01b_log.json	251 nt (233–269)	251 nt (233–269)	True	True	PASS
+GSE87340 fragment pairs	results/robustness_characterisation/n01b_log.json	14 of 27 pairs	14 of 27 pairs	True	True	PASS
+host genes (discovery)	results/functional_characterisation/a01_log.json	2 of 73 testable host genes	2 of 73 testable host genes	True	True	PASS
+microRNA any change	results/functional_characterisation/b01_log.json	17.5% against 18.2%; P = 0.94	17.5% against 18.2%; P = 0.94	True	True	PASS
+RBP overlap R172	results/functional_characterisation/d01_log.json	34.9% against 21.8%	34.9% against 21.8%	True	True	PASS
+RBP overlap R420	results/functional_characterisation/d01_log.json	26.6% against 19.6%	26.6% against 19.6%	True	True	PASS
+RBP overlap gene-weighted	results/functional_characterisation/e00_log.json	34.4% against 21.0% (P = 0.001; 74 genes)	34.4% against 21.0% (P = 0.001; 74 genes)	True	True	PASS
+UPF1	results/functional_characterisation/d01_per_rbp.tsv	UPF1 (27.3% of sites against 16.2%	UPF1 (27.3% of sites against 16.2%	True	True	PASS
+predicted pairing	results/functional_characterisation/c01_log.json	0.43 against 0.42 (P = 0.58)	0.43 against 0.42 (P = 0.58)	True	True	PASS
+inverted Alu	results/functional_characterisation/c01_log.json	89.2% of Alu-embedded sites against 91.8%	89.2% of Alu-embedded sites against 91.8%	True	True	PASS
+smoking (discovery)	results/functional_characterisation/f01_log.json	β −0.18 logit units; adjusted P = 0.04	β −0.18 logit units; adjusted P = 0.04	True	True	PASS
+smoking (replication)	results/functional_characterisation/f02_log.json	β −0.03; P = 0.70	β −0.03; P = 0.70	True	True	PASS

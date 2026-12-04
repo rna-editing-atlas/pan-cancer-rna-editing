@@ -1,0 +1,8 @@
+{
+ "sites_per_cluster_S1_median": 2.0,
+ "sites_per_cluster_S1_mean": 4.662790697674419,
+ "sites_per_cluster_BU_median": 3.0,
+ "sites_per_cluster_BU_mean": 13.272082527401677,
+ "S1_loci": 303,
+ "S1_clusters": 258
+}

@@ -1,0 +1,424 @@
+{
+ "set_sizes": {
+  "R172": 172,
+  "R420": 420,
+  "D591": 591,
+  "D591_testable_GSE140343": 481,
+  "background_testable": 16320
+ },
+ "C1": [
+  {
+   "set": "D591",
+   "variable": "region",
+   "level": "UTR3",
+   "frac_set": 0.7157,
+   "frac_background": 0.8275,
+   "odds_ratio": 0.5251,
+   "bh_within_C1": 0.0
+  },
+  {
+   "set": "R172",
+   "variable": "region",
+   "level": "intron",
+   "frac_set": 0.0058,
+   "frac_background": 0.0549,
+   "odds_ratio": 0.1007,
+   "bh_within_C1": 0.0081
+  },
+  {
+   "set": "R172",
+   "variable": "region",
+   "level": "other/noncoding",
+   "frac_set": 0.1337,
+   "frac_background": 0.074,
+   "odds_ratio": 1.9311,
+   "bh_within_C1": 0.0398
+  },
+  {
+   "set": "R420",
+   "variable": "region",
+   "level": "other/noncoding",
+   "frac_set": 0.1286,
+   "frac_background": 0.074,
+   "odds_ratio": 1.8457,
+   "bh_within_C1": 0.0011
+  },
+  {
+   "set": "D591",
+   "variable": "region",
+   "level": "other/noncoding",
+   "frac_set": 0.1574,
+   "frac_background": 0.074,
+   "odds_ratio": 2.3362,
+   "bh_within_C1": 0.0
+  },
+  {
+   "set": "R420",
+   "variable": "repeat",
+   "level": "other repeat",
+   "frac_set": 0.0595,
+   "frac_background": 0.0313,
+   "odds_ratio": 1.9581,
+   "bh_within_C1": 0.0172
+  },
+  {
+   "set": "D591",
+   "variable": "repeat",
+   "level": "other repeat",
+   "frac_set": 0.0626,
+   "frac_background": 0.0313,
+   "odds_ratio": 2.0662,
+   "bh_within_C1": 0.0011
+  }
+ ],
+ "C1_recoding_R420": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene_name": "COPA",
+   "vep_Amino_acids": "I/V",
+   "region": "CDS",
+   "in_R172": true,
+   "effect_discovery": -0.999,
+   "effect_GSE87340": -0.947,
+   "effect_GSE140343": -1.046
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "gene_name": "FLNB",
+   "vep_Amino_acids": "Q/R",
+   "region": "CDS",
+   "in_R172": true,
+   "effect_discovery": -0.91,
+   "effect_GSE87340": -1.093,
+   "effect_GSE140343": -0.965
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "gene_name": "COG3",
+   "vep_Amino_acids": "I/V",
+   "region": "CDS",
+   "in_R172": true,
+   "effect_discovery": -0.776,
+   "effect_GSE87340": -1.138,
+   "effect_GSE140343": -0.761
+  },
+  {
+   "site_id": "chr19:14482793:-:T>C",
+   "gene_name": "GIPC1",
+   "vep_Amino_acids": "T/A",
+   "region": "CDS",
+   "in_R172": false,
+   "effect_discovery": -0.744,
+   "effect_GSE87340": NaN,
+   "effect_GSE140343": -0.696
+  }
+ ],
+ "C1_ambiguous_gene_R420": 71,
+ "resource_columns": {
+  "pasmc_A2": [
+   "A2_testable",
+   "A2_dlogit",
+   "A2_se",
+   "A2_lo95",
+   "A2_hi95",
+   "A2_t",
+   "A2_p",
+   "A2_dlevel",
+   "A2_fdr_cand",
+   "A2_fdr_univ",
+   "A2_cov_ratio",
+   "A2_glm_dlogit",
+   "A2_glm_p",
+   "A2_glm_fdr_cand"
+  ],
+  "hek_class_values": {
+   "low_baseline": 12751,
+   "inadequate_coverage": 9153,
+   "informative": 1955,
+   "not_quantified": 1709
+  }
+ },
+ "C2": [
+  {
+   "set": "R172",
+   "evidence": "adar2_exp_pasmc_weak",
+   "n_set": 0,
+   "N_set": 172,
+   "n_background": 1.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0,
+   "frac_background": 0.0001,
+   "odds_ratio": 0.0,
+   "fisher_p": 1.0,
+   "bh_within_C2": 1.0
+  },
+  {
+   "set": "R420",
+   "evidence": "adar2_exp_pasmc_weak",
+   "n_set": 0,
+   "N_set": 420,
+   "n_background": 1.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0,
+   "frac_background": 0.0001,
+   "odds_ratio": 0.0,
+   "fisher_p": 1.0,
+   "bh_within_C2": 1.0
+  },
+  {
+   "set": "D591",
+   "evidence": "adar2_exp_pasmc_weak",
+   "n_set": 0,
+   "N_set": 591,
+   "n_background": 1.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0,
+   "frac_background": 0.0001,
+   "odds_ratio": 0.0,
+   "fisher_p": 1.0,
+   "bh_within_C2": 1.0
+  },
+  {
+   "set": "R172",
+   "evidence": "adar1_experimental",
+   "n_set": 5,
+   "N_set": 172,
+   "n_background": 1057.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0291,
+   "frac_background": 0.0648,
+   "odds_ratio": 0.4323,
+   "fisher_p": 0.0597,
+   "bh_within_C2": 0.0814
+  },
+  {
+   "set": "R420",
+   "evidence": "adar1_experimental",
+   "n_set": 13,
+   "N_set": 420,
+   "n_background": 1057.0,
+   "N_background": 16320.0,
+   "frac_set": 0.031,
+   "frac_background": 0.0648,
+   "odds_ratio": 0.4612,
+   "fisher_p": 0.0032,
+   "bh_within_C2": 0.0069
+  },
+  {
+   "set": "D591",
+   "evidence": "adar1_experimental",
+   "n_set": 24,
+   "N_set": 591,
+   "n_background": 1057.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0406,
+   "frac_background": 0.0648,
+   "odds_ratio": 0.6112,
+   "fisher_p": 0.0163,
+   "bh_within_C2": 0.0244
+  },
+  {
+   "set": "R172",
+   "evidence": "adar2_binding",
+   "n_set": 14,
+   "N_set": 172,
+   "n_background": 961.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0814,
+   "frac_background": 0.0589,
+   "odds_ratio": 1.4162,
+   "fisher_p": 0.1951,
+   "bh_within_C2": 0.2438
+  },
+  {
+   "set": "R420",
+   "evidence": "adar2_binding",
+   "n_set": 37,
+   "N_set": 420,
+   "n_background": 961.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0881,
+   "frac_background": 0.0589,
+   "odds_ratio": 1.544,
+   "fisher_p": 0.0161,
+   "bh_within_C2": 0.0244
+  },
+  {
+   "set": "D591",
+   "evidence": "adar2_binding",
+   "n_set": 50,
+   "N_set": 591,
+   "n_background": 961.0,
+   "N_background": 16320.0,
+   "frac_set": 0.0846,
+   "frac_background": 0.0589,
+   "odds_ratio": 1.4771,
+   "fisher_p": 0.0131,
+   "bh_within_C2": 0.0244
+  },
+  {
+   "set": "R172",
+   "evidence": "adar1_binding",
+   "n_set": 129,
+   "N_set": 172,
+   "n_background": 7527.0,
+   "N_background": 16320.0,
+   "frac_set": 0.75,
+   "frac_background": 0.4612,
+   "odds_ratio": 3.5046,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "R420",
+   "evidence": "adar1_binding",
+   "n_set": 293,
+   "N_set": 420,
+   "n_background": 7527.0,
+   "N_background": 16320.0,
+   "frac_set": 0.6976,
+   "frac_background": 0.4612,
+   "odds_ratio": 2.6951,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "D591",
+   "evidence": "adar1_binding",
+   "n_set": 398,
+   "N_set": 591,
+   "n_background": 7527.0,
+   "N_background": 16320.0,
+   "frac_set": 0.6734,
+   "frac_background": 0.4612,
+   "odds_ratio": 2.409,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "R172",
+   "evidence": "indirect_ADARB1",
+   "n_set": 142,
+   "N_set": 172,
+   "n_background": 1703.0,
+   "N_background": 16320.0,
+   "frac_set": 0.8256,
+   "frac_background": 0.1044,
+   "odds_ratio": 40.6266,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "R420",
+   "evidence": "indirect_ADARB1",
+   "n_set": 326,
+   "N_set": 420,
+   "n_background": 1703.0,
+   "N_background": 16320.0,
+   "frac_set": 0.7762,
+   "frac_background": 0.1044,
+   "odds_ratio": 29.7669,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "D591",
+   "evidence": "indirect_ADARB1",
+   "n_set": 431,
+   "N_set": 591,
+   "n_background": 1703.0,
+   "N_background": 16320.0,
+   "frac_set": 0.7293,
+   "frac_background": 0.1044,
+   "odds_ratio": 23.1207,
+   "fisher_p": 0.0,
+   "bh_within_C2": 0.0
+  },
+  {
+   "set": "R172",
+   "evidence": "HEK_ADAR1KO_responder_among_evaluable",
+   "n_set": 5,
+   "N_set": 6,
+   "n_background": NaN,
+   "N_background": NaN,
+   "frac_set": 0.8333,
+   "frac_background": NaN,
+   "odds_ratio": NaN,
+   "fisher_p": NaN,
+   "bh_within_C2": NaN
+  },
+  {
+   "set": "R420",
+   "evidence": "HEK_ADAR1KO_responder_among_evaluable",
+   "n_set": 13,
+   "N_set": 15,
+   "n_background": NaN,
+   "N_background": NaN,
+   "frac_set": 0.8667,
+   "frac_background": NaN,
+   "odds_ratio": NaN,
+   "fisher_p": NaN,
+   "bh_within_C2": NaN
+  },
+  {
+   "set": "D591",
+   "evidence": "HEK_ADAR1KO_responder_among_evaluable",
+   "n_set": 24,
+   "N_set": 27,
+   "n_background": NaN,
+   "N_background": NaN,
+   "frac_set": 0.8889,
+   "frac_background": NaN,
+   "odds_ratio": NaN,
+   "fisher_p": NaN,
+   "bh_within_C2": NaN
+  },
+  {
+   "set": "background_testable",
+   "evidence": "HEK_ADAR1KO_responder_among_evaluable",
+   "n_set": 1057,
+   "N_set": 1189,
+   "n_background": NaN,
+   "N_background": NaN,
+   "frac_set": 0.889,
+   "frac_background": NaN,
+   "odds_ratio": NaN,
+   "fisher_p": NaN,
+   "bh_within_C2": NaN
+  }
+ ],
+ "C2_classes": {
+  "R172": {
+   "ADAR1 experimental": 5,
+   "ADAR2 experimental": 3,
+   "binding only": 124,
+   "indirect only (GTEx ADARB1)": 29,
+   "unknown": 11
+  },
+  "R420": {
+   "ADAR1 experimental": 13,
+   "ADAR2 experimental": 4,
+   "binding only": 281,
+   "indirect only (GTEx ADARB1)": 89,
+   "unknown": 33
+  },
+  "D591": {
+   "ADAR1 experimental": 24,
+   "ADAR2 experimental": 4,
+   "binding only": 379,
+   "indirect only (GTEx ADARB1)": 129,
+   "unknown": 55
+  },
+  "background_testable": {
+   "ADAR1 experimental": 1057,
+   "ADAR2 experimental": 1,
+   "binding only": 7103,
+   "indirect only (GTEx ADARB1)": 592,
+   "unknown": 7567
+  }
+ },
+ "check_hek_rule_vs_D053": {
+  "sites": 2437,
+  "agree": 2435
+ }
+}

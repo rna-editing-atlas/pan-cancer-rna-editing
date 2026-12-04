@@ -1,0 +1,65 @@
+{
+ "sets": {
+  "D591": 591,
+  "R420": 420,
+  "R172": 172,
+  "R395_GSE140343": 395,
+  "R196_GSE87340": 196
+ },
+ "background_n": 16320,
+ "annot_missing": 0,
+ "expr_missing": {
+  "set_R420": 0,
+  "background": 0
+ },
+ "strata_fallback_R172": {
+  "full": 166,
+  "no_expr": 5,
+  "base": 1
+ },
+ "strata_fallback_R420": {
+  "full": 401,
+  "no_expr": 10,
+  "base": 9
+ },
+ "cutpoints": {
+  "level_N140": [
+   0.0210004683768918,
+   0.06731108837347052
+  ],
+  "expr_N140": [
+   4.969917297363281,
+   6.104305744171143
+  ]
+ },
+ "region_R172": {
+  "UTR3": 138,
+  "exon_nc": 23,
+  "CDS": 10,
+  "intron": 1
+ },
+ "alu_R172": 148,
+ "region_R420": {
+  "UTR3": 334,
+  "exon_nc": 54,
+  "CDS": 15,
+  "intron": 12,
+  "other": 5
+ },
+ "alu_R420": 373,
+ "region_background": {
+  "UTR3": 13504,
+  "exon_nc": 1208,
+  "intron": 896,
+  "CDS": 480,
+  "other": 232
+ },
+ "matched_R172": {
+  "set_sites_matched": 172,
+  "rows": 3440
+ },
+ "matched_R420": {
+  "set_sites_matched": 413,
+  "rows": 8260
+ }
+}

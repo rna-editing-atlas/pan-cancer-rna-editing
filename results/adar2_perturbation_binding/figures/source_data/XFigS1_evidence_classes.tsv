@@ -1,0 +1,7 @@
+evidence_class	a549	pasmc
+low_baseline	448	72
+no_response_detected	1	4
+not_quantified	15	35
+responds_siADAR1_only_or_double	41	2
+technical_flag	14	2
+untestable_coverage	72	476

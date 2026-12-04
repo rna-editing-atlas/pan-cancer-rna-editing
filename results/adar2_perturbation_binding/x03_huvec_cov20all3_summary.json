@@ -1,0 +1,23 @@
+{
+ "cohort": "huvec",
+ "mode": "stranded",
+ "baseline": "allarms",
+ "min_cov": 20,
+ "min_reps": 3,
+ "min_baseline": 0.05,
+ "d0": NaN,
+ "s02": NaN,
+ "excluded_libraries": [],
+ "n_sites": 18948,
+ "S_dec": {
+  "total": 591,
+  "quantified": 560,
+  "A2_testable": 0,
+  "A2_informative": 0,
+  "informative_flag_free": 0
+ },
+ "class_counts": {
+  "untestable_coverage": 560,
+  "not_quantified": 31
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "patients_paired": 23,
+ "nuclei_total": 535208,
+ "nuclei_qc": 533993,
+ "type_counts": {
+  "unassigned": 106688,
+  "T_NK": 65177,
+  "fibroblast_stromal": 55859,
+  "AT2_like": 52604,
+  "myeloid": 51683,
+  "endothelial": 40608,
+  "other_epithelial": 39103,
+  "B_cells": 33090,
+  "AT1": 32097,
+  "smooth_muscle_pericyte": 26348,
+  "mast": 16014,
+  "lymphatic": 14722
+ },
+ "missing_markers": {
+  "endothelial": [],
+  "lymphatic": [],
+  "fibroblast_stromal": [],
+  "smooth_muscle_pericyte": [],
+  "AT1": [],
+  "AT2_like": [],
+  "other_epithelial": [],
+  "T_NK": [],
+  "B_cells": [],
+  "myeloid": [],
+  "mast": [
+   "TPSAB1"
+  ]
+ },
+ "ref_groups": [
+  "AT1",
+  "AT2",
+  "B_cells",
+  "T_cells",
+  "endothelial",
+  "fibroblast_stromal",
+  "lymphatic",
+  "mast",
+  "myeloid",
+  "other_nonmalignant_epithelial",
+  "smooth_muscle_pericyte"
+ ]
+}

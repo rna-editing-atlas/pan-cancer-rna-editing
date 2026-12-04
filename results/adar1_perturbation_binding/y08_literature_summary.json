@@ -1,0 +1,37 @@
+{
+ "primers_hg38": {
+  "F11R_F": [
+   160996885,
+   160996904,
+   "-"
+  ],
+  "F11R_R": [
+   160995276,
+   160995296,
+   "+"
+  ]
+ },
+ "amplicon_hg38": "chr1:160995276-160996904",
+ "amplicon_length": 1629,
+ "sites": 7,
+ "liftover_unique": 7,
+ "exact_match_to_project_sites": [
+  "chr1:160998148:-:T>C",
+  "chr1:160995589:-:T>C",
+  "chr1:160996562:-:T>C",
+  "chr1:160996644:-:T>C",
+  "chr1:160996563:-:T>C",
+  "chr1:160995644:-:T>C"
+ ],
+ "evidence_levels": {
+  "exact_same_editing_coordinate": [
+   "chr1:160998148:-:T>C",
+   "chr1:160995589:-:T>C",
+   "chr1:160996562:-:T>C",
+   "chr1:160996644:-:T>C",
+   "chr1:160996563:-:T>C",
+   "chr1:160995644:-:T>C"
+  ],
+  "note": "RIP-PCR used oligo-dT cDNA (transcript-level); ADAR1 knockdown lowered F11R editing in MCF7 (per-site values not reported in text)"
+ }
+}

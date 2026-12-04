@@ -1,0 +1,7 @@
+model	direction	replicated	testable	replicated_legacy
+Unadjusted	decrease	196	318	199
+Unadjusted	increase	60	174	66
+PR	decrease	189	318	196
+PR	increase	22	174	26
+PD	decrease	166	318	181
+PD	increase	14	174	17

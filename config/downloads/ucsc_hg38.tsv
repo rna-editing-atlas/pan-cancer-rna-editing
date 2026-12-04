@@ -1,0 +1,5 @@
+name	url	subdir	source_note
+rmsk.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz	ucsc_hg38	UCSC hg38 RepeatMasker track table (Alu/repeat classification)
+rmsk.sql	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.sql	ucsc_hg38	schema for rmsk.txt.gz
+simpleRepeat.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/simpleRepeat.txt.gz	ucsc_hg38	UCSC hg38 TRF simple repeats
+hg19ToHg38.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz	ucsc_liftover	UCSC hg19->hg38 chain (for liftover of hg19 published editing sites)

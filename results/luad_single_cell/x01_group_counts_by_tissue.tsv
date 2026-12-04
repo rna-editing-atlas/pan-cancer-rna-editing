@@ -1,0 +1,14 @@
+group	normal	tumour
+AT1	530	0
+AT2	2020	0
+B_cells	634	5312
+NK_cells	6824	1004
+T_cells	11072	18587
+endothelial	1341	655
+fibroblast_stromal	1560	1513
+mast	1079	1809
+mesothelial	13	21
+myeloid	16672	8794
+other_nonmalignant_epithelial	1153	0
+smooth_muscle_pericyte	97	184
+tumour_sample_epithelial	0	7270

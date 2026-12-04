@@ -1,0 +1,25 @@
+site_id	n_gain	n_loss	n_type_change	any_change	gain_seeds	loss_seeds	gain_conserved	loss_conserved	any_conserved_change	sa2_seed_change	gene	gain_mirnas	loss_mirnas
+chr1:10457219:-:T>C	1	0	0	1	UGCAGCU		0	0	0	1	DFFA	hsa-miR-1301-3p	
+chr7:17344734:+:A>G	1	0	0	1	GAGAACC		0	0	0	1	AHR	hsa-miR-589-5p	
+chr7:17345229:+:A>G	0	1	0	1		CAGGCUC	0	0	0	1	AHR		hsa-miR-484-5p
+chrX:77828467:-:T>C	0	1	0	1		GUGACAG	0	0	0	1	MAGT1		hsa-miR-542-3p
+chr14:70369289:-:T>C	0	1	0	1		UCACCAC	0	0	0	1	COX16		hsa-miR-197-3p
+chr17:1465024:-:T>C	1	0	0	1	CAGGCUC		0	0	0	1	MYO1C	hsa-miR-484-5p	
+chr1:160998049:-:T>C	0	1	0	1		AUGCCUU	0	0	0	1	F11R		hsa-miR-532-5p
+chr1:202585125:+:A>G	0	2	0	1		AGCUGCC,GCUCGGU	0	1	1	1	PPP1R12B		hsa-miR-22-3p;hsa-miR-423-3p
+chr1:9267058:+:A>G	0	1	0	1		UAGACUG	0	0	0	1	H6PD		hsa-miR-151a-3p
+chr20:18487852:-:T>C	0	1	0	1		GAGAUGA	0	1	1	1	RBBP9		hsa-miR-143-3p
+chr2:201170069:+:A>G	1	0	0	1	UCCAGUU		1	0	1	1	CFLAR	hsa-miR-145-5p	
+chr2:37100858:-:T>C	2	0	0	1	CUGGCUC,GGCUCAG		1	0	1	1	EIF2AK2	hsa-miR-149-5p;hsa-miR-24-3p	
+chr2:85319306:-:T>C	1	0	0	1	AGCAGCA		1	0	1	1	TGOLN2	hsa-miR-15a-5p,hsa-miR-15b-5p,hsa-miR-16-5p,hsa-miR-195-5p,hsa-miR-424-5p,hsa-miR-497-5p	
+chr6:149724611:-:T>C	1	0	0	1	AUGGCGC		0	0	0	1	NUP43	hsa-miR-652-3p	
+chr6:42889406:+:A>G	0	1	0	1		AGUGCAA	0	1	1	1	RPL7L1		hsa-miR-130a-3p,hsa-miR-130b-3p
+chr7:101092137:+:A>G	1	0	0	1	UGCAGCU		0	0	0	1	TRIM56	hsa-miR-1301-3p	
+chr7:44802371:+:A>G	1	0	0	1	CAAGAGC		0	0	0	1	PPIA	hsa-miR-335-5p	
+chr7:44832815:-:T>C	1	0	0	1	AUGGCGC		0	0	0	1	H2AZ2	hsa-miR-652-3p	
+chrX:77827544:-:T>C	0	1	0	1		UCAAGUA	0	1	1	1	MAGT1		hsa-miR-26a-5p,hsa-miR-26b-5p
+chr3:49415466:+:A>G	1	0	0	1	CUGGCUC		0	0	0	1	TCTA	hsa-miR-149-5p	
+chr14:22972217:-:T>C	0	1	0	1		UCCAGUU	0	1	1	1	AJUBA		hsa-miR-145-5p
+chr1:154481910:-:T>C	1	0	0	1	AUGGCGC		0	0	0	1	SHE	hsa-miR-652-3p	
+chr1:202582698:+:A>G	0	1	0	1		UAGCCAA	0	0	0	1	PPP1R12B		hsa-miR-4662a-5p
+chr1:220058579:-:T>C	0	1	0	1		CAGGCUC	0	0	0	1	BPNT1		hsa-miR-484-5p

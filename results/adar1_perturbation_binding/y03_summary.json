@@ -1,0 +1,84 @@
+{
+ "a549_stranded": {
+  "d0": 5.467362137023541,
+  "s0": 0.2537906725175918,
+  "adequate": 19521,
+  "informative": 4298,
+  "responders_fdr10_universe": 3707,
+  "opposite_fdr10_universe": 9
+ },
+ "a549_agnostic": {
+  "d0": 5.449356796378974,
+  "s0": 0.25315752988392826,
+  "adequate": 19627,
+  "informative": 4310,
+  "responders_fdr10_universe": 3712,
+  "opposite_fdr10_universe": 11
+ },
+ "hek": {
+  "d0": 10.845311563626565,
+  "s0": 0.25307762267628636,
+  "adequate": 14706,
+  "informative": 1955,
+  "responders_fdr10_universe": 1792,
+  "opposite_fdr10_universe": 3,
+  "threshold_classes": {
+   "not_covered": 14964,
+   "unedited_in_WT": 6627,
+   "ADAR1_dependent": 3553,
+   "persistent_in_KO": 424
+  }
+ },
+ "hek_threshold_concordance_with_D049": {
+  "shared_sites": 5672,
+  "identical_class": 5672,
+  "crosstab": {
+   "ADAR1_dependent": {
+    "ADAR1_dependent": 1231,
+    "not_covered": 0,
+    "persistent_in_KO": 0,
+    "unedited_in_WT": 0
+   },
+   "not_covered": {
+    "ADAR1_dependent": 0,
+    "not_covered": 2764,
+    "persistent_in_KO": 0,
+    "unedited_in_WT": 0
+   },
+   "persistent_in_KO": {
+    "ADAR1_dependent": 0,
+    "not_covered": 0,
+    "persistent_in_KO": 85,
+    "unedited_in_WT": 0
+   },
+   "unedited_in_WT": {
+    "ADAR1_dependent": 0,
+    "not_covered": 0,
+    "persistent_in_KO": 0,
+    "unedited_in_WT": 1592
+   }
+  }
+ },
+ "adar_cpm_by_arm": [
+  {
+   "cohort": "A549",
+   "arm": "A549_control",
+   "cpm_ADAR": 338.32
+  },
+  {
+   "cohort": "A549",
+   "arm": "A549_siADAR1",
+   "cpm_ADAR": 39.01
+  },
+  {
+   "cohort": "HEK293T",
+   "arm": "ADAR1KO",
+   "cpm_ADAR": 142.29
+  },
+  {
+   "cohort": "HEK293T",
+   "arm": "WT",
+   "cpm_ADAR": 476.29
+  }
+ ]
+}

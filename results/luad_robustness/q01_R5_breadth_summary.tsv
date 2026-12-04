@@ -1,0 +1,11 @@
+set	min_reads	site_subset	patients	median_finite	min_finite	median_frac	majority	lower_ci_above_half	majority_nonzero	mean_negative
+discovery	20	all 591	58	495.5	279	0.7242814754747928	56	55	57	57
+discovery	20	no technical or mapping flag	58	465.0	255	0.7237690077057943	56	55	57	56
+discovery	20	one lead site per 1-kb locus	58	179.5	97	0.756298773690078	57	55	57	57
+discovery	30	all 591	58	392.0	185	0.7342797658560136	57	54	57	56
+discovery	50	all 591	58	231.5	104	0.7471422482272252	56	52	57	56
+validation	20	all 591	27	397.0	338	0.5976190476190476	26	22	27	27
+validation	20	no technical or mapping flag	27	378.0	323	0.6124661246612466	25	22	27	27
+validation	20	one lead site per 1-kb locus	27	146.0	118	0.656934306569343	25	18	27	27
+validation	30	all 591	27	328.0	261	0.6167146974063401	26	22	27	27
+validation	50	all 591	27	230.0	152	0.6616161616161617	26	22	27	27

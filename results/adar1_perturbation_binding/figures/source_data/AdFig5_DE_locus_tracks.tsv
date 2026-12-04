@@ -1,0 +1,109 @@
+locus	track	start	end	label	focal
+OIP5-AS1	patient sites	41299136	41299136	universe	False
+OIP5-AS1	patient sites	41299144	41299144	universe	False
+OIP5-AS1	patient sites	41299148	41299148	universe	False
+OIP5-AS1	patient sites	41299194	41299194	universe	False
+OIP5-AS1	patient sites	41299199	41299199	universe	False
+OIP5-AS1	patient sites	41299219	41299219	universe	False
+OIP5-AS1	patient sites	41299220	41299220	universe	False
+OIP5-AS1	patient sites	41299237	41299237	universe	False
+OIP5-AS1	patient sites	41299245	41299245	S1	False
+OIP5-AS1	patient sites	41299246	41299246	universe	False
+OIP5-AS1	patient sites	41299249	41299249	universe	False
+OIP5-AS1	patient sites	41299253	41299253	S1	True
+OIP5-AS1	patient sites	41299259	41299259	universe	False
+OIP5-AS1	RIP p150	41299145	41299410	rip150	False
+OIP5-AS1	iCLIP CITS (HEK293)	41298977	41298977	iclip	False
+OIP5-AS1	iCLIP CITS (HEK293)	41299131	41299131	iclip	False
+OIP5-AS1	iCLIP CITS (HEK293)	41299134	41299134	iclip	False
+OIP5-AS1	iCLIP CITS (HEK293)	41299258	41299258	iclip	False
+OIP5-AS1	iCLIP CITS (HEK293)	41299393	41299393	iclip	False
+OIP5-AS1	iCLIP CITS (HEK293)	41299478	41299478	iclip	False
+F11R	patient sites	160995495	160995495	C1	False
+F11R	patient sites	160995497	160995497	universe	False
+F11R	patient sites	160995509	160995509	universe	False
+F11R	patient sites	160995510	160995510	universe	False
+F11R	patient sites	160995524	160995524	universe	False
+F11R	patient sites	160995535	160995535	universe	False
+F11R	patient sites	160995548	160995548	universe	False
+F11R	patient sites	160995586	160995586	universe	False
+F11R	patient sites	160995589	160995589	C1	False
+F11R	patient sites	160995604	160995604	universe	False
+F11R	patient sites	160995608	160995608	universe	False
+F11R	patient sites	160995614	160995614	universe	False
+F11R	patient sites	160995617	160995617	universe	False
+F11R	patient sites	160995628	160995628	universe	False
+F11R	patient sites	160995630	160995630	universe	False
+F11R	patient sites	160995643	160995643	universe	False
+F11R	patient sites	160995644	160995644	universe	False
+F11R	patient sites	160995665	160995665	universe	False
+F11R	patient sites	160995666	160995666	universe	False
+F11R	patient sites	160995669	160995669	universe	False
+F11R	patient sites	160995670	160995670	universe	False
+F11R	patient sites	160995683	160995683	universe	False
+F11R	patient sites	160996509	160996509	S1	False
+F11R	patient sites	160996511	160996511	S1	False
+F11R	patient sites	160996554	160996554	S1	False
+F11R	patient sites	160996561	160996561	S1	False
+F11R	patient sites	160996562	160996562	S1	True
+F11R	patient sites	160996563	160996563	S1	False
+F11R	patient sites	160996583	160996583	universe	False
+F11R	patient sites	160996586	160996586	S1	False
+F11R	patient sites	160996594	160996594	universe	False
+F11R	patient sites	160996603	160996603	S1	False
+F11R	patient sites	160996618	160996618	universe	False
+F11R	patient sites	160996628	160996628	universe	False
+F11R	patient sites	160996644	160996644	S1	False
+F11R	patient sites	160996657	160996657	universe	False
+F11R	patient sites	160996666	160996666	S1	False
+F11R	patient sites	160996683	160996683	universe	False
+F11R	patient sites	160996942	160996942	S1	False
+F11R	patient sites	160998026	160998026	universe	False
+F11R	patient sites	160998027	160998027	universe	False
+F11R	patient sites	160998043	160998043	universe	False
+F11R	patient sites	160998045	160998045	universe	False
+F11R	patient sites	160998049	160998049	universe	False
+F11R	patient sites	160998053	160998053	universe	False
+F11R	patient sites	160998057	160998057	universe	False
+F11R	patient sites	160998058	160998058	universe	False
+F11R	patient sites	160998061	160998061	universe	False
+F11R	patient sites	160998063	160998063	universe	False
+F11R	patient sites	160998064	160998064	S1	False
+F11R	patient sites	160998065	160998065	universe	False
+F11R	patient sites	160998066	160998066	universe	False
+F11R	patient sites	160998067	160998067	universe	False
+F11R	patient sites	160998070	160998070	universe	False
+F11R	patient sites	160998095	160998095	universe	False
+F11R	patient sites	160998100	160998100	universe	False
+F11R	patient sites	160998101	160998101	universe	False
+F11R	patient sites	160998106	160998106	universe	False
+F11R	patient sites	160998109	160998109	universe	False
+F11R	patient sites	160998114	160998114	universe	False
+F11R	patient sites	160998128	160998128	universe	False
+F11R	patient sites	160998145	160998145	universe	False
+F11R	patient sites	160998146	160998146	C1	False
+F11R	patient sites	160998148	160998148	S1	False
+F11R	patient sites	160998162	160998162	universe	False
+F11R	RIP p150	160997950	160998454	rip150	False
+F11R	iCLIP CITS (HEK293)	160995410	160995410	iclip	False
+F11R	iCLIP CITS (HEK293)	160995555	160995555	iclip	False
+F11R	iCLIP CITS (HEK293)	160995666	160995666	iclip	False
+F11R	iCLIP CITS (HEK293)	160995983	160995983	iclip	False
+F11R	iCLIP CITS (HEK293)	160996325	160996325	iclip	False
+F11R	iCLIP CITS (HEK293)	160996720	160996720	iclip	False
+F11R	iCLIP CITS (HEK293)	160997322	160997322	iclip	False
+F11R	iCLIP CITS (HEK293)	160997547	160997547	iclip	False
+F11R	iCLIP CITS (HEK293)	160997678	160997678	iclip	False
+F11R	iCLIP CITS (HEK293)	160997921	160997921	iclip	False
+F11R	iCLIP CITS (HEK293)	160997966	160997966	iclip	False
+F11R	iCLIP CITS (HEK293)	160998010	160998010	iclip	False
+F11R	iCLIP CITS (HEK293)	160998191	160998191	iclip	False
+F11R	iCLIP CITS (HEK293)	160998333	160998333	iclip	False
+F11R	Almeric 2025	160998148	160998148	Table S3 site	False
+F11R	Almeric 2025	160995589	160995589	Table S3 site	False
+F11R	Almeric 2025	160996562	160996562	Table S3 site	False
+F11R	Almeric 2025	160996644	160996644	Table S3 site	False
+F11R	Almeric 2025	160996563	160996563	Table S3 site	False
+F11R	Almeric 2025	160995644	160995644	Table S3 site	False
+F11R	Almeric 2025	160996564	160996564	Table S3 site	False
+F11R	Almeric 2025	160995276	160996904	RT-PCR amplicon	False

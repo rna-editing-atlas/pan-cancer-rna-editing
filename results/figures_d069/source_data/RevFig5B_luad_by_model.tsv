@@ -1,0 +1,7 @@
+model	direction	replicated	testable
+Unadjusted	decrease	199	318
+Unadjusted	increase	66	174
+PR	decrease	196	318
+PR	increase	26	174
+PD	decrease	181	318
+PD	increase	17	174

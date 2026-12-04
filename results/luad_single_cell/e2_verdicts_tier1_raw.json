@@ -1,0 +1,78 @@
+{
+ "tag": "tier1",
+ "setting": "raw",
+ "excluded_patient_sites": 199,
+ "verdicts": {
+  "E2a_within_type|tumour:AT2": {
+   "patients": [
+    "AZ008",
+    "TH179",
+    "TH238"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "within-type loss not supported"
+  },
+  "E2a_within_type|tumour:endothelial": {
+   "patients": [
+    "AZ008",
+    "TH179",
+    "TH238"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "within-type loss not supported"
+  },
+  "E2a_within_type|tumour:fibroblast_stromal": {
+   "patients": [
+    "AZ008",
+    "TH179",
+    "TH238"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "within-type loss not supported"
+  },
+  "E2a_within_type|tumour:immune": {
+   "patients": [
+    "AZ008"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "cannot distinguish (fewer than 2 patients with >=20 shared sites)"
+  },
+  "E2a_within_type|tumour:other_nonmalignant_epithelial": {
+   "patients": [
+    "AZ008"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "cannot distinguish (fewer than 2 patients with >=20 shared sites)"
+  },
+  "E2a_within_type|tumour:smooth_muscle_pericyte": {
+   "patients": [
+    "AZ008"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "cannot distinguish (fewer than 2 patients with >=20 shared sites)"
+  },
+  "E2a_within_type|tumour:unassigned": {
+   "patients": [
+    "AZ008"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "cannot distinguish (fewer than 2 patients with >=20 shared sites)"
+  },
+  "E2b_malignant_vs_TAT_alveolar|tumour:malignant_epithelial": {
+   "patients": [
+    "TH179",
+    "TH238"
+   ],
+   "n_negative_ci": 0,
+   "n_positive_ci": 0,
+   "verdict": "within-type loss not supported"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+specification	testable_decreases	replicated_decreases	same_direction	replicated_increases	family_size	family
+reference: D-056 primary (>=20 reads, logit, t)	318	196	296	60	492	all testable LUAD candidates
+(a) >=50 reads in both samples	201	126	189	24	261	all testable LUAD candidates
+(b) paired regression on the site's own Δlog10 coverage	318	160	282	49	492	all testable LUAD candidates
+(c) excluding sites with tumour-normal measurability imbalance >=0.25	318	193	296	59	480	testable candidates with imbalance <0.25 (1008 of 1,058 sites)
+(d) Δ editing level instead of logit	318	201	294	69	492	all testable LUAD candidates
+(e) one-sided Wilcoxon signed-rank	318	192	280	55	492	all testable LUAD candidates
+(f) REDIportal-known sites only	318	194	296	58	485	testable REDIportal-known candidates (1039 sites)
+(g) Alu sites only	318	171	296	47	431	testable Alu candidates (923 sites)

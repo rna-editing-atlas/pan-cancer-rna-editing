@@ -1,0 +1,13 @@
+target	stage	count
+ADAR	TFs tested	1308
+ADAR	Discovery (TCGA, FDR < 0.05)	147
+ADAR	Replicated in both cohorts	31
+ADAR	Tier 1	1
+ADARB1	TFs tested	1308
+ADARB1	Discovery (TCGA, FDR < 0.05)	13
+ADARB1	Replicated in both cohorts	0
+ADARB1	Tier 1	0
+ADARB2	TFs tested	1308
+ADARB2	Discovery (TCGA, FDR < 0.05)	1
+ADARB2	Replicated in both cohorts	0
+ADARB2	Tier 1	0

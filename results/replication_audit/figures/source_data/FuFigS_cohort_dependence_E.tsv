@@ -1,0 +1,25 @@
+set	unit	sites	units	units_with_gt1_site	max_sites_per_unit	strict_lead_testable	strict_lead_replicated	units_with_testable_site	lead_among_testable_replicated	lead_among_testable_same_direction	units_any_site_replicated	site_level_testable	site_level_replicated
+C1 pan-cancer candidates (pooled validation)	locus (1 kb)	2656	677	367	84	478	263	502	271	438	330	2140	1228
+C1 pan-cancer candidates (pooled validation)	gene	2656	522	328	91	364	200	396	210	346	267	2140	1228
+C1 increases	locus (1 kb)	2573	637	352	84	448	252	473	259	417	316	2075	1203
+C1 increases	gene	2573	494	315	91	346	195	378	204	333	258	2075	1203
+C1 decreases	locus (1 kb)	83	61	11	5	44	16	44	16	33	17	65	25
+C1 decreases	gene	83	51	13	12	35	13	37	13	29	14	65	25
+C1 pan-cancer candidates, validation without HNSC	locus (1 kb)	2656	677	367	84	336	88	379	95	285	156	1642	324
+C1 pan-cancer candidates, validation without HNSC	gene	2656	522	328	91	269	75	320	84	240	144	1642	324
+C2 HNSC increases (same-cancer validation)	locus (1 kb)	2795	885	444	69	566	415	612	445	588	471	2022	1588
+C2 HNSC increases (same-cancer validation)	gene	2795	584	350	70	360	267	408	299	393	327	2022	1588
+C2 HNSC decreases (same-cancer validation)	locus (1 kb)	113	65	19	7	49	18	50	18	42	21	87	34
+C2 HNSC decreases (same-cancer validation)	gene	113	57	18	12	41	16	42	16	35	18	87	34
+C2 KIRC increases (same-cancer validation)	locus (1 kb)	2	1	1	2	1	1	1	1	1	1	2	2
+C2 KIRC increases (same-cancer validation)	gene	2	1	1	2	1	1	1	1	1	1	2	2
+C2 KIRC decreases (same-cancer validation)	locus (1 kb)	14	7	2	7	6	3	6	3	6	4	13	6
+C2 KIRC decreases (same-cancer validation)	gene	14	7	2	7	6	3	6	3	6	4	13	6
+C2 LIHC increases (same-cancer validation)	locus (1 kb)	103	65	24	7	47	19	47	19	41	21	79	29
+C2 LIHC increases (same-cancer validation)	gene	103	59	22	7	41	13	42	14	36	17	79	29
+C2 LIHC decreases (same-cancer validation)	locus (1 kb)	54	25	9	13	20	8	21	9	21	11	46	26
+C2 LIHC decreases (same-cancer validation)	gene	54	23	8	13	18	7	19	8	19	10	46	26
+C2 LUAD increases (same-cancer validation)	locus (1 kb)	467	220	86	15	78	27	88	28	75	34	174	60
+C2 LUAD increases (same-cancer validation)	gene	467	195	87	18	71	26	83	27	71	31	174	60
+C2 LUAD decreases (same-cancer validation)	locus (1 kb)	591	234	108	19	116	76	134	86	125	93	318	196
+C2 LUAD decreases (same-cancer validation)	gene	591	198	100	20	100	69	117	78	111	83	318	196

@@ -1,0 +1,414 @@
+{
+ "script": "f02",
+ "started": "2026-11-22 16:41:20",
+ "cohorts": {
+  "V1": {
+   "cohort": "GSE40419",
+   "tumours": 57,
+   "pairs": 57,
+   "K_expression_PCs": 5,
+   "expressed_genes": 15238
+  },
+  "V2": {
+   "cohort": "GSE87340",
+   "tumours": 27,
+   "pairs": 27,
+   "K_expression_PCs": 3,
+   "expressed_genes": 14907
+  }
+ },
+ "summary": {
+  "ADAR": {
+   "discovery_candidates": 147,
+   "same_sign_both": 74,
+   "replicated": 31
+  },
+  "ADARB1": {
+   "discovery_candidates": 13,
+   "same_sign_both": 8,
+   "replicated": 0
+  },
+  "ADARB2": {
+   "discovery_candidates": 1,
+   "same_sign_both": 0,
+   "replicated": 0
+  }
+ },
+ "replicated_ADAR": [
+  {
+   "tf": "ZNF687",
+   "disc_beta": 0.6411,
+   "beta_V1": 0.6946,
+   "beta_V2": 0.6203,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.8718,
+   "beta_paired_V2": 0.693
+  },
+  {
+   "tf": "SETDB1",
+   "disc_beta": 0.4544,
+   "beta_V1": 0.7356,
+   "beta_V2": 0.5073,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.7997,
+   "beta_paired_V2": 0.7522
+  },
+  {
+   "tf": "ASH1L",
+   "disc_beta": 0.7831,
+   "beta_V1": 0.7812,
+   "beta_V2": 0.6112,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.5945,
+   "beta_paired_V2": 0.5424
+  },
+  {
+   "tf": "GATAD2B",
+   "disc_beta": 0.6213,
+   "beta_V1": 0.6406,
+   "beta_V2": 0.4977,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.7147,
+   "beta_paired_V2": 0.6211
+  },
+  {
+   "tf": "ZBTB7B",
+   "disc_beta": 0.4863,
+   "beta_V1": 0.5084,
+   "beta_V2": 0.5494,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.3526,
+   "beta_paired_V2": 0.3906
+  },
+  {
+   "tf": "ATF6",
+   "disc_beta": 0.3395,
+   "beta_V1": 0.6836,
+   "beta_V2": 0.4392,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.6434,
+   "beta_paired_V2": 0.5788
+  },
+  {
+   "tf": "MEF2D",
+   "disc_beta": 0.4242,
+   "beta_V1": 0.4339,
+   "beta_V2": 0.4138,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.2432,
+   "beta_paired_V2": 0.2316
+  },
+  {
+   "tf": "USF1",
+   "disc_beta": 0.4908,
+   "beta_V1": 0.5235,
+   "beta_V2": 0.5272,
+   "meta_q_candidates": 0.0,
+   "beta_paired_V1": 0.2286,
+   "beta_paired_V2": 0.5573
+  },
+  {
+   "tf": "ZNF669",
+   "disc_beta": 0.1399,
+   "beta_V1": 0.3431,
+   "beta_V2": 0.5488,
+   "meta_q_candidates": 0.0003,
+   "beta_paired_V1": 0.5433,
+   "beta_paired_V2": 0.3746
+  },
+  {
+   "tf": "BATF2",
+   "disc_beta": 0.3541,
+   "beta_V1": 0.1697,
+   "beta_V2": 0.5533,
+   "meta_q_candidates": 0.0005,
+   "beta_paired_V1": 0.0525,
+   "beta_paired_V2": 0.6703
+  },
+  {
+   "tf": "ARNT",
+   "disc_beta": 0.3525,
+   "beta_V1": 0.4951,
+   "beta_V2": 0.4544,
+   "meta_q_candidates": 0.0005,
+   "beta_paired_V1": 0.5881,
+   "beta_paired_V2": 0.3755
+  },
+  {
+   "tf": "POGK",
+   "disc_beta": 0.3164,
+   "beta_V1": 0.5966,
+   "beta_V2": 0.518,
+   "meta_q_candidates": 0.0006,
+   "beta_paired_V1": 0.77,
+   "beta_paired_V2": 0.4558
+  },
+  {
+   "tf": "SP110",
+   "disc_beta": 0.3905,
+   "beta_V1": 0.2267,
+   "beta_V2": 0.791,
+   "meta_q_candidates": 0.0013,
+   "beta_paired_V1": 0.1199,
+   "beta_paired_V2": 0.6889
+  },
+  {
+   "tf": "RFX5",
+   "disc_beta": 0.2398,
+   "beta_V1": 0.3226,
+   "beta_V2": 0.3429,
+   "meta_q_candidates": 0.0013,
+   "beta_paired_V1": 0.5115,
+   "beta_paired_V2": 0.398
+  },
+  {
+   "tf": "KDM5B",
+   "disc_beta": 0.3012,
+   "beta_V1": 0.4194,
+   "beta_V2": 0.7721,
+   "meta_q_candidates": 0.0016,
+   "beta_paired_V1": 0.5233,
+   "beta_paired_V2": 0.6536
+  },
+  {
+   "tf": "AHCTF1",
+   "disc_beta": 0.1969,
+   "beta_V1": 0.3576,
+   "beta_V2": 0.5305,
+   "meta_q_candidates": 0.0016,
+   "beta_paired_V1": 0.1752,
+   "beta_paired_V2": 0.6511
+  },
+  {
+   "tf": "GMEB1",
+   "disc_beta": 0.1517,
+   "beta_V1": 0.4126,
+   "beta_V2": 0.1468,
+   "meta_q_candidates": 0.0028,
+   "beta_paired_V1": 0.4698,
+   "beta_paired_V2": 0.0663
+  },
+  {
+   "tf": "ETV3",
+   "disc_beta": 0.3244,
+   "beta_V1": 0.3399,
+   "beta_V2": 0.5325,
+   "meta_q_candidates": 0.0051,
+   "beta_paired_V1": 0.3471,
+   "beta_paired_V2": 0.3421
+  },
+  {
+   "tf": "ZNF672",
+   "disc_beta": 0.1908,
+   "beta_V1": 0.2691,
+   "beta_V2": 0.4116,
+   "meta_q_candidates": 0.0073,
+   "beta_paired_V1": 0.296,
+   "beta_paired_V2": 0.2668
+  },
+  {
+   "tf": "ZBTB37",
+   "disc_beta": 0.22,
+   "beta_V1": 0.097,
+   "beta_V2": 0.4777,
+   "meta_q_candidates": 0.0078,
+   "beta_paired_V1": 0.306,
+   "beta_paired_V2": 0.4597
+  },
+  {
+   "tf": "ZNF37A",
+   "disc_beta": 0.1737,
+   "beta_V1": 0.1754,
+   "beta_V2": 0.5727,
+   "meta_q_candidates": 0.0107,
+   "beta_paired_V1": 0.1441,
+   "beta_paired_V2": 0.3187
+  },
+  {
+   "tf": "STAT1",
+   "disc_beta": 0.4707,
+   "beta_V1": 0.398,
+   "beta_V2": 0.5816,
+   "meta_q_candidates": 0.0119,
+   "beta_paired_V1": 0.5391,
+   "beta_paired_V2": 0.5627
+  },
+  {
+   "tf": "GLMP",
+   "disc_beta": 0.2719,
+   "beta_V1": 0.2751,
+   "beta_V2": 0.4708,
+   "meta_q_candidates": 0.0119,
+   "beta_paired_V1": 0.388,
+   "beta_paired_V2": 0.587
+  },
+  {
+   "tf": "FOXP1",
+   "disc_beta": 0.1508,
+   "beta_V1": 0.0898,
+   "beta_V2": 0.4407,
+   "meta_q_candidates": 0.0173,
+   "beta_paired_V1": -0.2093,
+   "beta_paired_V2": 0.5264
+  },
+  {
+   "tf": "CREB3L4",
+   "disc_beta": 0.2741,
+   "beta_V1": 0.2059,
+   "beta_V2": 0.4062,
+   "meta_q_candidates": 0.0218,
+   "beta_paired_V1": 0.2353,
+   "beta_paired_V2": 0.2952
+  },
+  {
+   "tf": "ZNF618",
+   "disc_beta": 0.1926,
+   "beta_V1": 0.3126,
+   "beta_V2": 0.2861,
+   "meta_q_candidates": 0.0239,
+   "beta_paired_V1": 0.2575,
+   "beta_paired_V2": 0.3153
+  },
+  {
+   "tf": "NFX1",
+   "disc_beta": 0.1246,
+   "beta_V1": 0.1997,
+   "beta_V2": 0.4124,
+   "meta_q_candidates": 0.0287,
+   "beta_paired_V1": 0.1185,
+   "beta_paired_V2": 0.2494
+  },
+  {
+   "tf": "ZNF214",
+   "disc_beta": 0.1403,
+   "beta_V1": 0.1914,
+   "beta_V2": 0.4294,
+   "meta_q_candidates": 0.0294,
+   "beta_paired_V1": 0.2585,
+   "beta_paired_V2": 0.1979
+  },
+  {
+   "tf": "SP100",
+   "disc_beta": 0.3473,
+   "beta_V1": 0.3067,
+   "beta_V2": 0.6823,
+   "meta_q_candidates": 0.0297,
+   "beta_paired_V1": -0.0364,
+   "beta_paired_V2": 0.4786
+  },
+  {
+   "tf": "RORC",
+   "disc_beta": 0.238,
+   "beta_V1": 0.1792,
+   "beta_V2": 0.5456,
+   "meta_q_candidates": 0.0375,
+   "beta_paired_V1": 0.0243,
+   "beta_paired_V2": 0.4003
+  },
+  {
+   "tf": "ZSCAN26",
+   "disc_beta": 0.172,
+   "beta_V1": 0.2344,
+   "beta_V2": 0.4032,
+   "meta_q_candidates": 0.0375,
+   "beta_paired_V1": 0.1199,
+   "beta_paired_V2": 0.2374
+  }
+ ],
+ "replicated_ADARB1": [],
+ "replicated_ADARB2": [],
+ "IFN_set_ADAR": [
+  {
+   "tf": "IRF1",
+   "disc_beta": 0.2841,
+   "disc_fdr": 0.0,
+   "beta_K0": 0.184,
+   "fdr_K0": 0.0155,
+   "beta_V1": 0.2933,
+   "p_V1": 0.1582,
+   "beta_V2": -0.2476,
+   "p_V2": 0.4163,
+   "meta_p": 0.477,
+   "replicated": false
+  },
+  {
+   "tf": "IRF2",
+   "disc_beta": 0.1292,
+   "disc_fdr": 0.1024,
+   "beta_K0": 0.2129,
+   "fdr_K0": 0.0004,
+   "beta_V1": -0.1066,
+   "p_V1": 0.5592,
+   "beta_V2": 0.3684,
+   "p_V2": 0.052,
+   "meta_p": 0.2814,
+   "replicated": false
+  },
+  {
+   "tf": "IRF3",
+   "disc_beta": 0.0445,
+   "disc_fdr": 0.642,
+   "beta_K0": -0.0313,
+   "fdr_K0": 0.5869,
+   "beta_V1": 0.0898,
+   "p_V1": 0.6196,
+   "beta_V2": -0.0087,
+   "p_V2": 0.9755,
+   "meta_p": 0.686,
+   "replicated": false
+  },
+  {
+   "tf": "IRF7",
+   "disc_beta": 0.1892,
+   "disc_fdr": 0.0008,
+   "beta_K0": 0.135,
+   "fdr_K0": 0.0179,
+   "beta_V1": 0.2976,
+   "p_V1": 0.0766,
+   "beta_V2": 0.2267,
+   "p_V2": 0.3476,
+   "meta_p": 0.0416,
+   "replicated": false
+  },
+  {
+   "tf": "IRF9",
+   "disc_beta": 0.3521,
+   "disc_fdr": 0.0002,
+   "beta_K0": 0.1758,
+   "fdr_K0": 0.0005,
+   "beta_V1": 0.1738,
+   "p_V1": 0.2755,
+   "beta_V2": 0.1854,
+   "p_V2": 0.6041,
+   "meta_p": 0.2214,
+   "replicated": false
+  },
+  {
+   "tf": "STAT1",
+   "disc_beta": 0.4707,
+   "disc_fdr": 0.0,
+   "beta_K0": 0.6801,
+   "fdr_K0": 0.0,
+   "beta_V1": 0.398,
+   "p_V1": 0.0332,
+   "beta_V2": 0.5816,
+   "p_V2": 0.0355,
+   "meta_p": 0.0019,
+   "replicated": true
+  },
+  {
+   "tf": "STAT2",
+   "disc_beta": 0.257,
+   "disc_fdr": 0.0,
+   "beta_K0": 0.4307,
+   "fdr_K0": 0.0,
+   "beta_V1": 0.1044,
+   "p_V1": 0.4475,
+   "beta_V2": -0.0931,
+   "p_V2": 0.767,
+   "meta_p": 0.562,
+   "replicated": false
+  }
+ ],
+ "finished": "2026-11-22 16:41:34"
+}

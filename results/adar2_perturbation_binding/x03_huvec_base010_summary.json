@@ -1,0 +1,26 @@
+{
+ "cohort": "huvec",
+ "mode": "stranded",
+ "baseline": "allarms",
+ "min_cov": 10,
+ "min_reps": 2,
+ "min_baseline": 0.1,
+ "d0": 2.2231935320721496,
+ "s02": 0.06565705190744991,
+ "excluded_libraries": [],
+ "n_sites": 18948,
+ "S_dec": {
+  "total": 591,
+  "quantified": 560,
+  "A2_testable": 188,
+  "A2_informative": 7,
+  "informative_flag_free": 2
+ },
+ "class_counts": {
+  "untestable_coverage": 372,
+  "low_baseline": 181,
+  "not_quantified": 31,
+  "technical_flag": 5,
+  "no_response_detected": 2
+ }
+}

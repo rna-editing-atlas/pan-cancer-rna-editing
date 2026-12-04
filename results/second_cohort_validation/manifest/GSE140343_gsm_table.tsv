@@ -1,0 +1,101 @@
+gsm	title	source	char
+GSM4159498	RNA-seq_LADC17	LUAD	tissue: Lung|age: 73
+GSM4159499	RNA-seq_LADC18	LUAD	tissue: Lung|age: 55
+GSM4159500	RNA-seq_LADC19	LUAD	tissue: Lung|age: 56
+GSM4159501	RNA-seq_LADC20	LUAD	tissue: Lung|age: 57
+GSM4159502	RNA-seq_LADC22	LUAD	tissue: Lung|age: 42
+GSM4159503	RNA-seq_LADC23	LUAD	tissue: Lung|age: 54
+GSM4159504	RNA-seq_LADC24	LUAD	tissue: Lung|age: 73
+GSM4159505	RNA-seq_LADC25	LUAD	tissue: Lung|age: 61
+GSM4159506	RNA-seq_LADC26	LUAD	tissue: Lung|age: 64
+GSM4159507	RNA-seq_LADC27	LUAD	tissue: Lung|age: 31
+GSM4159508	RNA-seq_LADC28	LUAD	tissue: Lung|age: 61
+GSM4159509	RNA-seq_LADC29	LUAD	tissue: Lung|age: 73
+GSM4159510	RNA-seq_LADC30	LUAD	tissue: Lung|age: 67
+GSM4159511	RNA-seq_LADC33	LUAD	tissue: Lung|age: 52
+GSM4159512	RNA-seq_LADC34	LUAD	tissue: Lung|age: 62
+GSM4159513	RNA-seq_LADC35	LUAD	tissue: Lung|age: 43
+GSM4159514	RNA-seq_LADC37	LUAD	tissue: Lung|age: 68
+GSM4159515	RNA-seq_LADC38	LUAD	tissue: Lung|age: 65
+GSM4159516	RNA-seq_LADC39	LUAD	tissue: Lung|age: 48
+GSM4159517	RNA-seq_LADC40	LUAD	tissue: Lung|age: 60
+GSM4159518	RNA-seq_LADC41	LUAD	tissue: Lung|age: 74
+GSM4159519	RNA-seq_LADC42	LUAD	tissue: Lung|age: 55
+GSM4159520	RNA-seq_LADC43	LUAD	tissue: Lung|age: 55
+GSM4159521	RNA-seq_LADC44	LUAD	tissue: Lung|age: 51
+GSM4159522	RNA-seq_LADC45	LUAD	tissue: Lung|age: 26
+GSM4159523	RNA-seq_LADC46	LUAD	tissue: Lung|age: 60
+GSM4159524	RNA-seq_LADC47	LUAD	tissue: Lung|age: 50
+GSM4159525	RNA-seq_LADC48	LUAD	tissue: Lung|age: 63
+GSM4159526	RNA-seq_LADC49	LUAD	tissue: Lung|age: 36
+GSM4159527	RNA-seq_LADC50	LUAD	tissue: Lung|age: 46
+GSM4159528	RNA-seq_LADC51	LUAD	tissue: Lung|age: 63
+GSM4159529	RNA-seq_LADC52	LUAD	tissue: Lung|age: 67
+GSM4159530	RNA-seq_LADC53	LUAD	tissue: Lung|age: 66
+GSM4159531	RNA-seq_LADC54	LUAD	tissue: Lung|age: 67
+GSM4159532	RNA-seq_LADC55	LUAD	tissue: Lung|age: 45
+GSM4159533	RNA-seq_LADC56	LUAD	tissue: Lung|age: 59
+GSM4159534	RNA-seq_LADC57	LUAD	tissue: Lung|age: 61
+GSM4159535	RNA-seq_LADC58	LUAD	tissue: Lung|age: 63
+GSM4159536	RNA-seq_LADC60	LUAD	tissue: Lung|age: 72
+GSM4159537	RNA-seq_LADC61	LUAD	tissue: Lung|age: 52
+GSM4159538	RNA-seq_LADC63	LUAD	tissue: Lung|age: 74
+GSM4159539	RNA-seq_LADC66	LUAD	tissue: Lung|age: 61
+GSM4159540	RNA-seq_LADC67	LUAD	tissue: Lung|age: 50
+GSM4159541	RNA-seq_LADC68	LUAD	tissue: Lung|age: 59
+GSM4159542	RNA-seq_LADC71	LUAD	tissue: Lung|age: 73
+GSM4159543	RNA-seq_LADC72	LUAD	tissue: Lung|age: 69
+GSM4159544	RNA-seq_LADC73	LUAD	tissue: Lung|age: 55
+GSM4159545	RNA-seq_LADC74	LUAD	tissue: Lung|age: 44
+GSM4159546	RNA-seq_LADC89	LUAD	tissue: Lung|age: 52
+GSM4159547	RNA-seq_LADC90	LUAD	tissue: Lung|age: 76
+GSM4159548	RNA-seq_LADC91	LUAD	tissue: Lung|age: 51
+GSM4423295	RNA-seq_normal_lung17	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 73
+GSM4423296	RNA-seq_normal_lung18	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 55
+GSM4423297	RNA-seq_normal_lung19	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 56
+GSM4423298	RNA-seq_normal_lung20	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 57
+GSM4423299	RNA-seq_normal_lung22	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 42
+GSM4423300	RNA-seq_normal_lung23	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 54
+GSM4423301	RNA-seq_normal_lung24	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 73
+GSM4423302	RNA-seq_normal_lung25	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 61
+GSM4423303	RNA-seq_normal_lung26	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 64
+GSM4423304	RNA-seq_normal_lung27	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 31
+GSM4423305	RNA-seq_normal_lung28	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 61
+GSM4423306	RNA-seq_normal_lung29	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 73
+GSM4423307	RNA-seq_normal_lung30	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 67
+GSM4423308	RNA-seq_normal_lung33	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 52
+GSM4423309	RNA-seq_normal_lung34	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 62
+GSM4423310	RNA-seq_normal_lung35	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 43
+GSM4423311	RNA-seq_normal_lung37	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 68
+GSM4423312	RNA-seq_normal_lung38	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 65
+GSM4423313	RNA-seq_normal_lung39	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 48
+GSM4423314	RNA-seq_normal_lung40	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 60
+GSM4423315	RNA-seq_normal_lung41	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 74
+GSM4423316	RNA-seq_normal_lung42	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 55
+GSM4423317	RNA-seq_normal_lung44	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 51
+GSM4423318	RNA-seq_normal_lung45	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 26
+GSM4423319	RNA-seq_normal_lung46	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 60
+GSM4423320	RNA-seq_normal_lung47	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 50
+GSM4423321	RNA-seq_normal_lung48	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 63
+GSM4423322	RNA-seq_normal_lung49	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 36
+GSM4423323	RNA-seq_normal_lung50	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 46
+GSM4423324	RNA-seq_normal_lung51	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 63
+GSM4423325	RNA-seq_normal_lung52	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 67
+GSM4423326	RNA-seq_normal_lung53	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 66
+GSM4423327	RNA-seq_normal_lung54	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 67
+GSM4423328	RNA-seq_normal_lung55	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 45
+GSM4423329	RNA-seq_normal_lung56	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 59
+GSM4423330	RNA-seq_normal_lung57	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 61
+GSM4423332	RNA-seq_normal_lung60	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 72
+GSM4423333	RNA-seq_normal_lung61	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 52
+GSM4423334	RNA-seq_normal_lung63	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 74
+GSM4423335	RNA-seq_normal_lung66	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 61
+GSM4423336	RNA-seq_normal_lung67	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 50
+GSM4423337	RNA-seq_normal_lung68	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 59
+GSM4423338	RNA-seq_normal_lung71	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 73
+GSM4423339	RNA-seq_normal_lung72	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 69
+GSM4423340	RNA-seq_normal_lung73	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 55
+GSM4423341	RNA-seq_normal_lung74	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 44
+GSM4423342	RNA-seq_normal_lung89	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 52
+GSM4423343	RNA-seq_normal_lung90	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 76
+GSM4423344	RNA-seq_normal_lung91	Clinical normal lung tissue	tissue: Lung|disease state: normal tissue|age: 51

@@ -1,0 +1,9 @@
+sample_id	patient_id	cohort	cancer_type	tumor_normal	runs	layout	read_length	library_claimed	role
+GSE115127_HeLa_WT_R1	GSE115127_HeLa	GSE115127	CELL_LINE_CERVIX	control_wt	SRR7239121	SE	101	TruSeq Stranded Total (read1 only: SRA mate pairing broken)	ADAR1 WT (mock) positive control
+GSE115127_HeLa_ADAR1KO_R1	GSE115127_HeLa	GSE115127	CELL_LINE_CERVIX	control_adar1ko	SRR7239129	SE	101	TruSeq Stranded Total (read1 only)	ADAR1-KO (mock) negative control
+GSE99249_HEK_WT_mock1	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_wt	SRR5564274	PE	151	TruSeq Stranded Total	ADAR1 WT mock rep1
+GSE99249_HEK_WT_mock2	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_wt	SRR5564275	PE	151	TruSeq Stranded Total	ADAR1 WT mock rep2
+GSE99249_HEK_WT_mock3	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_wt	SRR5564276	PE	151	TruSeq Stranded Total	ADAR1 WT mock rep3
+GSE99249_HEK_ADAR1KO_mock1	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_adar1ko	SRR5564268	PE	151	TruSeq Stranded Total	ADAR1-KO mock rep1
+GSE99249_HEK_ADAR1KO_mock2	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_adar1ko	SRR5564272	PE	151	TruSeq Stranded Total	ADAR1-KO mock rep2
+GSE99249_HEK_ADAR1KO_mock3	GSE99249_HEK293T	GSE99249	CELL_LINE_HEK293T	control_adar1ko	SRR5564273	PE	151	TruSeq Stranded Total	ADAR1-KO mock rep3

@@ -1,0 +1,60 @@
+                                 0         1
+class                     decrease  increase
+sites                           83      2573
+testable                        65      2075
+replicated                      27      1215
+replication_rate             0.415     0.586
+opposite_rate                0.231     0.101
+median_assoc_rho_dADAR1     -0.019     0.203
+median_assoc_rho_dADARB1     0.135     -0.03
+median_assoc_rho_dAEI        0.097     0.233
+median_assoc_rho_dIMM       -0.002     0.035
+median_assoc_rho_dSTRO       0.091     0.013
+median_M1_retention          0.699     0.288
+median_PD1_retention         1.013     0.435
+median_M5_retention          0.544     0.245
+median_PD5_retention         0.926     0.401
+median_PD1_se_ratio          1.472     1.402
+median_disc_dfrac_pooled    -0.023     0.027
+M1_retained_fdr                  8        18
+PD1_retained_fdr                 7        28
+PD5_retained_fdr                 2         8
+MWU increase vs decrease assoc_rho_dADAR1: P = 5.88e-30
+MWU increase vs decrease assoc_rho_dADARB1: P = 7.95e-21
+MWU increase vs decrease PD1_retention: P = 5.30e-32
+Spearman(assoc ΔADAR1, PD1 retention) over C1: SignificanceResult(statistic=np.float64(-0.639676797555935), pvalue=np.float64(1.2546978542969442e-305))
+Spearman(assoc ΔAEI, M1 retention) over C1: SignificanceResult(statistic=np.float64(-0.38344779640368276), pvalue=np.float64(8.97220710243686e-94))
+   set cancer  pairs  median_dADAR1  wilcoxon_p_dADAR1  median_dADARB1  wilcoxon_p_dADARB1  median_dAEI  wilcoxon_p_dAEI
+ gate3   BRCA     14         0.6563             0.0009          0.2942              0.4631       0.3384           0.1937
+ gate3   HNSC     58         0.6217             0.0000         -0.1300              0.5959       0.1569           0.0001
+ gate3   KIRC     11         0.5052             0.0010          0.6239              0.0098       0.0627           0.3652
+ gate3   LIHC     50         1.2557             0.0000          0.0052              0.5527       0.1059           0.0006
+ gate3   LUAD     58         0.2960             0.0000         -1.6287              0.0000       0.1046           0.0026
+ gate3   STAD     59         0.5754             0.0000          0.1973              0.0057       0.1275           0.0000
+ gate3   THCA     55         0.0517             0.9066          0.3422              0.0042       0.1041           0.0000
+gate3b   HNSC     49         0.6095             0.0000          0.1860              0.2469       0.2054           0.0000
+gate3b   KIRC     10         0.5775             0.0020          0.0461              0.3223       0.1324           0.1934
+gate3b   LIHC     21         1.2727             0.0000          0.7365              0.0019       0.2603           0.0014
+gate3b   LUAD     27         0.2672             0.0007         -1.5210              0.0000       0.0715           0.0082
+cancer direction  sites  testable  replicated  replication_rate  technical_concern  shortlist_C  median_rho_dADAR1  median_rho_dADARB1  median_rho_dAEI  median_dfrac  frac_nonAlu  frac_CDS  recoding
+  BRCA  decrease      1         0           0               NaN                  0            0              0.029               0.204           -0.534        -0.052        0.000     0.000         0
+  BRCA  increase      1         0           0               NaN                  0            0              0.130              -0.376           -0.336         0.048        0.000     0.000         0
+  HNSC  decrease    113        87          36             0.414                  2            5              0.013               0.194            0.270        -0.023        0.150     0.035         1
+  HNSC  increase   2795      2022        1613             0.798                223          698              0.256               0.021            0.237         0.044        0.162     0.009         4
+  KIRC  decrease     14        13           9             0.692                  2            8              0.218              -0.153            0.395        -0.096        0.000     0.000         0
+  KIRC  increase      2         2           2             1.000                  1            1              0.068               0.255            0.291         0.097        0.000     0.000         0
+  LIHC  decrease     54        46          30             0.652                 14           13              0.110              -0.043            0.306        -0.063        0.093     0.056         1
+  LIHC  increase    103        79          33             0.418                 22           12              0.195              -0.069            0.218         0.059        0.214     0.087         4
+  LUAD  decrease    591       318         199             0.626                 17           67              0.037               0.198            0.126        -0.033        0.110     0.034         4
+  LUAD  increase    467       174          66             0.379                 93           27              0.187              -0.098            0.288         0.050        0.150     0.024         2
+  STAD  decrease     25         0           0               NaN                  1            0             -0.006              -0.028            0.049        -0.019        0.400     0.000         0
+  STAD  increase    755         0           0               NaN                 89            0              0.233              -0.028            0.192         0.031        0.110     0.021         4
+  THCA  decrease      6         0           0               NaN                  1            0             -0.069              -0.088            0.004        -0.033        0.000     0.167         0
+  THCA  increase    170         0           0               NaN                 38            0              0.139              -0.026            0.324         0.060        0.071     0.029         1
+shortlist_A sites 270 median Δlog2CPM host 0.172 | host down (median<0): 41 | editing-fraction up but proxy down: 9
+shortlist_C sites 831 median Δlog2CPM host 0.12 | host down (median<0): 294 | editing-fraction up but proxy down: 113
+Sensitivity: genotype flag waived for HEK ADAR1-dependent sites with r<0.9 -> 336 sites (vs 270 pre-specified)
+Shortlist A: LOCO max P < 0.05: 184 / 270 ; I2 >= 50%: 124 ; median k: 4.0 ; cancers with nominal opposite sign >0: 0
+Shortlist A HEK KO: {'not_covered': 149, 'ADAR1_dependent': 97, 'unedited_in_WT': 23, 'persistent_in_KO': 1}
+Shortlist A region: {'UTR3': 168, 'intron': 75, 'exon_nc': 21, 'CDS': 6} repeat: {'Alu': 192, 'repetitive_nonAlu': 51, 'nonrepetitive': 27}
+Shortlist A genes (distinct): 126

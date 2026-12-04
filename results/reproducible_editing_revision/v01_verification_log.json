@@ -1,0 +1,348 @@
+{
+ "A.C1_sites": 2656,
+ "A.C1_testable": 2140,
+ "A.C1_not_testable": 516,
+ "A.class_counts": {
+  "fdr": 820,
+  "direction": 581,
+  "not_testable": 516,
+  "strong": 422,
+  "opposite": 225,
+  "nominal": 92
+ },
+ "A.replicated_strong_plus_fdr": 1242,
+ "A.strong_all_pooledFDR<0.05": true,
+ "A.strong_min_cohorts_nominal": 2,
+ "A.testable_by_n_cohorts": {
+  "1": 773,
+  "2": 533,
+  "3": 465,
+  "4": 369
+ },
+ "A.cohort_HNSC_testable": 1702,
+ "A.cohort_HNSC_fdr05_same_dir": 1225,
+ "A.cohort_KIRC_testable": 622,
+ "A.cohort_KIRC_fdr05_same_dir": 20,
+ "A.cohort_LIHC_testable": 1038,
+ "A.cohort_LIHC_fdr05_same_dir": 8,
+ "A.cohort_LUAD_testable": 1348,
+ "A.cohort_LUAD_fdr05_same_dir": 199,
+ "A.sites_cohortFDR_ge1": 1288,
+ "A.sites_cohortFDR_ge2": 153,
+ "A.strong_with_ge2_cohortFDR": 152,
+ "A.random_effects_pooled_fdr05": 809,
+ "A.validation_only_tested": 7161,
+ "A.validation_only_fdr05": 442,
+ "A.442_in_C1": 224,
+ "A.442_in_C1_replicated": 224,
+ "A.442_same_sign_as_discovery_among_C1": 224,
+ "A.replicated_not_in_442": 1018,
+ "A.frozen_set_verdicts": [
+  {
+   "set": "C_cis",
+   "test": "V3_normal",
+   "testable": 13,
+   "same_sign": 11,
+   "sign_agreement": 0.846,
+   "binomial_p": 0.01123046875
+  },
+  {
+   "set": "C_cis",
+   "test": "V3_tumor",
+   "testable": 25,
+   "same_sign": 23,
+   "sign_agreement": 0.92,
+   "binomial_p": 9.715557098388672e-06
+  },
+  {
+   "set": "C_cis_all",
+   "test": "V3_normal",
+   "testable": 84,
+   "same_sign": 69,
+   "sign_agreement": 0.821,
+   "binomial_p": 9.69096202580988e-10
+  },
+  {
+   "set": "C_cis_all",
+   "test": "V3_tumor",
+   "testable": 149,
+   "same_sign": 115,
+   "sign_agreement": 0.772,
+   "binomial_p": 8.689542166618396e-12
+  },
+  {
+   "set": "H_provisional",
+   "test": "V4_hub",
+   "testable": 11,
+   "same_sign": 0,
+   "sign_agreement": 0.0,
+   "binomial_p": 1.0
+  },
+  {
+   "set": "R_c",
+   "test": "V5_rewiring",
+   "testable": 43,
+   "same_sign": 34,
+   "sign_agreement": 0.791,
+   "binomial_p": 8.507758730047499e-05
+  },
+  {
+   "set": "S_TN",
+   "test": "V2_adjusted",
+   "testable": 84,
+   "same_sign": 67,
+   "sign_agreement": 0.798,
+   "binomial_p": 1.747946757398651e-08
+  },
+  {
+   "set": "S_TN",
+   "test": "V2_unadjusted",
+   "testable": 84,
+   "same_sign": 56,
+   "sign_agreement": 0.667,
+   "binomial_p": 0.0014926615922236
+  },
+  {
+   "set": "S_TN_u",
+   "test": "V2_adjusted",
+   "testable": 4533,
+   "same_sign": 2380,
+   "sign_agreement": 0.525,
+   "binomial_p": 0.0003934561161838
+  },
+  {
+   "set": "S_TN_u",
+   "test": "V2_unadjusted",
+   "testable": 4533,
+   "same_sign": 3515,
+   "sign_agreement": 0.775,
+   "binomial_p": 2.057393e-318
+  }
+ ],
+ "B.shortlistA_sites": 270,
+ "B.shortlistA_loci_1kb": 143,
+ "B.shortlistA_genes": 126,
+ "B.eligible_sites": 82,
+ "B.eligible_loci": 57,
+ "B.representative_sites": {
+  "chr1:160996562:-:T>C": "F11R (3'UTR Alu)",
+  "chr10:100361844:+:A>G": "SCD (3'UTR non-Alu)",
+  "chr15:41299253:+:A>G": "OIP5-AS1;ENSG00000285920 (non-coding exon)",
+  "chr3:58156064:+:A>G": "FLNB (recoding CDS)",
+  "chr5:151271819:+:A>G": "GM2A (intron)",
+  "chr1:149941828:-:T>C": "OTUD7B (3'UTR non-Alu)"
+ },
+ "B.vep_detail": {
+  "chr1:160996562:-:T>C": {
+   "strand": "-",
+   "gene_id": "ENSG00000158769.21",
+   "vep_Feature": "ENST00000368026.11",
+   "vep_Codons": "-",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "-1"
+  },
+  "chr10:100361844:+:A>G": {
+   "strand": "+",
+   "gene_id": "ENSG00000099194.8",
+   "vep_Feature": "ENST00000370355.3",
+   "vep_Codons": "-",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "1"
+  },
+  "chr15:41299253:+:A>G": {
+   "strand": "+",
+   "gene_id": "ENSG00000247556.8;ENSG00000285920.2",
+   "vep_Feature": "ENST00000661438.1",
+   "vep_Codons": "-",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "1"
+  },
+  "chr3:58156064:+:A>G": {
+   "strand": "+",
+   "gene_id": "ENSG00000136068.18",
+   "vep_Feature": "ENST00000295956.9",
+   "vep_Codons": "Atg/Gtg",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "1"
+  },
+  "chr5:151271819:+:A>G": {
+   "strand": "+",
+   "gene_id": "ENSG00000196743.11",
+   "vep_Feature": "ENST00001131009.1",
+   "vep_Codons": "-",
+   "vep_CANONICAL": "-",
+   "vep_STRAND": "1"
+  },
+  "chr1:149941828:-:T>C": {
+   "strand": "-",
+   "gene_id": "ENSG00000264522.8",
+   "vep_Feature": "ENST00000581312.6",
+   "vep_Codons": "-",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "-1"
+  },
+  "chr8:102829408:-:T>C": {
+   "strand": "-",
+   "gene_id": "ENSG00000155096.16",
+   "vep_Feature": "ENST00000337198.10",
+   "vep_Codons": "Agc/Ggc",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "-1"
+  },
+  "chrX:154351582:-:T>C": {
+   "strand": "-",
+   "gene_id": "ENSG00000196924.21",
+   "vep_Feature": "ENST00000369850.10",
+   "vep_Codons": "cAg/cGg",
+   "vep_CANONICAL": "YES",
+   "vep_STRAND": "-1"
+  }
+ },
+ "C.LUAD_decrease_M0_replicated/testable": "199/318",
+ "C.LUAD_increase_M0_replicated/testable": "66/174",
+ "C.LUAD_decrease_M1_replicated/testable": "196/318",
+ "C.LUAD_increase_M1_replicated/testable": "26/174",
+ "C.LUAD_decrease_PD1_replicated/testable": "181/318",
+ "C.LUAD_increase_PD1_replicated/testable": "17/174",
+ "C.LUAD_decrease_sites": 591,
+ "C.LUAD_decrease_genes": 198,
+ "C.LUAD_decrease_loci_1kb": 234,
+ "C.LUAD_decrease_testable_loci": 134,
+ "C.LUAD_decrease_replicated_loci(any site)": 94,
+ "C.LUAD_decrease_replicated_loci(lead site)": "87/134",
+ "C.LUAD_decrease_testable_sites_top_genes": {
+  "EIF2AK2": 13,
+  "FGD5-AS1": 13,
+  "MAGT1": 11,
+  "RPL7L1": 9,
+  "APOBEC3C;ENSG00000284554": 9,
+  "DFFA": 8,
+  "NIBAN1": 8,
+  "FTX": 7
+ },
+ "C.LUAD_val_recomputed_decrease_replicated(BH within decreases only)": [
+  199,
+  318
+ ],
+ "C.LUAD_val_LOO_patient_replicated_range": [
+  185,
+  201
+ ],
+ "C.gate3_normal_lung_rho_ADARB1_vs_signature": {
+  "alveolar": 0.11,
+  "endothelial": 0.644,
+  "stromal": 0.05,
+  "immune": -0.313
+ },
+ "C.gate3b_normal_lung_rho_ADARB1_vs_signature": {
+  "alveolar": -0.632,
+  "endothelial": 0.498,
+  "stromal": 0.596,
+  "immune": -0.156
+ },
+ "C.gate3_patients": 58,
+ "C.gate3_median_frac_sites_decreased": 0.582,
+ "C.gate3_patients_majority_decreased": "44/58",
+ "C.gate3_median_dADARB1": -1.629,
+ "C.gate3_wilcoxon_p_dADARB1": 5.605442187916521e-11,
+ "C.gate3_patients_ADARB1_down": "56/58",
+ "C.gate3_rho_patient_mean_dlogit_vs": {
+  "ADARB1": 0.652,
+  "ADAR1": 0.101,
+  "AEI": 0.488,
+  "alveolar": 0.057,
+  "endothelial": 0.36,
+  "stromal": 0.22,
+  "immune": 0.263
+ },
+ "C.gate3_partial_rho_dlogit_ADARB1_given_alveolar_endothelial": 0.629,
+ "C.gate3_rho_dADARB1_vs_dalveolar": 0.348,
+ "C.gate3b_patients": 27,
+ "C.gate3b_median_frac_sites_decreased": 0.401,
+ "C.gate3b_patients_majority_decreased": "5/27",
+ "C.gate3b_median_dADARB1": -1.521,
+ "C.gate3b_wilcoxon_p_dADARB1": 1.4901161193847656e-08,
+ "C.gate3b_patients_ADARB1_down": "27/27",
+ "C.gate3b_rho_patient_mean_dlogit_vs": {
+  "ADARB1": 0.798,
+  "ADAR1": 0.014,
+  "AEI": 0.419,
+  "alveolar": -0.01,
+  "endothelial": 0.797,
+  "stromal": -0.065,
+  "immune": -0.027
+ },
+ "C.gate3b_partial_rho_dlogit_ADARB1_given_alveolar_endothelial": 0.509,
+ "C.gate3b_rho_dADARB1_vs_dalveolar": 0.123,
+ "C.LUAD_decrease_median_cov": 55.25,
+ "C.LUAD_decrease_diff_meas_flag(|\u0394|>=0.25)": 33,
+ "C.LUAD_decrease_cov_coupled(|rho|>=0.3)": 13,
+ "C.LUAD_decrease_technical_concern": 17,
+ "C.cross_cancer": [
+  {
+   "cancer": "BRCA",
+   "tested": 65,
+   "frac_negative": 0.646,
+   "nominal_decrease": 8,
+   "nominal_increase": 1,
+   "median_effect_other": -0.12,
+   "median_effect_LUAD": -0.51,
+   "interaction_LUAD_more_negative_fdr05": 6
+  },
+  {
+   "cancer": "HNSC",
+   "tested": 385,
+   "frac_negative": 0.468,
+   "nominal_decrease": 37,
+   "nominal_increase": 66,
+   "median_effect_other": 0.02,
+   "median_effect_LUAD": -0.528,
+   "interaction_LUAD_more_negative_fdr05": 286
+  },
+  {
+   "cancer": "KIRC",
+   "tested": 122,
+   "frac_negative": 0.418,
+   "nominal_decrease": 5,
+   "nominal_increase": 3,
+   "median_effect_other": 0.068,
+   "median_effect_LUAD": -0.458,
+   "interaction_LUAD_more_negative_fdr05": 70
+  },
+  {
+   "cancer": "LIHC",
+   "tested": 251,
+   "frac_negative": 0.51,
+   "nominal_decrease": 16,
+   "nominal_increase": 20,
+   "median_effect_other": -0.007,
+   "median_effect_LUAD": -0.473,
+   "interaction_LUAD_more_negative_fdr05": 136
+  },
+  {
+   "cancer": "STAD",
+   "tested": 500,
+   "frac_negative": 0.382,
+   "nominal_decrease": 6,
+   "nominal_increase": 50,
+   "median_effect_other": 0.036,
+   "median_effect_LUAD": -0.577,
+   "interaction_LUAD_more_negative_fdr05": 454
+  },
+  {
+   "cancer": "THCA",
+   "tested": 455,
+   "frac_negative": 0.356,
+   "nominal_decrease": 15,
+   "nominal_increase": 50,
+   "median_effect_other": 0.07,
+   "median_effect_LUAD": -0.577,
+   "interaction_LUAD_more_negative_fdr05": 376
+  }
+ ],
+ "C.LUSC_pairs": 7,
+ "C.LUSC_dADARB1_median": -1.568,
+ "C.LUSC_LUADdecrease_sites_measurable_ge5pairs": 394,
+ "C.LUSC_frac_negative_mean_dlogit": 0.865,
+ "C.LUSC_median_site_mean_dlogit": -0.417
+}

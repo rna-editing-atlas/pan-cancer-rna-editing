@@ -1,0 +1,393 @@
+{
+ "eligibility": {
+  "R172": 172,
+  "flagged": 6,
+  "common_dbsnp": 0,
+  "low_coverage": 4,
+  "eligible": 163
+ },
+ "top20": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "rank": 1,
+   "gene_name": "COPA",
+   "region": "CDS",
+   "vep_Amino_acids": "I/V",
+   "s_effect": 0.999,
+   "s_consistency": 0.926,
+   "s_level": 0.257,
+   "s_coverage": 196.5,
+   "evidence_class": "ADAR2 experimental",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:203340839:-:T>C",
+   "rank": 2,
+   "gene_name": "FMOD",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.454,
+   "s_consistency": 0.926,
+   "s_level": 0.131,
+   "s_coverage": 259.0,
+   "evidence_class": "unknown",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786960:+:A>G",
+   "rank": 3,
+   "gene_name": "SRP9",
+   "region": "CDS",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.204,
+   "s_consistency": 0.926,
+   "s_level": 0.114,
+   "s_coverage": 138.0,
+   "evidence_class": "binding only",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184792154:-:T>C",
+   "rank": 4,
+   "gene_name": "NIBAN1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.453,
+   "s_consistency": 0.958,
+   "s_level": 0.103,
+   "s_coverage": 97.0,
+   "evidence_class": "indirect only (GTEx ADARB1)",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:225786970:+:A>G",
+   "rank": 5,
+   "gene_name": "SRP9",
+   "region": "CDS",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.754,
+   "s_consistency": 0.926,
+   "s_level": 0.197,
+   "s_coverage": 110.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr19:863381:+:A>G",
+   "rank": 6,
+   "gene_name": "CFD",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.915,
+   "s_consistency": 0.852,
+   "s_level": 0.089,
+   "s_coverage": 309.5,
+   "evidence_class": "unknown",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr14:74735612:+:A>G",
+   "rank": 7,
+   "gene_name": "FCF1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.162,
+   "s_consistency": 0.898,
+   "s_level": 0.109,
+   "s_coverage": 84.0,
+   "evidence_class": "binding only",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184792186:-:T>C",
+   "rank": 8,
+   "gene_name": "NIBAN1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.878,
+   "s_consistency": 0.854,
+   "s_level": 0.24,
+   "s_coverage": 75.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr2:37100501:-:T>C",
+   "rank": 9,
+   "gene_name": "EIF2AK2",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.88,
+   "s_consistency": 0.933,
+   "s_level": 0.176,
+   "s_coverage": 63.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr6:42888379:+:A>G",
+   "rank": 10,
+   "gene_name": "RPL7L1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.729,
+   "s_consistency": 0.896,
+   "s_level": 0.141,
+   "s_coverage": 94.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184793444:-:T>C",
+   "rank": 11,
+   "gene_name": "NIBAN1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.014,
+   "s_consistency": 0.821,
+   "s_level": 0.129,
+   "s_coverage": 73.0,
+   "evidence_class": "unknown",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "rank": 12,
+   "gene_name": "FLNB",
+   "region": "CDS",
+   "vep_Amino_acids": "Q/R",
+   "s_effect": 0.965,
+   "s_consistency": 0.854,
+   "s_level": 0.052,
+   "s_coverage": 169.5,
+   "evidence_class": "ADAR2 experimental",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr1:184793434:-:T>C",
+   "rank": 13,
+   "gene_name": "NIBAN1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.855,
+   "s_consistency": 0.825,
+   "s_level": 0.139,
+   "s_coverage": 78.0,
+   "evidence_class": "indirect only (GTEx ADARB1)",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:184793352:-:T>C",
+   "rank": 14,
+   "gene_name": "NIBAN1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.852,
+   "s_consistency": 0.833,
+   "s_level": 0.113,
+   "s_coverage": 81.75,
+   "evidence_class": "indirect only (GTEx ADARB1)",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr1:89183644:-:T>C",
+   "rank": 15,
+   "gene_name": "GBP4",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.473,
+   "s_consistency": 0.814,
+   "s_level": 0.394,
+   "s_coverage": 127.0,
+   "evidence_class": "unknown",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr7:101091531:+:A>G",
+   "rank": 16,
+   "gene_name": "TRIM56",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.895,
+   "s_consistency": 0.837,
+   "s_level": 0.324,
+   "s_coverage": 45.0,
+   "evidence_class": "indirect only (GTEx ADARB1)",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "rank": 17,
+   "gene_name": "COG3",
+   "region": "CDS",
+   "vep_Amino_acids": "I/V",
+   "s_effect": 0.776,
+   "s_consistency": 0.882,
+   "s_level": 0.389,
+   "s_coverage": 44.5,
+   "evidence_class": "ADAR2 experimental",
+   "in_D061_panel": true
+  },
+  {
+   "site_id": "chr22:39018772:+:A>G",
+   "rank": 18,
+   "gene_name": "APOBEC3C;ENSG00000284554",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 1.022,
+   "s_consistency": 0.917,
+   "s_level": 0.067,
+   "s_coverage": 75.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr3:14944892:-:T>C",
+   "rank": 19,
+   "gene_name": "FGD5-AS1",
+   "region": "exon_nc",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.688,
+   "s_consistency": 0.815,
+   "s_level": 0.173,
+   "s_coverage": 88.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": false
+  },
+  {
+   "site_id": "chr6:149591113:+:A>G",
+   "rank": 20,
+   "gene_name": "GINM1",
+   "region": "UTR3",
+   "vep_Amino_acids": "-",
+   "s_effect": 0.741,
+   "s_consistency": 0.852,
+   "s_level": 0.057,
+   "s_coverage": 126.5,
+   "evidence_class": "binding only",
+   "in_D061_panel": false
+  }
+ ],
+ "panel": [
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene": "COPA",
+   "role": "replicated recoding decrease",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 1.0
+  },
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "gene": "FLNB",
+   "role": "replicated recoding decrease",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 12.0
+  },
+  {
+   "site_id": "chr13:45516236:+:A>G",
+   "gene": "COG3",
+   "role": "replicated recoding decrease",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 17.0
+  },
+  {
+   "site_id": "chr14:74735612:+:A>G",
+   "gene": "FCF1",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 7.0
+  },
+  {
+   "site_id": "chr6:42888379:+:A>G",
+   "gene": "RPL7L1",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 10.0
+  },
+  {
+   "site_id": "chr1:225786960:+:A>G",
+   "gene": "SRP9",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 3.0
+  },
+  {
+   "site_id": "chr7:101091531:+:A>G",
+   "gene": "TRIM56",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 16.0
+  },
+  {
+   "site_id": "chr1:184792186:-:T>C",
+   "gene": "NIBAN1",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 8.0
+  },
+  {
+   "site_id": "chrX:74197629:-:T>C",
+   "gene": "FTX",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": false,
+   "D062_rank": NaN
+  },
+  {
+   "site_id": "chr12:95078110:-:T>C",
+   "gene": "FGD6",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 26.0
+  },
+  {
+   "site_id": "chr2:37100501:-:T>C",
+   "gene": "EIF2AK2",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 9.0
+  },
+  {
+   "site_id": "chr12:123661825:+:A>G",
+   "gene": "GTF2H3",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": false,
+   "eligible_D062": false,
+   "D062_rank": NaN
+  },
+  {
+   "site_id": "chr17:50964384:-:T>C",
+   "gene": "SPAG9",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": true,
+   "D062_rank": 81.0
+  },
+  {
+   "site_id": "chr1:204556501:+:A>G",
+   "gene": "MDM4",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": false,
+   "eligible_D062": false,
+   "D062_rank": NaN
+  },
+  {
+   "site_id": "chr7:56078974:+:A>G",
+   "gene": "SUMF2",
+   "role": "replicated decrease (3' UTR / non-coding)",
+   "in_R172": true,
+   "eligible_D062": false,
+   "D062_rank": NaN
+  }
+ ]
+}

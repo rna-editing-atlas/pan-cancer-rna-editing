@@ -1,0 +1,9 @@
+layer	input	mapped	unmapped	multi	chrom_or_orientation_change	length_change	note	kept
+GSE55361_CLIP_clusters	23782	23754.0	11.0	0.0	15.0	2.0		
+GSE230844_iclip_CITS	488011	487833.0	40.0	0.0	138.0	0.0		
+GSE230844_iclipGFP_CITS	173	173.0	0.0	0.0	0.0	0.0		
+GSE230844_iclipSMI_CITS	1770996	1770737.0	84.0	0.0	174.0	1.0		
+GSE188937_rip110_peaks	2921	2921.0					GRCh38 native; no liftover	
+GSE188937_rip150_peaks	14191	14191.0					GRCh38 native; no liftover	
+GSE188937_rip110_peaks_le10kb	2921							2782.0
+GSE188937_rip150_peaks_le10kb	14191							11917.0

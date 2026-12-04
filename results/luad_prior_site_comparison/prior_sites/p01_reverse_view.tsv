@@ -1,0 +1,4 @@
+set	n	in_LUAD_eligible_universe	our_sign_agrees	agree_fraction	agree_ci95_low	agree_ci95_high	our_fdr05	our_fdr05_same_direction	in_LUAD_candidates_591_decreases	in_LUAD_candidates_467_increases
+L1 significant decreases	58	47	46	0.979	0.887	0.999	32	32	32	0
+L1 significant increases	659	340	317	0.932	0.9	0.957	80	80	0	39
+L1 all usable tested sites	5151	2013	1416	0.703	0.683	0.723	192	181	68	67

@@ -1,0 +1,174 @@
+{
+ "B2": [
+  {
+   "variable": "input_read_pairs",
+   "median_tumour": 33901033.0,
+   "median_normal": 40755473.0,
+   "median_T_minus_N": -6632117.0,
+   "pairs_T_gt_N": 2,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "usable_read_pairs_after_filters",
+   "median_tumour": 21551465.0,
+   "median_normal": 23220419.0,
+   "median_T_minus_N": -1324468.0,
+   "pairs_T_gt_N": 20,
+   "pairs": 49,
+   "wilcoxon_p": 0.10975,
+   "bh_within_B2": 0.13327
+  },
+  {
+   "variable": "star_unique_mapped_pct",
+   "median_tumour": 95.03,
+   "median_normal": 95.84,
+   "median_T_minus_N": -0.71,
+   "pairs_T_gt_N": 13,
+   "pairs": 49,
+   "wilcoxon_p": 4e-05,
+   "bh_within_B2": 7e-05
+  },
+  {
+   "variable": "star_multi_mapped_pct",
+   "median_tumour": 2.79,
+   "median_normal": 2.73,
+   "median_T_minus_N": 0.0,
+   "pairs_T_gt_N": 24,
+   "pairs": 49,
+   "wilcoxon_p": 0.51815,
+   "bh_within_B2": 0.52766
+  },
+  {
+   "variable": "star_mismatch_rate_pct",
+   "median_tumour": 0.44,
+   "median_normal": 0.32,
+   "median_T_minus_N": 0.12,
+   "pairs_T_gt_N": 48,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "duplicate_fraction",
+   "median_tumour": 0.32094,
+   "median_normal": 0.41324,
+   "median_T_minus_N": -0.08632,
+   "pairs_T_gt_N": 6,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "frac_antisense",
+   "median_tumour": 0.5,
+   "median_normal": 0.4988,
+   "median_T_minus_N": 0.0012,
+   "pairs_T_gt_N": 47,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "AEI_pct",
+   "median_tumour": 1.43452,
+   "median_normal": 1.43002,
+   "median_T_minus_N": -0.10367,
+   "pairs_T_gt_N": 18,
+   "pairs": 49,
+   "wilcoxon_p": 0.45902,
+   "bh_within_B2": 0.52022
+  },
+  {
+   "variable": "aei_signal_to_noise",
+   "median_tumour": 22.1442,
+   "median_normal": 21.5636,
+   "median_T_minus_N": -0.2223,
+   "pairs_T_gt_N": 22,
+   "pairs": 49,
+   "wilcoxon_p": 0.52766,
+   "bh_within_B2": 0.52766
+  },
+  {
+   "variable": "measurable",
+   "median_tumour": 78073.0,
+   "median_normal": 113545.0,
+   "median_T_minus_N": -34874.0,
+   "pairs_T_gt_N": 6,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "hc_AG_sites",
+   "median_tumour": 10358.0,
+   "median_normal": 19993.0,
+   "median_T_minus_N": -8439.0,
+   "pairs_T_gt_N": 3,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "AG_fraction_all_hc_sites",
+   "median_tumour": 0.93855,
+   "median_normal": 0.92855,
+   "median_T_minus_N": 0.00964,
+   "pairs_T_gt_N": 36,
+   "pairs": 49,
+   "wilcoxon_p": 0.00046,
+   "bh_within_B2": 0.00071
+  },
+  {
+   "variable": "nofeature_frac",
+   "median_tumour": 0.04506,
+   "median_normal": 0.05239,
+   "median_T_minus_N": -0.00961,
+   "pairs_T_gt_N": 17,
+   "pairs": 49,
+   "wilcoxon_p": 0.04274,
+   "bh_within_B2": 0.05589
+  },
+  {
+   "variable": "mito_frac",
+   "median_tumour": 0.08131,
+   "median_normal": 0.05945,
+   "median_T_minus_N": 0.01941,
+   "pairs_T_gt_N": 34,
+   "pairs": 49,
+   "wilcoxon_p": 0.00269,
+   "bh_within_B2": 0.00381
+  },
+  {
+   "variable": "insert_median",
+   "median_tumour": 545.0,
+   "median_normal": 303.0,
+   "median_T_minus_N": 243.0,
+   "pairs_T_gt_N": 49,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "insert_iqr",
+   "median_tumour": 2796.0,
+   "median_normal": 1215.0,
+   "median_T_minus_N": 1595.0,
+   "pairs_T_gt_N": 49,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 0.0
+  },
+  {
+   "variable": "median_coverage_testable_decreases",
+   "median_tumour": 63.0,
+   "median_normal": 91.0,
+   "median_T_minus_N": -31.0,
+   "pairs_T_gt_N": 7,
+   "pairs": 49,
+   "wilcoxon_p": 0.0,
+   "bh_within_B2": 1e-05
+  }
+ ]
+}

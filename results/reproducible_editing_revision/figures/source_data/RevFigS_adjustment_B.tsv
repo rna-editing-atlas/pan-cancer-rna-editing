@@ -1,0 +1,17 @@
+model	sites_tested	meta_fdr05
+M0_unadjusted	23241	2656
+M1_primary_AEI+ADAR1+depth	23251	39
+M2_AEI_only	23249	572
+M3_ADAR1_only	23248	132
+M4_depth_only	23249	1553
+M5_primary+ADARB1	23251	10
+M6_LOCOchr_index+ADAR1+depth	23252	84
+M7_LOCOchr_index_only	23250	2023
+M8_expression_only_ADAR1+ADARB1+depth	23251	28
+PD1_dAEI+dADAR1+ddepth	23241	60
+PD2_dAEI_only	23241	594
+PD3_dADAR1_only	23241	144
+PD4_ddepth_only	23241	1598
+PD5_dAEI+dADAR1+dADARB1+ddepth	23241	16
+PD6_dLOCOchr+dADAR1+ddepth	23241	147
+PD8_dADAR1+dADARB1+ddepth	23241	72

@@ -1,0 +1,478 @@
+{
+ "references": [
+  {
+   "n": 1,
+   "key": "tan2017"
+  },
+  {
+   "n": 2,
+   "key": "ramaswami2013"
+  },
+  {
+   "n": 3,
+   "key": "pazyaacov2015"
+  },
+  {
+   "n": 4,
+   "key": "han2015"
+  },
+  {
+   "n": 5,
+   "key": "fumagalli2015"
+  },
+  {
+   "n": 6,
+   "key": "peng2018"
+  },
+  {
+   "n": 7,
+   "key": "chen2013azin1"
+  },
+  {
+   "n": 8,
+   "key": "jain2022flna"
+  },
+  {
+   "n": 9,
+   "key": "song2021copa"
+  },
+  {
+   "n": 10,
+   "key": "chan2016gastric"
+  },
+  {
+   "n": 11,
+   "key": "paz2007"
+  },
+  {
+   "n": 12,
+   "key": "peng2017luad"
+  },
+  {
+   "n": 13,
+   "key": "valles2012nsclc"
+  },
+  {
+   "n": 14,
+   "key": "wang2019adarb1luad"
+  },
+  {
+   "n": 15,
+   "key": "modestov2026"
+  },
+  {
+   "n": 16,
+   "key": "li2026vps41"
+  },
+  {
+   "n": 17,
+   "key": "anadon2016adar1"
+  },
+  {
+   "n": 18,
+   "key": "amin2017fak"
+  },
+  {
+   "n": 19,
+   "key": "sharpnack2018"
+  },
+  {
+   "n": 20,
+   "key": "wu2023caeditome"
+  },
+  {
+   "n": 21,
+   "key": "chan2023singlecell"
+  },
+  {
+   "n": 22,
+   "key": "xu2020luad"
+  },
+  {
+   "n": 23,
+   "key": "mansi2021rediportal"
+  },
+  {
+   "n": 24,
+   "key": "gabay2022"
+  },
+  {
+   "n": 25,
+   "key": "dobin2013star"
+  },
+  {
+   "n": 26,
+   "key": "frankish2023gencode"
+  },
+  {
+   "n": 27,
+   "key": "logiudice2020reditools"
+  },
+  {
+   "n": 28,
+   "key": "piechotta2022jacusa2"
+  },
+  {
+   "n": 29,
+   "key": "sherry2001dbsnp"
+  },
+  {
+   "n": 30,
+   "key": "danecek2021samtools"
+  },
+  {
+   "n": 31,
+   "key": "mclaren2016vep"
+  },
+  {
+   "n": 32,
+   "key": "roth2019aei"
+  },
+  {
+   "n": 33,
+   "key": "liao2019rsubread"
+  },
+  {
+   "n": 34,
+   "key": "dersimonian1986"
+  },
+  {
+   "n": 35,
+   "key": "benjamini1995"
+  },
+  {
+   "n": 36,
+   "key": "chung2018adar1"
+  },
+  {
+   "n": 37,
+   "key": "bahn2015adar1clip"
+  },
+  {
+   "n": 38,
+   "key": "nabeelshah2024znf"
+  },
+  {
+   "n": 39,
+   "key": "kleinova2023adar1"
+  },
+  {
+   "n": 40,
+   "key": "stellos2016huvec"
+  },
+  {
+   "n": 41,
+   "key": "maynard2020"
+  },
+  {
+   "n": 42,
+   "key": "kim2020luad"
+  },
+  {
+   "n": 43,
+   "key": "peng2026precursor"
+  },
+  {
+   "n": 44,
+   "key": "lambert2018tfs"
+  },
+  {
+   "n": 45,
+   "key": "goldman2020xena"
+  },
+  {
+   "n": 46,
+   "key": "tcga2014luad"
+  },
+  {
+   "n": 47,
+   "key": "carter2012absolute"
+  },
+  {
+   "n": 48,
+   "key": "mullerdott2023collectri"
+  },
+  {
+   "n": 49,
+   "key": "han2018trrust"
+  },
+  {
+   "n": 50,
+   "key": "encode2020"
+  },
+  {
+   "n": 51,
+   "key": "rauluseviciute2024jaspar"
+  },
+  {
+   "n": 52,
+   "key": "badia2022decoupler"
+  },
+  {
+   "n": 53,
+   "key": "fromm2022mirgenedb"
+  },
+  {
+   "n": 54,
+   "key": "agarwal2015targetscan"
+  },
+  {
+   "n": 55,
+   "key": "mcgeary2019mirna"
+  },
+  {
+   "n": 56,
+   "key": "lorenz2011viennarna"
+  },
+  {
+   "n": 57,
+   "key": "bernhart2006rnaplfold"
+  },
+  {
+   "n": 58,
+   "key": "vannostrand2016eclip"
+  },
+  {
+   "n": 59,
+   "key": "vannostrand2020eclip"
+  },
+  {
+   "n": 60,
+   "key": "seo2012gse40419"
+  }
+ ],
+ "supplementary_figures": [
+  {
+   "number": "S1",
+   "key": "library",
+   "source_file": "FigureS1_library_metrics"
+  },
+  {
+   "number": "S2",
+   "key": "catalogue",
+   "source_file": "RevFigS_catalogue"
+  },
+  {
+   "number": "S3",
+   "key": "luadchecks",
+   "source_file": "FuFigS_luad_checks"
+  },
+  {
+   "number": "S4",
+   "key": "technical",
+   "source_file": "D062_FigS_technical_robustness"
+  },
+  {
+   "number": "S5",
+   "key": "adjustment",
+   "source_file": "RevFigS_adjustment"
+  },
+  {
+   "number": "S6",
+   "key": "audit",
+   "source_file": "RbFigS_adjustment_audit_corrected"
+  },
+  {
+   "number": "S7",
+   "key": "adar1",
+   "source_file": "D069FigS_adar_perturbation_qc"
+  },
+  {
+   "number": "S8",
+   "key": "reproducible",
+   "source_file": "FuFig3_reproducible_changes"
+  },
+  {
+   "number": "S9",
+   "key": "cohortdep",
+   "source_file": "FuFigS_cohort_dependence"
+  },
+  {
+   "number": "S10",
+   "key": "power",
+   "source_file": "D069FigS_power_testability"
+  },
+  {
+   "number": "S11",
+   "key": "frozenvalidation",
+   "source_file": "Figure4_independent_replication"
+  },
+  {
+   "number": "S12",
+   "key": "adarb1",
+   "source_file": "D069FigS_adarb1_composition"
+  },
+  {
+   "number": "S13",
+   "key": "functional",
+   "source_file": "D069FigS_rna_context_rbp"
+  }
+ ],
+ "supplementary_tables": [
+  {
+   "number": "S1",
+   "key": "cohorts"
+  },
+  {
+   "number": "S2",
+   "key": "qc"
+  },
+  {
+   "number": "S3",
+   "key": "cancerlevel"
+  },
+  {
+   "number": "S4",
+   "key": "luad"
+  },
+  {
+   "number": "S5",
+   "key": "technical"
+  },
+  {
+   "number": "S6",
+   "key": "gse140343"
+  },
+  {
+   "number": "S7",
+   "key": "characterisation"
+  },
+  {
+   "number": "S8",
+   "key": "prior"
+  },
+  {
+   "number": "S9",
+   "key": "candidates"
+  },
+  {
+   "number": "S10",
+   "key": "models"
+  },
+  {
+   "number": "S11",
+   "key": "audit"
+  },
+  {
+   "number": "S12",
+   "key": "robust"
+  },
+  {
+   "number": "S13",
+   "key": "adar1"
+  },
+  {
+   "number": "S14",
+   "key": "corrected"
+  },
+  {
+   "number": "S15",
+   "key": "cohortdep"
+  },
+  {
+   "number": "S16",
+   "key": "replication"
+  },
+  {
+   "number": "S17",
+   "key": "functional"
+  },
+  {
+   "number": "S18",
+   "key": "adar2"
+  },
+  {
+   "number": "S19",
+   "key": "singlecell"
+  },
+  {
+   "number": "S20",
+   "key": "tfscreen"
+  },
+  {
+   "number": "S21",
+   "key": "network"
+  },
+  {
+   "number": "S22",
+   "key": "protocol"
+  },
+  {
+   "number": "S23",
+   "key": "software"
+  },
+  {
+   "number": "S24",
+   "key": "controls"
+  },
+  {
+   "number": "S25",
+   "key": "quant"
+  },
+  {
+   "number": "S26",
+   "key": "sites"
+  },
+  {
+   "number": "S27",
+   "key": "shortlists"
+  },
+  {
+   "number": "S28",
+   "key": "signatures"
+  }
+ ],
+ "supplementary_tables_first_citation_order": [
+  "cohorts",
+  "qc",
+  "cancerlevel",
+  "luad",
+  "technical",
+  "gse140343",
+  "characterisation",
+  "prior",
+  "candidates",
+  "models",
+  "audit",
+  "robust",
+  "adar1",
+  "corrected",
+  "cohortdep",
+  "replication",
+  "functional",
+  "adar2",
+  "singlecell",
+  "tfscreen",
+  "network",
+  "protocol",
+  "software",
+  "controls",
+  "quant",
+  "sites",
+  "shortlists",
+  "signatures"
+ ],
+ "data_files": [
+  {
+   "number": "S1",
+   "key": "discovery"
+  },
+  {
+   "number": "S2",
+   "key": "validation"
+  },
+  {
+   "number": "S3",
+   "key": "ai"
+  }
+ ],
+ "main_figures": [
+  "D063Fig1_design_and_quality",
+  "RevFig2_global_and_cancer_level",
+  "FuFig5_luad_decreases",
+  "V2Fig4_second_cohort",
+  "ReFig4_activity_linked_increases",
+  "D069Fig6_robustness",
+  "D069Fig7_schematic"
+ ]
+}

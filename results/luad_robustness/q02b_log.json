@@ -1,0 +1,250 @@
+{
+ "within_patient_difference_spearman": {
+  "AEI_pct": {
+   "AEI_pct": 1.0,
+   "ADAR_log2cpm": 0.576,
+   "log10_pairs": 0.244,
+   "dup_fraction": 0.167,
+   "leave_candidates_out_index": 0.625,
+   "log10_measurable_sites": 0.239,
+   "LOCO_Alu_index_mean_over_chromosomes": 0.838,
+   "pooled_Alu_index_all_chromosomes": 0.838
+  },
+  "ADAR_log2cpm": {
+   "AEI_pct": 0.576,
+   "ADAR_log2cpm": 1.0,
+   "log10_pairs": 0.156,
+   "dup_fraction": -0.035,
+   "leave_candidates_out_index": 0.372,
+   "log10_measurable_sites": 0.018,
+   "LOCO_Alu_index_mean_over_chromosomes": 0.59,
+   "pooled_Alu_index_all_chromosomes": 0.59
+  },
+  "log10_pairs": {
+   "AEI_pct": 0.244,
+   "ADAR_log2cpm": 0.156,
+   "log10_pairs": 1.0,
+   "dup_fraction": 0.206,
+   "leave_candidates_out_index": 0.819,
+   "log10_measurable_sites": 0.882,
+   "LOCO_Alu_index_mean_over_chromosomes": 0.42,
+   "pooled_Alu_index_all_chromosomes": 0.42
+  },
+  "dup_fraction": {
+   "AEI_pct": 0.167,
+   "ADAR_log2cpm": -0.035,
+   "log10_pairs": 0.206,
+   "dup_fraction": 1.0,
+   "leave_candidates_out_index": 0.14,
+   "log10_measurable_sites": 0.158,
+   "LOCO_Alu_index_mean_over_chromosomes": -0.137,
+   "pooled_Alu_index_all_chromosomes": -0.137
+  },
+  "leave_candidates_out_index": {
+   "AEI_pct": 0.625,
+   "ADAR_log2cpm": 0.372,
+   "log10_pairs": 0.819,
+   "dup_fraction": 0.14,
+   "leave_candidates_out_index": 1.0,
+   "log10_measurable_sites": 0.813,
+   "LOCO_Alu_index_mean_over_chromosomes": 0.774,
+   "pooled_Alu_index_all_chromosomes": 0.774
+  },
+  "log10_measurable_sites": {
+   "AEI_pct": 0.239,
+   "ADAR_log2cpm": 0.018,
+   "log10_pairs": 0.882,
+   "dup_fraction": 0.158,
+   "leave_candidates_out_index": 0.813,
+   "log10_measurable_sites": 1.0,
+   "LOCO_Alu_index_mean_over_chromosomes": 0.438,
+   "pooled_Alu_index_all_chromosomes": 0.438
+  },
+  "LOCO_Alu_index_mean_over_chromosomes": {
+   "AEI_pct": 0.838,
+   "ADAR_log2cpm": 0.59,
+   "log10_pairs": 0.42,
+   "dup_fraction": -0.137,
+   "leave_candidates_out_index": 0.774,
+   "log10_measurable_sites": 0.438,
+   "LOCO_Alu_index_mean_over_chromosomes": 1.0,
+   "pooled_Alu_index_all_chromosomes": 1.0
+  },
+  "pooled_Alu_index_all_chromosomes": {
+   "AEI_pct": 0.838,
+   "ADAR_log2cpm": 0.59,
+   "log10_pairs": 0.42,
+   "dup_fraction": -0.137,
+   "leave_candidates_out_index": 0.774,
+   "log10_measurable_sites": 0.438,
+   "LOCO_Alu_index_mean_over_chromosomes": 1.0,
+   "pooled_Alu_index_all_chromosomes": 1.0
+  }
+ },
+ "within_patient_difference_median": {
+  "AEI_pct": 0.0715,
+  "ADAR_log2cpm": 0.2672,
+  "log10_pairs": -0.0079,
+  "dup_fraction": 0.0096,
+  "leave_candidates_out_index": -0.0543,
+  "log10_measurable_sites": 0.0072,
+  "LOCO_Alu_index_mean_over_chromosomes": 0.0973,
+  "pooled_Alu_index_all_chromosomes": 0.0955
+ },
+ "diagnostic": [
+  {
+   "estimator": "PD",
+   "covariates": "primary",
+   "replicated_decreases": 166,
+   "median_retention": 1.059,
+   "median_se_ratio": 1.241,
+   "lost": 43,
+   "lost_attenuation_dominant": 19,
+   "lost_uncertainty_dominant": 24,
+   "r2_tumour_status_on_covariates": 0.168
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(a)",
+   "replicated_decreases": 196,
+   "median_retention": 1.126,
+   "median_se_ratio": 1.149,
+   "lost": 14,
+   "lost_attenuation_dominant": 5,
+   "lost_uncertainty_dominant": 9,
+   "r2_tumour_status_on_covariates": 0.132
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(b)",
+   "replicated_decreases": 160,
+   "median_retention": 1.019,
+   "median_se_ratio": 1.233,
+   "lost": 48,
+   "lost_attenuation_dominant": 20,
+   "lost_uncertainty_dominant": 28,
+   "r2_tumour_status_on_covariates": 0.141
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(c)",
+   "replicated_decreases": 196,
+   "median_retention": 1.005,
+   "median_se_ratio": 1.011,
+   "lost": 2,
+   "lost_attenuation_dominant": 2,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.001
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(e)",
+   "replicated_decreases": 93,
+   "median_retention": 0.881,
+   "median_se_ratio": 1.327,
+   "lost": 109,
+   "lost_attenuation_dominant": 61,
+   "lost_uncertainty_dominant": 48,
+   "r2_tumour_status_on_covariates": 0.16
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(f)",
+   "replicated_decreases": 155,
+   "median_retention": 1.076,
+   "median_se_ratio": 1.324,
+   "lost": 52,
+   "lost_attenuation_dominant": 14,
+   "lost_uncertainty_dominant": 38,
+   "r2_tumour_status_on_covariates": 0.244
+  },
+  {
+   "estimator": "PD",
+   "covariates": "(d)",
+   "replicated_decreases": 150,
+   "median_retention": 1.014,
+   "median_se_ratio": 1.243,
+   "lost": 56,
+   "lost_attenuation_dominant": 24,
+   "lost_uncertainty_dominant": 32,
+   "r2_tumour_status_on_covariates": 0.145
+  },
+  {
+   "estimator": "PR",
+   "covariates": "primary",
+   "replicated_decreases": 189,
+   "median_retention": 0.933,
+   "median_se_ratio": 0.974,
+   "lost": 21,
+   "lost_attenuation_dominant": 21,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.168
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(a)",
+   "replicated_decreases": 191,
+   "median_retention": 0.963,
+   "median_se_ratio": 0.999,
+   "lost": 13,
+   "lost_attenuation_dominant": 13,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.132
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(b)",
+   "replicated_decreases": 193,
+   "median_retention": 0.955,
+   "median_se_ratio": 0.997,
+   "lost": 16,
+   "lost_attenuation_dominant": 16,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.141
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(c)",
+   "replicated_decreases": 193,
+   "median_retention": 1.002,
+   "median_se_ratio": 0.995,
+   "lost": 3,
+   "lost_attenuation_dominant": 1,
+   "lost_uncertainty_dominant": 2,
+   "r2_tumour_status_on_covariates": 0.001
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(e)",
+   "replicated_decreases": 175,
+   "median_retention": 0.877,
+   "median_se_ratio": 0.962,
+   "lost": 30,
+   "lost_attenuation_dominant": 30,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.16
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(f)",
+   "replicated_decreases": 176,
+   "median_retention": 0.835,
+   "median_se_ratio": 0.968,
+   "lost": 30,
+   "lost_attenuation_dominant": 30,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.244
+  },
+  {
+   "estimator": "PR",
+   "covariates": "(d)",
+   "replicated_decreases": 197,
+   "median_retention": 0.939,
+   "median_se_ratio": 0.974,
+   "lost": 14,
+   "lost_attenuation_dominant": 14,
+   "lost_uncertainty_dominant": 0,
+   "r2_tumour_status_on_covariates": 0.145
+  }
+ ]
+}

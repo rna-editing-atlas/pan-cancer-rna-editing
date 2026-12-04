@@ -1,0 +1,97 @@
+sample	gate	metric	value	status
+GSE115127_HeLa_WT_R1	Q01	usable_read_pairs_after_filters	10850006.0	WARN
+GSE115127_HeLa_ADAR1KO_R1	Q01	usable_read_pairs_after_filters	11115000.0	WARN(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q01	usable_read_pairs_after_filters	18855937.0	PASS
+GSE99249_HEK_WT_mock2	Q01	usable_read_pairs_after_filters	27388306.0	PASS
+GSE99249_HEK_WT_mock3	Q01	usable_read_pairs_after_filters	23735775.0	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q01	usable_read_pairs_after_filters	36542617.0	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q01	usable_read_pairs_after_filters	27867515.0	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q01	usable_read_pairs_after_filters	19831719.0	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q02	star_unique_mapped_pct	84.77	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q02	star_unique_mapped_pct	82.13	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q02	star_unique_mapped_pct	87.93	PASS
+GSE99249_HEK_WT_mock2	Q02	star_unique_mapped_pct	75.7	PASS
+GSE99249_HEK_WT_mock3	Q02	star_unique_mapped_pct	88.39	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q02	star_unique_mapped_pct	89.77	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q02	star_unique_mapped_pct	90.4	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q02	star_unique_mapped_pct	88.55	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q03	duplicate_fraction	0.6032695688548135	FAIL
+GSE115127_HeLa_ADAR1KO_R1	Q03	duplicate_fraction	0.6362434299438341	FAIL(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q03	duplicate_fraction	0.17172162250858403	PASS
+GSE99249_HEK_WT_mock2	Q03	duplicate_fraction	0.21870592468635194	PASS
+GSE99249_HEK_WT_mock3	Q03	duplicate_fraction	0.2392123529545819	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q03	duplicate_fraction	0.2689369968850224	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q03	duplicate_fraction	0.2239262185723358	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q03	duplicate_fraction	0.20600581515295635	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q04	strand_inference	0.5768	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q04	strand_inference	0.5801	PASS
+GSE99249_HEK_WT_mock1	Q04	strand_inference	0.8805	PASS
+GSE99249_HEK_WT_mock2	Q04	strand_inference	0.8668	PASS
+GSE99249_HEK_WT_mock3	Q04	strand_inference	0.8786	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q04	strand_inference	0.8782	PASS
+GSE99249_HEK_ADAR1KO_mock2	Q04	strand_inference	0.8779	PASS
+GSE99249_HEK_ADAR1KO_mock3	Q04	strand_inference	0.8789	PASS
+GSE115127_HeLa_WT_R1	Q05	AG_fraction_all_hc_sites	0.9154057771664376	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q05	AG_fraction_all_hc_sites	0.8070460704607046	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q05	AG_fraction_all_hc_sites	0.8518880208333334	PASS
+GSE99249_HEK_WT_mock2	Q05	AG_fraction_all_hc_sites	0.8780702612780116	PASS
+GSE99249_HEK_WT_mock3	Q05	AG_fraction_all_hc_sites	0.8778809052038794	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q05	AG_fraction_all_hc_sites	0.3994457640538401	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q05	AG_fraction_all_hc_sites	0.4091118269673263	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q05	AG_fraction_all_hc_sites	0.44875	FAIL(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q06	AG_fraction_alu_hc_sites	0.9769484083424808	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q06	AG_fraction_alu_hc_sites	0.943313953488372	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q06	AG_fraction_alu_hc_sites	0.9468425259792166	PASS
+GSE99249_HEK_WT_mock2	Q06	AG_fraction_alu_hc_sites	0.9481966459912704	PASS
+GSE99249_HEK_WT_mock3	Q06	AG_fraction_alu_hc_sites	0.9478929043102412	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q06	AG_fraction_alu_hc_sites	0.5339673913043478	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q06	AG_fraction_alu_hc_sites	0.5954954954954955	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q06	AG_fraction_alu_hc_sites	0.691025641025641	FAIL(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q07	AG_fraction_nonalu_hc_sites	0.6030640668523677	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q07	AG_fraction_nonalu_hc_sites	0.4072494669509595	WARN(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q07	AG_fraction_nonalu_hc_sites	0.4350877192982456	WARN
+GSE99249_HEK_WT_mock2	Q07	AG_fraction_nonalu_hc_sites	0.4745538664904163	WARN
+GSE99249_HEK_WT_mock3	Q07	AG_fraction_nonalu_hc_sites	0.4150793650793651	WARN
+GSE99249_HEK_ADAR1KO_mock1	Q07	AG_fraction_nonalu_hc_sites	0.2115749525616698	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q07	AG_fraction_nonalu_hc_sites	0.2144873000940733	FAIL(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q07	AG_fraction_nonalu_hc_sites	0.2182926829268292	FAIL(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q08	alu_fraction_of_AG_sites	0.8915602304032056	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q08	alu_fraction_of_AG_sites	0.8717259905977166	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q08	alu_fraction_of_AG_sites	0.9052350019105846	PASS
+GSE99249_HEK_WT_mock2	Q08	alu_fraction_of_AG_sites	0.9199821687284074	PASS
+GSE99249_HEK_WT_mock3	Q08	alu_fraction_of_AG_sites	0.937871228320266	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q08	alu_fraction_of_AG_sites	0.7789890981169475	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q08	alu_fraction_of_AG_sites	0.7435320584926884	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q08	alu_fraction_of_AG_sites	0.7506963788300836	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q09	rediportal_overlap_AG_sites	0.980465815176559	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q09	rediportal_overlap_AG_sites	0.9664204163868368	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q09	rediportal_overlap_AG_sites	0.9745892243026366	PASS
+GSE99249_HEK_WT_mock2	Q09	rediportal_overlap_AG_sites	0.9799398194583752	PASS
+GSE99249_HEK_WT_mock3	Q09	rediportal_overlap_AG_sites	0.9824186267521976	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q09	rediportal_overlap_AG_sites	0.910802775024777	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q09	rediportal_overlap_AG_sites	0.8672665916760405	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q09	rediportal_overlap_AG_sites	0.8913649025069638	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q10	aei_signal_to_noise	14.4798	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q10	aei_signal_to_noise	7.2432	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q10	aei_signal_to_noise	9.6638	PASS
+GSE99249_HEK_WT_mock2	Q10	aei_signal_to_noise	10.5874	PASS
+GSE99249_HEK_WT_mock3	Q10	aei_signal_to_noise	11.1147	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q10	aei_signal_to_noise	1.8267	WARN(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q10	aei_signal_to_noise	1.9891	WARN(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q10	aei_signal_to_noise	2.2328	WARN(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q11	adar_motif_minus1_G_frac	0.0503380916604057	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q11	adar_motif_minus1_G_frac	0.0423102753525856	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q11	adar_motif_minus1_G_frac	0.0521589606419564	PASS
+GSE99249_HEK_WT_mock2	Q11	adar_motif_minus1_G_frac	0.052490805750585	PASS
+GSE99249_HEK_WT_mock3	Q11	adar_motif_minus1_G_frac	0.0595153243050605	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q11	adar_motif_minus1_G_frac	0.1199207135777998	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q11	adar_motif_minus1_G_frac	0.1124859392575928	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q11	adar_motif_minus1_G_frac	0.096100278551532	PASS(KO-control: expected low editing)
+GSE115127_HeLa_WT_R1	Q14	caller_concordance_alu_hc	1.0	PASS
+GSE115127_HeLa_ADAR1KO_R1	Q14	caller_concordance_alu_hc	1.0	PASS(KO-control: expected low editing)
+GSE99249_HEK_WT_mock1	Q14	caller_concordance_alu_hc	1.0	PASS
+GSE99249_HEK_WT_mock2	Q14	caller_concordance_alu_hc	1.0	PASS
+GSE99249_HEK_WT_mock3	Q14	caller_concordance_alu_hc	1.0	PASS
+GSE99249_HEK_ADAR1KO_mock1	Q14	caller_concordance_alu_hc	1.0	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock2	Q14	caller_concordance_alu_hc	1.0	PASS(KO-control: expected low editing)
+GSE99249_HEK_ADAR1KO_mock3	Q14	caller_concordance_alu_hc	1.0	PASS(KO-control: expected low editing)

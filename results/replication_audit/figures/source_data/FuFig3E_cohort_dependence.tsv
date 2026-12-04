@@ -1,0 +1,6 @@
+analysis	cohorts_used	testable	untestable	same_direction	replicated_FE_primary	replicated_RE_primary	replicated_FE_legacy	replicated_sensF
+all four cohorts	HNSC+KIRC+LIHC+LUAD	2140	516	1915	1228	778	1242	1177
+without HNSC	KIRC+LIHC+LUAD	1642	1014	1230	324	205	357	269
+without LUAD	HNSC+KIRC+LIHC	1982	674	1767	1174	791	1191	1143
+without LIHC	HNSC+KIRC+LUAD	2045	611	1883	1273	913	1299	1244
+without KIRC	HNSC+LIHC+LUAD	2118	538	1879	1179	718	1193	1134

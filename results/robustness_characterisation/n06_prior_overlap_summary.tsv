@@ -1,0 +1,18 @@
+list	set	n	in_list_universe	list_significant_lower	list_significant_higher	direction_agree_lower	agree_ci	hypo_ge1_patient	hypo_ge2_patients	hyper_ge1_patient	hyper_ge2_patients	listed_as_tumour_gain
+L1 Sharpnack 2018 (TCGA LUAD; independent)	R172	172	29.0	21.0	0.0	27.0	[np.float64(0.772), np.float64(0.992)]					
+L1 Sharpnack 2018 (TCGA LUAD; independent)	R420	420	56.0	29.0	0.0	52.0	[np.float64(0.827), np.float64(0.98)]					
+L1 Sharpnack 2018 (TCGA LUAD; independent)	D591	591	68.0	32.0	0.0	60.0	[np.float64(0.781), np.float64(0.948)]					
+L4 CAeditome (TCGA LUAD; independent)	R172	172	72.0	12.0	4.0	38.0	[np.float64(0.407), np.float64(0.647)]					
+L4 CAeditome (TCGA LUAD; independent)	R420	420	106.0	14.0	8.0	54.0	[np.float64(0.41), np.float64(0.608)]					
+L4 CAeditome (TCGA LUAD; independent)	D591	591	134.0	16.0	13.0	64.0	[np.float64(0.391), np.float64(0.566)]					
+L4 CAeditome (TCGA LUAD; independent)	I467	467	113.0	0.0	46.0	102.0	[np.float64(0.832), np.float64(0.95)]					
+L4 CAeditome (TCGA LUAD; independent)	background_testable	16320	3004.0	22.0	840.0	785.0	[np.float64(0.246), np.float64(0.277)]					
+L5 Peng 2017 (24 LUAD; per-patient calls; independent)	R172	172						32.0	14.0	8.0	1.0	
+L5 Peng 2017 (24 LUAD; per-patient calls; independent)	R420	420						55.0	22.0	18.0	1.0	
+L5 Peng 2017 (24 LUAD; per-patient calls; independent)	D591	591						68.0	24.0	20.0	1.0	
+L5 Peng 2017 (24 LUAD; per-patient calls; independent)	I467	467						43.0	2.0	91.0	26.0	
+L5 Peng 2017 (24 LUAD; per-patient calls; independent)	background_testable	16320						795.0	143.0	1118.0	292.0	
+L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)	R172	172										23.0
+L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)	R420	420										43.0
+L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)	D591	591										56.0
+L6 Chen KJ 2023 (GSE40419 reuse; tumour gains; NON-independent)	I467	467										175.0

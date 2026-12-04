@@ -1,0 +1,126 @@
+{
+ "primary_replicated_decreases": 196,
+ "primary_testable_decreases": 318,
+ "concentration": {
+  "gate3": {
+   "patients": 58,
+   "median_share_top10pct": 0.405,
+   "trimmed_mean_negative": 57,
+   "median_negative": 56
+  },
+  "gate3b": {
+   "patients": 27,
+   "median_share_top10pct": 0.453,
+   "trimmed_mean_negative": 27,
+   "median_negative": 26
+  }
+ },
+ "discovery_ADARB1": {
+  "patients": 58,
+  "median_change": -1.629,
+  "mean_change": -1.602,
+  "ci95_mean": [
+   -1.81,
+   -1.394
+  ],
+  "patients_lower": 56,
+  "wilcoxon_p": 5.605442187916521e-11,
+  "median_change_ADAR1": 0.296,
+  "wilcoxon_p_ADAR1": 1.1960984626598022e-05
+ },
+ "validation_ADARB1": {
+  "patients": 27,
+  "median_change": -1.521,
+  "mean_change": -1.598,
+  "ci95_mean": [
+   -1.888,
+   -1.309
+  ],
+  "patients_lower": 27,
+  "wilcoxon_p": 1.4901161193847656e-08,
+  "median_change_ADAR1": 0.267,
+  "wilcoxon_p_ADAR1": 0.0007440149784088135
+ },
+ "LUADdec_sites_sig_decrease_other_cancer": {
+  "sites_any": 24,
+  "by_cancer": {
+   "BRCA": 1,
+   "HNSC": 15,
+   "KIRC": 1,
+   "LIHC": 4,
+   "STAD": 1,
+   "THCA": 2
+  }
+ },
+ "LUADdec_sites_sig_increase_other_cancer": {
+  "sites_any": 56,
+  "by_cancer": {
+   "HNSC": 37,
+   "LIHC": 4,
+   "STAD": 19,
+   "THCA": 7
+  }
+ },
+ "LUADdec_recoding_in_other_cancers": [
+  {
+   "site_id": "chr3:58156074:+:A>G",
+   "gene_name": "FLNB",
+   "cancer": "HNSC",
+   "effect": -0.3579,
+   "fdr_within_cancer": 0.0078
+  },
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene_name": "COPA",
+   "cancer": "LIHC",
+   "effect": -1.4231,
+   "fdr_within_cancer": 0.0034
+  },
+  {
+   "site_id": "chr1:160332454:-:T>C",
+   "gene_name": "COPA",
+   "cancer": "STAD",
+   "effect": 0.5309,
+   "fdr_within_cancer": 0.0117
+  }
+ ],
+ "selection_shrinkage": {
+  "testable": 318,
+  "median_disc_effect": -0.548,
+  "median_val_effect": -0.351,
+  "ratio_of_medians": 0.641,
+  "slope_val_on_disc_through_origin": 0.721,
+  "median_disc_dfrac": -0.035,
+  "median_val_dfrac": -0.02
+ },
+ "LUSC": {
+  "pairs": 7,
+  "sites_ge5_pairs": 394,
+  "frac_site_mean_negative": 0.865,
+  "median_site_mean_dlogit": -0.417,
+  "binomial_ci95_frac_negative_sites_not_independent": [
+   0.828,
+   0.898
+  ],
+  "per_patient_frac_decreasing": [
+   0.735,
+   0.667,
+   0.658,
+   0.634,
+   0.67,
+   0.701,
+   0.57
+  ],
+  "per_patient_finite": [
+   461,
+   435,
+   398,
+   383,
+   439,
+   381,
+   460
+  ],
+  "patients_majority_decreasing": 7,
+  "median_dADARB1": -1.568
+ }
+}

@@ -1,0 +1,13 @@
+	description
+set_*	membership in predefined sets (spec §4.2)
+pan_*	pan-cancer discovery (M0 meta) and D-051 validation
+luad_*	LUAD per-cancer discovery and validation
+a549_*	A549 siADAR1 vs control (GSE147487; transcript-strand pileup); class/response per spec §6.1; fdr_set = BH within reporting_set
+hek_*	HEK293T ADAR1-KO vs WT (GSE99249); moderated contrast; threshold classes are D-049 rules, not tests
+clip_*	GSE55361 ADAR1 CLIP (U87MG, endogenous; hg19->GRCh38)
+iclip_*	GSE230844 ADAR1 iCLIP CITS (HEK293, endogenous; hg19->GRCh38); GFP/SMI = specificity checks
+rip110_*/rip150_*	GSE188937 FLAG-ADAR1 p110/p150 RIP peaks (HEK293, overexpressed; GRCh38) - association, not crosslink-precise
+rip_isoform_pattern_descriptive	descriptive only; no isoform-preference inference
+literature_*	spec §9 evidence levels
+hpa_*	HPA cell-line nTPM of the host gene (detectability)
+pt_*	patient discovery libraries: measurable count, median coverage, mean levels

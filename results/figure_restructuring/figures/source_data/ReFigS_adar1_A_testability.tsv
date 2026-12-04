@@ -1,0 +1,29 @@
+layer	category	n_replicated_increases
+A549 siADAR1	responder_decrease	431
+A549 siADAR1	adequately_measured_nonresponse	13
+A549 siADAR1	opposite_increase	0
+A549 siADAR1	pair_mean_below_0.05	630
+A549 siADAR1	inadequate_coverage	119
+A549 siADAR1	not_quantified	10
+HEK293T ADAR1-KO	responder_decrease	200
+HEK293T ADAR1-KO	adequately_measured_nonresponse	0
+HEK293T ADAR1-KO	opposite_increase	0
+HEK293T ADAR1-KO	pair_mean_below_0.05	627
+HEK293T ADAR1-KO	inadequate_coverage	325
+HEK293T ADAR1-KO	not_quantified	51
+CLIP (U87MG)	overlap	22
+CLIP (U87MG)	proximal	10
+CLIP (U87MG)	gene_only	783
+CLIP (U87MG)	none_detected	388
+CLIP (U87MG)	not_evaluable	0
+iCLIP (HEK293)	overlap	1
+iCLIP (HEK293)	proximal	363
+iCLIP (HEK293)	gene_only	834
+iCLIP (HEK293)	none_detected	5
+iCLIP (HEK293)	not_evaluable	0
+RIP p110 (HEK293)	overlap	255
+RIP p110 (HEK293)	gene_only	201
+RIP p110 (HEK293)	none_detected	747
+RIP p150 (HEK293)	overlap	538
+RIP p150 (HEK293)	gene_only	393
+RIP p150 (HEK293)	none_detected	272

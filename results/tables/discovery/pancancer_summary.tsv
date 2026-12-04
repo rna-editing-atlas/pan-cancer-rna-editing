@@ -1,0 +1,5 @@
+effect	cancers	sites_k_ge2	meta_fdr05	class_none	class_undetermined_specificity	class_shared	class_cancer_specific	class_cancer_enriched	shared_positive	class_partially_shared
+editing_tn_adjusted	BRCA,HNSC,KIRC,LIHC,LUAD,STAD,THCA	23251	39	22648	557	39	6	1	22	
+editing_tn_unadjusted	BRCA,HNSC,KIRC,LIHC,LUAD,STAD,THCA	23241	2656	17917	2638	2150	18	12	2076	506.0
+rewiring	BRCA,HNSC,KIRC,LIHC,LUAD,STAD,THCA	26729	273	25334	1120	268	1	1	267	5.0
+rewiring_centered	BRCA,HNSC,KIRC,LIHC,LUAD,STAD,THCA	26729	29	26292	402	29	5	1	28	

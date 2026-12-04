@@ -1,0 +1,141 @@
+analysis	removed_patient	pairs	testable_decreases	replicated_decreases	testable_increases	replicated_increases	family_size	lost_testability	lost_significance_still_testable	gained	median_effect_testable_decreases	baseline_testable_now_untestable
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	none (full sample)	27	318	199	174	66	492	0	0	0	-0.3514060987978893	
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1031	26	315	190	172	61	487	2	7	0	-0.3432910483015255	3.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1050	26	316	195	172	64	488	1	6	3	-0.3505734721168212	2.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_106	26	317	196	172	61	489	1	7	5	-0.3628929380916211	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1068	26	317	200	173	67	490	1	3	5	-0.3534405366589298	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_113	26	317	198	173	59	490	1	3	3	-0.3730806366436628	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1182	26	315	195	172	64	487	2	5	3	-0.34000633470010366	3.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1321	26	315	195	173	70	488	2	2	0	-0.34112694242595404	3.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1377	26	318	198	173	63	491	0	5	4	-0.35421892773827324	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1405	26	318	195	173	68	491	0	7	3	-0.3488904331896556	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1450	26	316	200	172	58	488	2	2	5	-0.3655631704517588	2.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1479	26	318	191	172	60	490	0	9	1	-0.3492799430999308	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1518	26	317	195	174	64	491	0	6	2	-0.35535748838573333	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1606	26	318	199	174	66	492	0	4	4	-0.35305122890349416	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1659	26	318	188	173	63	491	0	11	0	-0.3548215625785859	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1682	26	317	194	173	51	490	1	8	4	-0.35612417028188587	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1790	26	316	193	173	68	489	1	5	0	-0.340310226818345	2.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1821	26	317	195	172	61	489	0	4	0	-0.35128295650987124	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1848	26	318	194	173	59	491	0	7	2	-0.35176637430290525	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1942	26	315	189	172	60	487	2	9	1	-0.34173639289339264	3.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_1943	26	316	200	173	57	489	1	2	4	-0.35588388545449134	2.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_2029	26	317	195	172	57	489	0	5	1	-0.3553397684848358	1.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_2040	26	318	201	173	58	491	0	3	5	-0.34978286396425545	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_2368	26	316	193	174	52	490	2	7	3	-0.35495515687021206	2.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_2499	26	318	198	174	66	492	0	3	2	-0.36329365370310396	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_2502	26	318	198	174	62	492	0	4	3	-0.3471131644683021	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_346	26	318	202	173	66	491	0	1	4	-0.36230254592811195	0.0
+legacy pipeline (normal reference; BH over increases+decreases) — faithful robustness check	GSE87340_587	26	317	198	174	59	491	1	5	5	-0.3657660810005437	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	none (full sample)	27	318	196	174	60	492	0	0	0	-0.3514060987978893	
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1031	26	315	182	172	49	487	2	13	1	-0.3432910483015255	3.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1050	26	316	190	172	57	488	1	8	3	-0.3505734721168212	2.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_106	26	317	194	172	55	489	1	4	3	-0.3628929380916211	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1068	26	317	190	173	59	490	1	8	3	-0.3534405366589298	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_113	26	317	190	173	52	490	1	8	3	-0.3730806366436628	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1182	26	315	184	172	59	487	2	12	2	-0.34000633470010366	3.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1321	26	315	182	173	58	488	2	12	0	-0.34112694242595404	3.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1377	26	318	194	173	57	491	0	6	4	-0.35421892773827324	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1405	26	318	185	173	61	491	0	12	1	-0.3488904331896556	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1450	26	316	193	172	55	488	2	3	2	-0.3655631704517588	2.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1479	26	318	186	172	54	490	0	12	2	-0.3492799430999308	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1518	26	317	185	174	57	491	0	12	1	-0.35535748838573333	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1606	26	318	190	174	59	492	0	7	1	-0.35305122890349416	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1659	26	318	183	173	57	491	0	13	0	-0.3548215625785859	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1682	26	317	184	173	47	490	1	13	2	-0.35612417028188587	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1790	26	316	182	173	60	489	1	14	1	-0.340310226818345	2.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1821	26	317	192	172	55	489	0	4	0	-0.35128295650987124	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1848	26	318	187	173	50	491	0	10	1	-0.35176637430290525	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1942	26	315	178	172	52	487	2	16	0	-0.34173639289339264	3.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_1943	26	316	191	173	52	489	1	6	2	-0.35588388545449134	2.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_2029	26	317	187	172	51	489	0	11	2	-0.3553397684848358	1.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_2040	26	318	192	173	51	491	0	8	4	-0.34978286396425545	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_2368	26	316	186	174	48	490	2	9	1	-0.35495515687021206	2.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_2499	26	318	188	174	59	492	0	9	1	-0.36329365370310396	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_2502	26	318	194	174	58	492	0	4	2	-0.3471131644683021	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_346	26	318	195	173	52	491	0	4	3	-0.36230254592811195	0.0
+primary (one-cohort t test, df n-1; BH over increases+decreases)	GSE87340_587	26	317	193	174	55	491	1	5	3	-0.3657660810005437	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	none (full sample)	27	318	199	174	0	318	0	0	0	-0.3514060987978893	
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1031	26	315	188	172	0	315	2	9	0	-0.3432910483015255	3.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1050	26	316	194	172	0	316	1	7	3	-0.3505734721168212	2.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_106	26	317	196	172	0	317	1	7	5	-0.3628929380916211	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1068	26	317	198	173	0	317	1	5	5	-0.3534405366589298	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_113	26	317	197	173	0	317	1	4	3	-0.3730806366436628	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1182	26	315	193	172	0	315	2	7	3	-0.34000633470010366	3.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1321	26	315	192	173	0	315	2	5	0	-0.34112694242595404	3.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1377	26	318	197	173	0	318	0	6	4	-0.35421892773827324	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1405	26	318	192	173	0	318	0	9	2	-0.3488904331896556	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1450	26	316	197	172	0	316	2	3	3	-0.3655631704517588	2.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1479	26	318	191	172	0	318	0	9	1	-0.3492799430999308	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1518	26	317	193	174	0	317	0	8	2	-0.35535748838573333	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1606	26	318	198	174	0	318	0	5	4	-0.35305122890349416	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1659	26	318	185	173	0	318	0	14	0	-0.3548215625785859	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1682	26	317	194	173	0	317	1	8	4	-0.35612417028188587	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1790	26	316	190	173	0	316	1	8	0	-0.340310226818345	2.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1821	26	317	195	172	0	317	0	4	0	-0.35128295650987124	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1848	26	318	193	173	0	318	0	8	2	-0.35176637430290525	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1942	26	315	189	172	0	315	2	9	1	-0.34173639289339264	3.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_1943	26	316	200	173	0	316	1	2	4	-0.35588388545449134	2.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_2029	26	317	195	172	0	317	0	5	1	-0.3553397684848358	1.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_2040	26	318	201	173	0	318	0	3	5	-0.34978286396425545	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_2368	26	316	192	174	0	316	2	7	2	-0.35495515687021206	2.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_2499	26	318	198	174	0	318	0	3	2	-0.36329365370310396	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_2502	26	318	198	174	0	318	0	4	3	-0.3471131644683021	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_346	26	318	200	173	0	318	0	3	4	-0.36230254592811195	0.0
+sensitivity: t test, BH among decreases only (D-050 leave-one-out pipeline)	GSE87340_587	26	317	196	174	0	317	1	5	3	-0.3657660810005437	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	none (full sample)	27	318	189	174	22	492	0	0	0	-0.357176917835219	
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1031	26	315	182	172	21	487	1	7	1	-0.35504913867203275	3.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1050	26	316	187	172	22	488	1	5	4	-0.3829047638628388	2.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_106	26	317	190	172	19	489	0	4	5	-0.3649205468460473	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1068	26	317	184	173	19	490	1	9	5	-0.3541455566666845	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_113	26	317	185	173	23	490	0	5	1	-0.35506892242948207	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1182	26	315	184	172	22	487	1	7	3	-0.34723137921370656	3.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1321	26	315	178	173	20	488	1	11	1	-0.35343070142720223	3.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1377	26	318	186	173	23	491	0	5	2	-0.36599953669507745	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1405	26	318	182	173	18	491	0	10	3	-0.35350294008679295	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1450	26	316	189	172	24	488	1	3	4	-0.37234771265488764	2.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1479	26	318	188	172	21	490	0	4	3	-0.3513940179084435	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1518	26	317	187	174	21	491	0	5	3	-0.35020552481739237	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1606	26	318	185	174	17	492	0	6	2	-0.35016502300964936	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1659	26	318	179	173	20	491	0	11	1	-0.35232429398478315	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1682	26	317	190	173	24	490	0	1	2	-0.36288924070111594	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1790	26	316	168	173	15	489	1	21	1	-0.3375493203022389	2.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1821	26	317	188	172	19	489	0	3	2	-0.34887843801208945	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1848	26	318	190	173	19	491	0	2	3	-0.361824769649829	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1942	26	315	180	172	17	487	1	8	0	-0.3424325491442795	3.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_1943	26	316	188	173	20	489	1	5	5	-0.3570066814923404	2.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_2029	26	317	191	172	22	489	0	1	3	-0.37161404734892034	1.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_2040	26	318	182	173	19	491	0	10	3	-0.3470686510252883	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_2368	26	316	188	174	21	490	1	2	2	-0.3528668924673045	2.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_2499	26	318	189	174	24	492	0	3	3	-0.36766911181115347	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_2502	26	318	194	174	24	492	0	2	7	-0.3634731720881514	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_346	26	318	184	173	21	491	0	6	1	-0.3621160171294685	0.0
+sensitivity: pooled-residual (PR; t, df n-1 approx.)	GSE87340_587	26	317	183	174	23	491	0	8	2	-0.3580312536525557	1.0
+sensitivity: paired-difference (PD; t, df n-4)	none (full sample)	27	318	166	174	14	492	0	0	0	-0.4184253504717887	
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1031	26	315	164	172	15	487	2	7	7	-0.4072101293503996	3.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1050	26	316	167	172	16	488	1	6	8	-0.4193617819509893	2.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_106	26	317	166	172	13	489	1	2	3	-0.41709096667287826	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1068	26	317	140	173	9	490	1	33	8	-0.41688018742341715	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_113	26	317	167	173	12	490	1	2	4	-0.41775757619205567	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1182	26	315	143	172	15	487	2	24	3	-0.4040771028979463	3.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1321	26	315	140	173	11	488	2	28	4	-0.4106114747882572	3.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1377	26	318	171	173	14	491	0	3	8	-0.40863275986476066	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1405	26	318	159	173	10	491	0	11	4	-0.4081503397618528	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1450	26	316	164	172	12	488	2	3	3	-0.41821583070502377	2.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1479	26	318	163	172	13	490	0	5	2	-0.4066707181433251	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1518	26	317	170	174	14	491	0	1	5	-0.41111848848378557	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1606	26	318	163	174	10	492	0	8	5	-0.4181427892020607	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1659	26	318	155	173	9	491	0	14	3	-0.4280138743443619	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1682	26	317	160	173	12	490	1	7	2	-0.41575725298721056	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1790	26	316	143	173	9	489	1	26	4	-0.4050380500927091	2.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1821	26	317	162	172	11	489	0	6	2	-0.40698651140084163	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1848	26	318	165	173	13	491	0	5	4	-0.41110478566482245	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1942	26	315	152	172	11	487	2	12	0	-0.4056223678179634	3.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_1943	26	316	166	173	15	489	1	0	1	-0.409944154790047	2.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_2029	26	317	168	172	14	489	0	1	3	-0.4088435565061479	1.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_2040	26	318	168	173	13	491	0	0	2	-0.41992511915589237	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_2368	26	316	166	174	12	490	2	0	2	-0.4181418630073213	2.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_2499	26	318	155	174	14	492	0	13	2	-0.4058116619949581	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_2502	26	318	172	174	13	492	0	2	8	-0.4175408078468912	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_346	26	318	173	173	15	491	0	3	10	-0.42035905806807916	0.0
+sensitivity: paired-difference (PD; t, df n-4)	GSE87340_587	26	317	168	174	13	491	1	4	7	-0.42984256397907505	1.0

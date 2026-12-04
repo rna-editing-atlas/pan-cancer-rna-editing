@@ -1,0 +1,32 @@
+{
+ "a549": {
+  "591_candidates": 591,
+  "quantified (\u22651 read in any library)": 576,
+  "A2_testable (\u22652/3 libraries \u226510 reads in siADAR2 and control)": 504,
+  "informative (four-arm mean level \u22650.05; amendment A3)": 56,
+  "informative and flag-free": 42,
+  "classes": {
+   "low_baseline": 448,
+   "untestable_coverage": 72,
+   "responds_siADAR1_only_or_double": 41,
+   "not_quantified": 15,
+   "technical_flag": 14,
+   "no_response_detected": 1
+  }
+ },
+ "pasmc": {
+  "591_candidates": 591,
+  "quantified (\u22651 read in any library)": 556,
+  "A2_testable (\u22652/3 libraries \u226510 reads in siADAR2 and control)": 80,
+  "informative (four-arm mean level \u22650.05; amendment A3)": 8,
+  "informative and flag-free": 6,
+  "classes": {
+   "untestable_coverage": 476,
+   "low_baseline": 72,
+   "not_quantified": 35,
+   "no_response_detected": 4,
+   "responds_siADAR1_only_or_double": 2,
+   "technical_flag": 2
+  }
+ }
+}

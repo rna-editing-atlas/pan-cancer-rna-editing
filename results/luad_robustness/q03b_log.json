@@ -1,0 +1,76 @@
+{
+ "uncentred_pc_scores_validation": {
+  "PC1_median": -5.202155300289721,
+  "PC1_below0": 27,
+  "PC2_median": -0.19407238816177633,
+  "PC2_below0": 15
+ },
+ "C5_corrected": [
+  {
+   "model": "PD primary (reference)",
+   "covariates": 3,
+   "testable_decreases": 318,
+   "replicated_decreases": 166,
+   "replicated_increases": 14,
+   "median_retention_decreases": 1.059,
+   "median_se_ratio_decreases": 1.241,
+   "median_retention_increases": 0.45,
+   "patients_with_covariate_change_above_below_zero": "AEI_pct: 20 above / 7 below 0 (median +0.07); ADAR_log2cpm: 20 above / 7 below 0 (median +0.27); log10_pairs: 11 above / 16 below 0 (median -0.01)"
+  },
+  {
+   "model": "(a) \u0394ADARB1",
+   "covariates": 1,
+   "testable_decreases": 318,
+   "replicated_decreases": 0,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.288,
+   "median_se_ratio_decreases": 2.432,
+   "median_retention_increases": 0.397,
+   "patients_with_covariate_change_above_below_zero": "\u0394ADARB1: 0 above / 27 below 0 (median -1.52)"
+  },
+  {
+   "model": "(b) \u0394endothelial + \u0394AT1 + \u0394AT2",
+   "covariates": 3,
+   "testable_decreases": 318,
+   "replicated_decreases": 0,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.345,
+   "median_se_ratio_decreases": 3.818,
+   "median_retention_increases": -0.02,
+   "patients_with_covariate_change_above_below_zero": "\u0394endothelial: 0 above / 27 below 0 (median -1.68); \u0394AT1: 0 above / 27 below 0 (median -1.68); \u0394AT2: 1 above / 26 below 0 (median -0.88)"
+  },
+  {
+   "model": "(c) composition PC1 + PC2 (uncentred scores; corrected)",
+   "covariates": 2,
+   "testable_decreases": 318,
+   "replicated_decreases": 4,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.803,
+   "median_se_ratio_decreases": 2.665,
+   "median_retention_increases": 0.002,
+   "patients_with_covariate_change_above_below_zero": "compPC1: 0 above / 27 below 0 (median -5.20); compPC2: 12 above / 15 below 0 (median -0.19)"
+  },
+  {
+   "model": "(d) primary + \u0394endothelial",
+   "covariates": 4,
+   "testable_decreases": 318,
+   "replicated_decreases": 1,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.376,
+   "median_se_ratio_decreases": 2.957,
+   "median_retention_increases": 0.19,
+   "patients_with_covariate_change_above_below_zero": "AEI_pct: 20 above / 7 below 0 (median +0.07); ADAR_log2cpm: 20 above / 7 below 0 (median +0.27); log10_pairs: 11 above / 16 below 0 (median -0.01); \u0394endothelial: 0 above / 27 below 0 (median -1.68)"
+  },
+  {
+   "model": "(e) primary + \u0394ADARB1",
+   "covariates": 4,
+   "testable_decreases": 318,
+   "replicated_decreases": 3,
+   "replicated_increases": 0,
+   "median_retention_decreases": 0.358,
+   "median_se_ratio_decreases": 2.527,
+   "median_retention_increases": 0.062,
+   "patients_with_covariate_change_above_below_zero": "AEI_pct: 20 above / 7 below 0 (median +0.07); ADAR_log2cpm: 20 above / 7 below 0 (median +0.27); log10_pairs: 11 above / 16 below 0 (median -0.01); \u0394ADARB1: 0 above / 27 below 0 (median -1.52)"
+  }
+ ]
+}

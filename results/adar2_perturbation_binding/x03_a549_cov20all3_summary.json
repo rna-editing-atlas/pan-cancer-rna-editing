@@ -1,0 +1,26 @@
+{
+ "cohort": "a549",
+ "mode": "stranded",
+ "baseline": "allarms",
+ "min_cov": 20,
+ "min_reps": 3,
+ "min_baseline": 0.05,
+ "d0": 4.990712882963423,
+ "s02": 0.24447783673878518,
+ "excluded_libraries": [],
+ "n_sites": 18948,
+ "S_dec": {
+  "total": 591,
+  "quantified": 576,
+  "A2_testable": 442,
+  "A2_informative": 49,
+  "informative_flag_free": 36
+ },
+ "class_counts": {
+  "low_baseline": 393,
+  "untestable_coverage": 134,
+  "responds_siADAR1_only_or_double": 36,
+  "not_quantified": 15,
+  "technical_flag": 13
+ }
+}

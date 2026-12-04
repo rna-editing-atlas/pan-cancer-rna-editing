@@ -1,0 +1,16 @@
+{
+ "A1_discovery_edge_fdr05": 0,
+ "A2_rep_R_c": 0.326,
+ "A2_binom_R_c": 8.507758730047499e-05,
+ "A3_hub_network_replications": 0,
+ "B1_sign_S_TN": 0.798,
+ "B1_binom_S_TN": 1.747946757398651e-08,
+ "B1_rep_S_TN": 0.25,
+ "B2_sign_S_TN_u": 0.775,
+ "B2_binom_S_TN_u": 2.057393e-318,
+ "B3_named_site_multi_cohort": 15,
+ "C1_replicated_any": 70,
+ "C2_replicated_functional": 798,
+ "C3_cis_replications": 44,
+ "testable_fraction_overall": 0.531
+}
